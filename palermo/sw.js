@@ -1,4 +1,4 @@
-const CACHE = 'guias-palermo-v7';
+const CACHE = 'guias-palermo-v8';
 // la lista de ficheros la reescribe generador/recursos-sw.py con lo que hay en img/
 const RECURSOS = [
   './',

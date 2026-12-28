@@ -1,6 +1,6 @@
 // Solo la portada; cada guía tiene su propio sw.js. Primero la red y, sin conexión, la copia.
 // Las cachés se comparten en todo iaadileli.github.io: aquí solo se tocan las "guias-portada-".
-const PRE = 'guias-portada-', CACHE = PRE + 'v3';
+const PRE = 'guias-portada-', CACHE = PRE + 'v4';
 const FICHEROS = ['index.html', 'manifest.webmanifest', 'icono.svg', 'icono-180.png', 'icono-192.png', 'icono-512.png',
   ...['palermo', 'copenhague', 'tailandia', 'lyon', 'nerja', 'londres', 'vietnam'].map(g => 'portadas/' + g + '.jpg')];
 const carga = () => caches.open(CACHE).then(c => c.addAll(FICHEROS.map(u => new Request(u, {cache: 'no-cache'}))));

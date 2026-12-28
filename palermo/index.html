@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Palermo Nochevieja</title>
+<title>Nochevieja en Palermo</title>
 <meta name="description" content="Guía de Palermo para comérsela: comida callejera, trattorie, dulces y helados con dirección, horario y precio, qué hay que probar, qué ver y un GPS que os dice lo que tenéis cerca.">
 <meta name="theme-color" content="#1f4396">
 <link rel="manifest" href="manifest.webmanifest">
@@ -12,21 +12,21 @@
 <meta name="apple-mobile-web-app-title" content="Palermo">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍋</text></svg>">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Palermo Nochevieja">
+<meta property="og:site_name" content="Nochevieja en Palermo">
 <meta property="og:locale" content="es_ES">
 <meta property="og:url" content="https://iaadileli.github.io/guias/palermo/">
-<meta property="og:title" content="Palermo Nochevieja">
-<meta property="og:description" content="Antonio y Álvaro">
-<meta property="og:image" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?2">
-<meta property="og:image:secure_url" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?2">
+<meta property="og:title" content="Nochevieja en Palermo">
+<meta property="og:description" content="Para Antonio y Álvaro">
+<meta property="og:image" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?3">
+<meta property="og:image:secure_url" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?3">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Palermo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Palermo Nochevieja">
-<meta name="twitter:description" content="Antonio y Álvaro">
-<meta name="twitter:image" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?2">
+<meta name="twitter:title" content="Nochevieja en Palermo">
+<meta name="twitter:description" content="Para Antonio y Álvaro">
+<meta name="twitter:image" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?3">
 <style>
   :root{
     --crema:#fbf8f2; --tinta:#26282b; --tinta2:#5f6b70;
@@ -1325,8 +1325,8 @@
 <header class="hero">
   <a class="otras-guias" href="../index.html" style="position:absolute;top:14px;left:14px;z-index:2;background:rgba(0,0,0,.45);color:#fff;text-decoration:none;font:600 .85rem/1 -apple-system,'Segoe UI',sans-serif;padding:11px 14px;border-radius:999px">‹ Todas las guías</a>
   <div class="hero-inner">
-    <h1>Palermo<br>Nochevieja</h1>
-    <div class="fechas">Antonio y Álvaro</div>
+    <h1>Nochevieja<br>en Palermo</h1>
+    <div class="fechas">Para Antonio y Álvaro</div>
   </div>
 </header>
 
@@ -3448,7 +3448,7 @@ function avisaNueva(reg){
     boton.disabled = true;
     if (!('caches' in window)) { texto.textContent = 'Tu navegador no permite guardarlos'; return; }
     var hechos = 0;
-    caches.open('guias-palermo-v7').then(function(c){
+    caches.open('guias-palermo-v8').then(function(c){
       return rutas.reduce(function(cadena, r){
         return cadena.then(function(){
           return c.add(new Request(r, {cache: 'reload'})).catch(function(){}).then(function(){

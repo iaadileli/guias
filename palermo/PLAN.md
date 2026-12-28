@@ -11,7 +11,7 @@ Para Antonio y Álvaro. Sin fechas de viaje: los horarios van de lunes a domingo
 5. Subir el nombre de la caché en `sw.js` en cada publicación.
 
 ## Decisiones
-- **28-dic**: título «Palermo Nochevieja» y debajo, en fino, «Antonio y Álvaro» (así lo pidió; nada más en la portada).
+- **28-dic**: título «Nochevieja en Palermo» y debajo, en fino, «Para Antonio y Álvaro» (así lo pidió; nada más en la portada).
 - **28-dic (v6)**: mini guía de uso (`js-guia.html`, `css-guia.html`), versión mínima del modo guía de la web de cocina: cinco pasos, una frase cada uno, web en negativo. Pedida «muy pequeña, muy general»: no ampliarla. Fotos de platos por Flickr con `platos-dic28.py`.
 - **28-dic, PLANES SUELTOS (v5), petición expresa**: «no quiero que les guíes el viaje, sino que les des planes», como la guía de Londres. Fuera los tres días con horas y sus mapas; 23 planes en `PLANES_SUELTOS` de `curado.py`, sin orden ni horario, con filtro por tipo y por día en que se puede, y corazón «Nos apetece». No volver a poner itinerarios. Las notas de abajo sobre «días» y paradas quedan anuladas.
 - **28-dic, segunda vuelta de diseño**: mapa numerado de cada día (`mapadia.py`), minutos andando entre paradas, tres paradas grandes con foto por día (`'gr': 1`) y el resto en texto, iconos SVG en vez de emojis, «Antes de ir» enseña lo siguiente por reservar. Estilos en `css-diseno2.html`. Sin foto queda solo rascature (en Commons y Flickr no hay ninguna libre).

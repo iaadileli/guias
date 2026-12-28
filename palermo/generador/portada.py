@@ -39,8 +39,8 @@ def fina(t):   # Helvetica Neue Light en el Mac; si no está, la de siempre
         except OSError: break
         if f.getname()[1] == 'Light': return f
     return ImageFont.truetype(SERIF, t)
-texto((60, 404), 'Palermo Nochevieja', font=ImageFont.truetype(SERIF, 96), fill='white')
-texto((66, 526), 'Antonio y Álvaro', font=fina(40), fill='white')
+texto((60, 404), 'Nochevieja en Palermo', font=ImageFont.truetype(SERIF, 96), fill='white')
+texto((66, 526), 'Para Antonio y Álvaro', font=fina(40), fill='white')
 im.save('img/portada.jpg', quality=90, optimize=True)
 print('img/portada.jpg', im.size)
 

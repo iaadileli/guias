@@ -1,4 +1,4 @@
-# Palermo Nochevieja
+# Nochevieja en Palermo
 
 Guía de Palermo centrada en la comida, pensada para el móvil: qué probar, dónde, a qué distancia y si está abierto ahora.
 Funciona sin conexión una vez abierta.
