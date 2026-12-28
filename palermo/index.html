@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Palermo a bocados</title>
 <meta name="description" content="Guía de Palermo para comérsela: comida callejera, trattorie, dulces y helados con dirección, horario y precio, qué hay que probar, qué ver y un GPS que os dice lo que tenéis cerca.">
-<meta name="theme-color" content="#b4471f">
+<meta name="theme-color" content="#1f4396">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="img/icono-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1186,33 +1186,112 @@
   @media(max-width:760px){#chipsSem{display:flex;gap:5px;margin-bottom:10px} #chipsSem button{flex:1 1 0;min-width:0;padding:0;justify-content:center;font-size:.84rem}
     #abre table{min-width:0;width:100%} #abre th:not(:first-child),#abre td:not(:first-child){display:none} #abre[data-n="1"] tr>*:nth-child(2):not(:first-child){display:table-cell} #abre[data-n="2"] tr>*:nth-child(3):not(:first-child){display:table-cell} #abre[data-n="3"] tr>*:nth-child(4):not(:first-child){display:table-cell} #abre[data-n="4"] tr>*:nth-child(5):not(:first-child){display:table-cell} #abre[data-n="5"] tr>*:nth-child(6):not(:first-child){display:table-cell} #abre[data-n="6"] tr>*:nth-child(7):not(:first-child){display:table-cell} #abre[data-n="7"] tr>*:nth-child(8):not(:first-child){display:table-cell}}
 </style>
+<style>
+  /* ============ PALERMO, el diseño: cobalto y limón de la mayólica, y un color por día ============ */
+  @font-face{font-family:Fraunces;src:url(img/fraunces.woff2) format('woff2');font-weight:500 700;font-display:swap}
+  :root{--crema:#f7f6f1;--tinta:#1b2333;--tinta2:#566074;--oro:#1f4396;--oro-suave:#e3eaf8;--teca:#17306e;--mar:#1f5fa8;--linea:#dfe1e6;--verde:#1d6b50;
+    --limon:#f6c445;--d1:#c73f1c;--d2:#2b2a75;--d3:#0d7265;--sombra:0 1px 2px rgba(27,35,51,.06),0 6px 20px rgba(27,35,51,.07);
+    --letra:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Ubuntu,sans-serif;
+    --azulejo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Crect width='44' height='44' fill='%23f7f6f1'/%3E%3Cpath d='M0 0h12L0 12zM44 0v12L32 0zM44 44H32l12-12zM0 44V32l12 12z' fill='%23c73f1c'/%3E%3Cpath d='M22 3c4 7 8 11 19 19-11 8-15 12-19 19-4-7-8-11-19-19C14 14 18 10 22 3z' fill='%231f4396'/%3E%3Cpath d='M22 13l9 9-9 9-9-9z' fill='%23f6c445'/%3E%3Ccircle cx='22' cy='22' r='3' fill='%231f4396'/%3E%3C/svg%3E")}
+  html[data-tema="oscuro"]{--crema:#0f141f;--tinta:#eef1f7;--tinta2:#a7b1c4;--oro:#3a62bf;--oro-suave:#1f2d4b;--teca:#b3c8ff;--mar:#95c0f5;--linea:#2a3449;--card:#182031;--verde:#7fd0b1;--sombra:none}
+  body{font-family:var(--letra);line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,.dia-cab h2,.dt-num b,.ahora>b,.dt-txt>b{font-family:Fraunces,Georgia,serif;font-optical-sizing:auto}
+  main h2{font-size:clamp(1.65rem,5vw,2.2rem);font-weight:600;line-height:1.12;letter-spacing:-.01em;color:var(--tinta);margin:0 0 12px;text-wrap:balance}
+  main .kicker{display:none}
+  main .intro{font-size:1.02rem;color:var(--tinta);max-width:62ch;margin:0 0 18px}
+  main .sub-h{font:600 1.15rem/1.3 var(--letra);letter-spacing:0;text-transform:none;color:var(--tinta);margin:30px 0 12px}
+  a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--limon);outline-offset:2px}
+
+  /* portada */
+  header.hero{min-height:46vh;max-height:480px;position:relative;border-bottom:22px solid transparent;border-image:var(--azulejo) 0 0 44 0 repeat;
+    background:linear-gradient(180deg,rgba(12,16,34,.05) 20%,rgba(12,16,34,.78)),url('img/portada-hero.jpg') 50% 45%/cover}
+  header.hero{border:0;margin-bottom:22px;overflow:visible}
+  header.hero::after{content:'';position:absolute;left:0;right:0;bottom:-22px;height:22px;background:var(--azulejo) 50% 0/22px 22px}
+  .hero-inner{padding:80px 24px 26px} .hero h1{font-size:clamp(3rem,13vw,5.4rem);font-weight:600;line-height:.94;letter-spacing:-.025em}
+  .hero .fechas{font:600 .95rem/1.4 var(--letra);letter-spacing:0;text-transform:none;margin:0 0 10px}
+
+  /* barra */
+  nav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  nav .tabs a,.tab-cerca,.info-btn{display:flex;align-items:center;gap:7px;font:600 .92rem/1 var(--letra);color:var(--tinta2);text-decoration:none;border:0;background:none;cursor:pointer}
+  nav .tabs a.activa,.info-btn.activa{background:var(--oro-suave);color:var(--teca)}
+  .tab-cerca{background:var(--oro);color:#fff;border-radius:10px;padding:10px 14px} .info-btn{padding:9px 11px;border-radius:10px;min-height:42px;flex:none}
+  .tema-btn{width:42px;height:42px;border-radius:10px}
+  @media(max-width:760px){
+    nav .wrap.tabs{align-items:end;padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+    nav .tabs a,.tab-cerca{flex:1 1 0;min-width:0;flex-direction:column;gap:4px;font-size:.72rem;min-height:50px;padding:5px 0;justify-content:center}
+    nav .tabs a.activa{background:none;color:var(--oro)} html[data-tema="oscuro"] nav .tabs a.activa{color:var(--teca)} nav .tabs a.activa svg{stroke-width:2.4}
+    .tab-cerca{background:none;color:var(--tinta);border-radius:0;padding:0 0 5px} .tab-cerca svg{box-sizing:content-box;background:var(--oro);color:#fff;border-radius:50%;padding:13px;margin-top:-26px;box-shadow:0 4px 14px rgba(31,67,150,.4),0 0 0 4px var(--card)}
+    .info-btn span{display:none} .info-btn{border:1px solid var(--linea);background:var(--card);padding:0 9px}
+    body{padding-bottom:92px}
+  }
+  .subnav{position:sticky;top:57px;z-index:30;background:var(--crema);margin:0 -24px;padding:10px 24px}
+  .chips a,.chips button{border-radius:10px;font-weight:600;padding:0 14px} .chips .activo{background:var(--tinta);border-color:var(--tinta);color:var(--crema)}
+  .con-secciones main section[data-v].activa{padding-top:12px}
+
+  /* inicio */
+  #inicio>h2{margin-top:34px}
+  .ahora{display:flex;flex-direction:column;gap:6px;border-radius:18px;padding:20px 22px;background:var(--oro);color:#fff}
+  .ahora.d1{background:var(--d1)}.ahora.d2{background:var(--d2)}.ahora.d3{background:var(--d3)}
+  .ahora small{font-size:.9rem;font-weight:600} .ahora>b{font-size:1.55rem;line-height:1.15;font-weight:600;text-wrap:balance} .ahora span{font-size:.95rem}
+  .ahora div{display:flex;gap:10px;flex-wrap:wrap} .ahora a{align-self:start;margin-top:8px;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#fff;color:#17306e;font-weight:700;text-decoration:none}
+  .ahora a.sec{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)}
+  .dias-tarj{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .dia-tarj{position:relative;display:flex;flex-direction:column;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;min-height:330px;background:var(--dc)}
+  .d1{--dc:var(--d1)}.d2{--dc:var(--d2)}.d3{--dc:var(--d3)}
+  .dia-tarj img{width:100%;height:180px;object-fit:cover;display:block} .dt-num{position:absolute;left:14px;top:14px;display:flex;flex-direction:column;align-items:center;min-width:58px;padding:8px 8px 9px;border-radius:12px;background:var(--dc);color:#fff;font:600 .82rem/1 var(--letra)}
+  .dt-num b{font-size:2rem;line-height:.95;font-weight:600} .dt-txt{display:flex;flex-direction:column;gap:5px;padding:16px 18px 20px} .dt-txt small{font-weight:600;font-size:.88rem} .dt-txt>b{font-size:1.35rem;line-height:1.15;font-weight:600;text-wrap:balance} .dt-txt>span{font-size:.93rem;line-height:1.4}
+  @media(max-width:760px){.dias-tarj{grid-template-columns:1fr;gap:12px}.dia-tarj{flex-direction:row;min-height:150px}.dia-tarj img{position:absolute;right:0;top:0;width:36%;height:100%}.dt-txt{width:64%;padding:16px 14px 16px 88px}.dia-tarj .dt-num{left:0;top:0;bottom:0;border-radius:0;justify-content:center;min-width:74px}.dt-txt>b{font-size:1.2rem}}
+  .antes{margin-top:36px;border-radius:18px;background:var(--card);border:1px solid var(--linea);padding:22px;box-shadow:var(--sombra);scroll-margin-top:76px} .antes h2{display:flex;justify-content:space-between;align-items:baseline;gap:10px} .antes h2 span{font:600 .92rem/1 var(--letra);color:var(--tinta2);white-space:nowrap} .antes>p{color:var(--tinta2);margin:0 0 6px}
+  .antes ul{list-style:none;padding:0;margin:0} .antes li{display:grid;grid-template-columns:44px 1fr auto;gap:8px;align-items:center;padding:13px 0;border-top:1px solid var(--linea)} .antes li p{margin:2px 0 0;font-size:.92rem;color:var(--tinta2);line-height:1.4}
+  .an-ok{width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center;margin-left:-8px} .an-ok::before{content:'';width:24px;height:24px;border-radius:7px;border:2px solid var(--tinta2);display:grid;place-items:center;color:#fff;font:700 .95rem/1 var(--letra)} .hecho .an-ok::before{content:'✓';background:var(--d3);border-color:var(--d3)} .hecho b{text-decoration:line-through;color:var(--tinta2)}
+  .an-ir{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:var(--oro);color:#fff;font-weight:600;font-size:.9rem;text-decoration:none}
+  .puertas{gap:12px;margin-bottom:20px} .puertas a{border-radius:14px;min-height:150px;box-shadow:none;font-family:var(--letra)}
+
+  /* cada día */
+  .dia-cab{position:relative;display:flex;align-items:flex-end;min-height:270px;border-radius:18px;overflow:hidden;color:#fff;margin:0 0 18px;background:var(--dc)} .dia-cab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover} .dia-cab::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 25%,rgba(10,14,28,.86))}
+  .dia-cab>div{position:relative;z-index:1;padding:20px} .dia-cab .dt-num{z-index:1;left:18px;top:18px} .dia-cab small{font-size:.95rem;font-weight:600} .dia-cab h2{color:#fff;margin:4px 0 0}
+  .rutas{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px} .rutas a{display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border-radius:10px;background:var(--dc);color:#fff;font-weight:600;font-size:.92rem;text-decoration:none}
+  .paradas{list-style:none;margin:0;padding:0} .parada{position:relative;display:grid;grid-template-columns:58px 1fr;gap:14px;padding:0 0 14px} .parada::before{content:'';position:absolute;left:28px;top:30px;bottom:-4px;width:2px;background:var(--linea)} .parada:last-child::before{display:none}
+  .p-hora{position:relative;align-self:start;text-align:center;font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums;padding:5px 0;border-radius:8px;background:var(--crema);color:var(--tinta)} .p-comer .p-hora{background:var(--limon);color:#1b2333} .p-ver .p-hora{background:var(--oro-suave);color:var(--teca)}
+  .p-caja{background:var(--card);border:1px solid var(--linea);border-radius:14px;padding:14px 16px 16px;box-shadow:var(--sombra);min-width:0} .p-caja::after{content:'';display:block;clear:both} .p-caja>img{float:right;width:88px;height:88px;object-fit:cover;border-radius:10px;margin:0 0 8px 12px} .p-caja h4{font:700 1.06rem/1.25 var(--letra);margin:0 0 5px;color:var(--tinta)} .p-caja p{margin:0;font-size:.96rem;color:var(--tinta2);line-height:1.5}
+  .p-caja .p-ojo{color:var(--tinta);font-weight:600;margin-top:7px} .seguro{display:inline-block;margin-top:8px;font-size:.86rem;font-weight:600;color:var(--verde)} .p-caja .s-bot{clear:both}
+  .toca .p-caja{outline:3px solid var(--limon)}
+  .s-bot a,.s-bot .marcar{border-radius:10px;min-height:44px} .s-bot a[href^="tel:"]{background:var(--card);color:var(--mar);border-color:var(--linea)}
+  .dos-planes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0} .dos-planes>div{border-radius:14px;padding:18px;background:var(--oro-suave)} .dos-planes h4{font:700 1.06rem/1.3 var(--letra);margin:0 0 6px;color:var(--tinta)} .dos-planes p{margin:0;font-size:.96rem} @media(max-width:760px){.dos-planes{grid-template-columns:1fr}}
+
+  /* qué abre */
+  .abre-dia h3{font:700 1.06rem/1.3 var(--letra);margin:22px 0 4px} .abre-lista{list-style:none;margin:0;padding:0} .abre-lista li{display:grid;grid-template-columns:1fr auto;gap:0 14px;align-items:center;padding:7px 0;border-bottom:1px solid var(--linea)} .abre-lista a{grid-row:1/3;display:flex;align-items:center;min-height:44px;color:var(--tinta);font-weight:600;text-decoration:none} .abre-lista span,.abre-lista i{text-align:right;font-style:normal;font-size:.92rem;line-height:1.35;max-width:46vw} .abre-lista i{font-size:.82rem;font-weight:600;color:var(--tinta2)} .ab-si i{color:var(--verde)} .ab-si i::before{content:'✓ '} .ab-no a{color:var(--tinta2);text-decoration:line-through} .ab-no i{color:var(--d1)} html[data-tema="oscuro"] .ab-no i{color:#ff9d80}
+
+  /* lo heredado, al nuevo aire */
+  .banner,.podio-col,.probar-item,.plan-card,#listaSitios>li{border-radius:14px} .podio-cab{text-transform:none;letter-spacing:0;font:700 1.06rem/1.3 var(--letra);color:var(--tinta)} .podio a{border:0;color:var(--mar)} .s-cab .nombre,.dia h4{color:var(--tinta)} .sitios .pedir,.s-cuerpo .pedir{border-left:0;border-radius:10px;background:var(--oro-suave);color:var(--tinta)}
+  main section>.tip,.plan-card>.tip{border-left:0} .presu-nota{font-style:normal} .ruta-pasos{font-family:var(--letra)}
+  @media(max-width:760px){.subnav{gap:6px} .subnav a{padding:0 12px;font-size:.88rem} .rutas a{flex:1 1 0;justify-content:center;padding:0 8px;white-space:nowrap}}
+  @media(min-width:761px){.buscador input{width:230px}}
+</style>
 </head>
 <body>
 
 <header class="hero">
   <a class="otras-guias" href="../index.html" style="position:absolute;top:14px;left:14px;z-index:2;background:rgba(0,0,0,.45);color:#fff;text-decoration:none;font:600 .85rem/1 -apple-system,'Segoe UI',sans-serif;padding:11px 14px;border-radius:999px">‹ Todas las guías</a>
   <div class="hero-inner">
-    <div class="fechas">Para Antonio y Álvaro</div>
-    <h1>Palermo a bocados</h1>
-    <p class="sub">Una ciudad que se come de pie, por la calle y a cualquier hora. Y dormís al lado
-    de Ballarò, su mercado más vivo: bajáis a la calle y ya estáis comiendo.</p>
+    <div class="fechas">Antonio y Álvaro · 30 dic – 1 ene</div>
+    <h1>Palermo<br>a bocados</h1>
   </div>
 </header>
 
 <nav class="sans"><div class="nav-inner"><div class="wrap tabs">
-  <a href="#inicio" data-v="inicio"><i>🏠</i>Inicio</a>
-  <a href="#dias" data-v="dias"><i>🗓️</i>Días</a>
-  <a href="#comer" data-v="comer"><i>🍽️</i>Comer</a>
-  <a href="#probar" data-v="probar"><i>🍋</i>Probar</a>
-  <a href="#mapa" data-v="ver"><i>🏛️</i>Ver</a>
-  <a href="#transporte" data-v="info"><i>ℹ️</i>Info</a>
+  <a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a>
+  <a href="#dia1" data-v="dias" id="tabDias"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span>Días</span></a>
+  <button class="tab-cerca" type="button" onclick="abrirCerca()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span>Cerca</span></button>
+  <a href="#comer" data-v="comer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v7a2 2 0 0 0 2 2v9M5 3v5M9 3v9M11 3v7a2 2 0 0 1-2 2M17 21v-7h-2V7c0-2.500 1-4 2-4z"/></svg><span>Comer</span></a>
+  <a href="#mapa" data-v="ver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9 12 4l8 5zM5 20h14M7 9v8M12 9v8M17 9v8"/></svg><span>Ver</span></a>
 </div>
   <div class="buscador sans">
     <span class="lupa">🔍</span>
-    <input id="buscar" type="search" placeholder="Buscar…" aria-label="Buscar en la guía" autocomplete="off">
+    <input id="buscar" type="search" placeholder="Buscar plato, sitio…" aria-label="Buscar en la guía" autocomplete="off">
     <div class="resultados" id="resultados"></div>
   </div>
-  <button class="gps-btn" type="button" onclick="abrirCerca()">📍 Cerca</button>
+  <a class="info-btn" href="#transporte" data-v="info" aria-label="Información práctica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.800v.2"/></svg><span>Info</span></a>
   <button id="tema" class="tema-btn sans" aria-label="Cambiar a modo oscuro">☾</button>
 </div></nav>
 
@@ -1220,90 +1299,135 @@
 <div class="subnav chips sans" id="subnav" hidden></div>
 
 <section class="resumen" id="inicio" data-v="inicio">
-  <button class="gps-grande sans" type="button" onclick="abrirCerca()"><span>📍</span><b>¿Qué tengo cerca?</b><small>El GPS os dice qué hay al lado y si está abierto</small></button>
-  <div class="puertas">
-    <a href="#dias"><img src="img/ballaro.jpg" alt=""><b>Plan por días</b><span>Cinco días contados, de la mañana a la noche</span></a>
-    <a href="#comer"><img src="img/comer.jpg" alt=""><b>Dónde comer</b><span>Los tres mejores de cada cosa, y todos los demás</span></a>
-    <a href="#probar"><img src="img/platos/arancina.jpg" alt=""><b>Qué probar</b><span>Los platos con foto, para ir tachando</span></a>
-    <a href="#callejera"><img src="img/platos/pane-panelle.jpg" alt=""><b>Ruta callejera</b><span>Siete paradas desde la puerta de casa</span></a>
-    <a href="#mapa"><img src="img/catedral.jpg" alt=""><b>Qué ver</b><span>Por barrios, con mapa</span></a>
-    <a href="#transporte"><img src="img/mondello.jpg" alt=""><b>Info</b><span>Aeropuerto, frases, tiempo y consejos</span></a>
+  <div class="ahora" id="ahora" aria-live="polite"><small>Vuestro viaje</small><b>Tres días en Palermo, con Nochevieja en medio</b></div>
+
+  <h2>El plan</h2>
+  <div class="dias-tarj">
+    <a class="dia-tarj d1" href="#dia1" data-fecha="2026-12-30"><img src="img/ballaro.jpg" alt=""><span class="dt-num"><b>30</b>dic</span><span class="dt-txt"><small>Miércoles</small><b>Vuestro barrio y los mosaicos de oro</b><span>Ballarò, la Capilla Palatina y cena siciliana</span></span></a>
+    <a class="dia-tarj d2" href="#dia2" data-fecha="2026-12-31"><img src="img/politeama.jpg" alt=""><span class="dt-num"><b>31</b>dic</span><span class="dt-txt"><small>Jueves</small><b>Mercado, tejados y Nochevieja en la plaza</b><span>El Capo, la Catedral y el concierto de la RAI</span></span></a>
+    <a class="dia-tarj d3" href="#dia3" data-fecha="2027-01-01"><img src="img/cala.jpg" alt=""><span class="dt-num"><b>1</b>ene</span><span class="dt-txt"><small>Viernes</small><b>Año Nuevo sin prisa</b><span>Un claustro, comida de trattoria y el mar</span></span></a>
   </div>
-  <div class="kicker">El viaje, de un vistazo</div>
-  <h2>Dormís al lado del mercado</h2>
-  <p class="intro">Via Albergheria está en <b>Ballarò</b>, en pleno centro. Casi todo queda a menos de media hora andando.</p>
-  <ol class="linea-dias">
-    <li><a href="#dia1"><b>Día 1 · Vuestro barrio y los reyes normandos</b><span>Ballarò, la Capilla Palatina y vino siciliano</span></a></li>
-    <li><a href="#dia2"><b>Día 2 · Tejados, cúpulas rojas y el mercado del Capo</b><span>La Catedral, el Capo y un cannolo en un convento</span></a></li>
-    <li><a href="#dia3"><b>Día 3 · La Kalsa, el puerto viejo y noche de brasas</b><span>Palacios de día, Vucciria de noche</span></a></li>
-    <li><a href="#dia4"><b>Día 4 · Mosaicos en Monreale y tarde de mar</b><span>Monreale por la mañana, Mondello por la tarde</span></a></li>
-    <li><a href="#dia5"><b>Día 5 · Cefalù, en tren</b><span>Un pueblo con playa, catedral y un peñón encima</span></a></li>
+
+  <div class="antes" id="antes">
+    <h2>Antes de ir <span id="antesCuenta"></span></h2>
+    <p>Con las fiestas de por medio, esto no se puede dejar para allí.</p>
+    <ul>
+    <li data-id="rai"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: Entradas para Nochevieja"></button><div><b>Entradas para Nochevieja</b><p>Gratis, <b>solo el lunes 28 de diciembre de 15:00 a 20:00</b>. Dos por persona. Cread antes la cuenta.</p></div><a class="an-ir" href="https://www.vivaticket.com/it/ticket/capodanno-2027-l-anno-che-verra/329595" target="_blank" rel="noopener">Vivaticket</a></li>
+    <li data-id="cascinari"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: Comida del día 1: Ai Cascinari"></button><div><b>Comida del día 1: Ai Cascinari</b><p>De 12:30 a 14:30. Lo más urgente después de las entradas.</p></div><a class="an-ir" href="tel:+390916519804">Llamar</a></li>
+    <li data-id="buatta"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: Cena del 30: Buatta"></button><div><b>Cena del 30: Buatta</b><p>O la del 31, si no conseguís entrada.</p></div><a class="an-ir" href="tel:+39091322378">Llamar</a></li>
+    <li data-id="alivi"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: Cena del 1: Pane e Alivi"></button><div><b>Cena del 1: Pane e Alivi</b><p>Abre de 19 a 23:30.</p></div><a class="an-ir" href="tel:+390917842934">Llamar</a></li>
+    <li data-id="palatina"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: Entrada de la Capilla Palatina"></button><div><b>Entrada de la Capilla Palatina</b><p>Para el miércoles 30 por la tarde.</p></div><a class="an-ir" href="https://www.federicosecondo.org/" target="_blank" rel="noopener">Web oficial</a></li>
+    <li data-id="movil"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: Guardar la guía en el móvil"></button><div><b>Guardar la guía en el móvil</b><p>Funciona sin datos, con el GPS incluido.</p></div><a class="an-ir" href="#offline">Guardar</a></li>
+    </ul>
+  </div>
+
+  <h2>A mano</h2>
+  <div class="puertas">
+    <a href="#probar"><img src="img/platos/arancina.jpg" alt=""><b>Qué probar</b><span>Platos con foto, para ir tachando</span></a>
+    <a href="#comer"><img src="img/comer.jpg" alt=""><b>Los mejores</b><span>Tres de cada cosa</span></a>
+    <a href="#abre"><img src="img/vucciria.jpg" alt=""><b>¿Qué abre?</b><span>El 31 y el día 1</span></a>
+    <a href="#callejera"><img src="img/platos/pane-panelle.jpg" alt=""><b>Ruta callejera</b><span>Siete paradas desde casa</span></a>
+    <a href="#mapa"><img src="img/canti.jpg" alt=""><b>Qué ver</b><span>Por barrios, con mapa</span></a>
+    <a href="#frases"><img src="img/ballaro.jpg" alt=""><b>Frases</b><span>Para pedir sin señalar</span></a>
+  </div>
+</section>
+
+<section id="dia1" class="etapa-sec dia-sec d1" data-v="dias" data-t="Mié 30" data-dia-fecha="2026-12-30">
+  <div class="dia-cab"><img src="img/ballaro.jpg" alt=""><span class="dt-num"><b>30</b>dic</span><div><small>Miércoles<span class="clima" data-clima="2026-12-30"></span></small><h2>Vuestro barrio y los mosaicos de oro</h2></div></div>
+  <p class="intro">Un miércoles normal, con todo abierto: es el día del mercado. Si llegáis por la tarde, empezad por la Capilla, que cierra la puerta a las 16:30.</p>
+  <div class="rutas sans"><a href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=38.11098,13.36265&waypoints=38.11005%2C13.35832%7C38.11136%2C13.36158%7C38.11331%2C13.36118" target="_blank" rel="noopener">🚶 Mañana a pie</a><a href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=38.11710,13.36518&waypoints=38.11121%2C13.35339%7C38.11402%2C13.35985" target="_blank" rel="noopener">🌙 Tarde y noche</a></div>
+  <ol class="paradas">
+      <li class="parada p-comer" data-h="10:00"><span class="p-hora">10:00</span><div class="p-caja"><img src="img/platos/sfincione.jpg" alt="" loading="lazy" width="96" height="96"><h4>Sfincione para desayunar</h4><p>En vuestra calle, en el número 10. Una porción caliente: masa gruesa, tomate, cebolla y anchoa.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Forno%20Storico%20Pietro%20Marino%2C%20Via%20Albergheria%2010%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="10:30"><span class="p-hora">10:30</span><div class="p-caja"><img src="img/ballaro.jpg" alt="" loading="lazy" width="96" height="96"><h4>Mercado de Ballarò</h4><p>Cruzadlo despacio y picad algo frito: panelle, crocchè. Preguntad el precio antes de que lo preparen.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Mercado%20de%20Ballar%C3%B2%2C%20Piazza%20Ballar%C3%B2%2C%20Via%20Ballar%C3%B2%20y%20Piazza%20del%20Carmine%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-ver" data-h="12:00"><span class="p-hora">12:00</span><div class="p-caja"><h4>Casa Professa</h4><p>Una iglesia forrada de mármoles de colores, al lado del mercado. Media hora.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Ges%C3%B9%2C%20Piazza%20Casa%20Professa%2021%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="13:00"><span class="p-hora">13:00</span><div class="p-caja"><img src="img/platos/caponata.jpg" alt="" loading="lazy" width="96" height="96"><h4>Comida en Calessino</h4><p>De mediodía y sin ceremonia. Calamar a la plancha o la pasta del día. El viernes cierra, así que es hoy.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Calessino%2C%20Via%20Giovanni%20Naso%205%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a><a href="tel:+393249566811">📞 Reservar</a></div></div></li>
+      <li class="parada p-ver" data-h="15:00"><span class="p-hora">15:00</span><div class="p-caja"><img src="img/palatina.jpg" alt="" loading="lazy" width="96" height="96"><h4>Capilla Palatina</h4><p>Lo más impresionante de Palermo: mosaicos dorados y techo árabe. Los miércoles no se ven los aposentos reales, solo la capilla.</p><p class="p-ojo">Última entrada a las 16:30. Hombros y rodillas cubiertos.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20y%20Capilla%20Palatina%2C%20Piazza%20del%20Parlamento%201%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="18:30"><span class="p-hora">18:30</span><div class="p-caja"><img src="img/platos/marsala.jpg" alt="" loading="lazy" width="96" height="96"><h4>Una copa en Scecco Rampante</h4><p>Vino de productores sicilianos pequeños, a un paseo de casa.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Scecco%20Rampante%2C%20Piazzetta%20Pietro%20Speciale%203%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="20:30"><span class="p-hora">20:30</span><div class="p-caja"><img src="img/platos/anelletti.jpg" alt="" loading="lazy" width="96" height="96"><h4>Cena en Buatta</h4><p>Los clásicos de aquí, sentados: bucatini con sardinas e hinojo, anelletti, sarde a beccafico.</p><p class="p-ojo">Reservad.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Buatta%20Cucina%20Popolana%2C%20Via%20Vittorio%20Emanuele%20176%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a><a href="tel:+39091322378">📞 Reservar</a></div></div></li>
   </ol>
-
-  <div class="tip"><b>Tres cosas que os ahorran disgustos:</b> los mercados son de <b>mañana</b>; el <b>domingo</b> cierra buena parte de los
-  puestos; y si el pescado va <b>al peso</b>, preguntad el total antes de que lo corten.</div>
+  
 </section>
 
-<section id="dias" class="etapa-sec" data-v="dias" data-t="Plan por días">
-  <div class="kicker">Sin prisa y comiendo</div>
-  <h2>Plan por días</h2>
-  <p class="intro">Cambiad el orden como queráis: cada día dice cuándo hacerlo para no encontraros nada cerrado. Todo lo subrayado se abre en Maps.</p>
-  <div class="chips sans" id="chipsDia"><button data-d="dia1">Día 1</button><button data-d="dia2">Día 2</button><button data-d="dia3">Día 3</button><button data-d="dia4">Día 4</button><button data-d="dia5">Día 5</button></div>
-  <article class="dia-plan" id="dia1">
-    <div class="banner"><img loading="lazy" decoding="async" src="img/ballaro.jpg" alt="El mercado de Ballarò, a un paseo de casa"><div class="pie">El mercado de Ballarò, a un paseo de casa</div></div>
-    <h3>Día 1 · Vuestro barrio y los reyes normandos</h3>
-    <p class="fechas-chip">Id lunes, jueves, viernes o sábado</p>
-    <div class="momento"><b>Mañana</b><p>Desayunad una porción de <b>sfincione</b> en vuestra misma calle, en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Forno%20Storico%20Pietro%20Marino%2C%20Via%20Albergheria%2010%2C%20Palermo" target="_blank" rel="noopener">Pietro Marino</a>. De ahí, a primera hora, a la <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20y%20Capilla%20Palatina%2C%20Piazza%20del%20Parlamento%201%2C%20Palermo" target="_blank" rel="noopener">Capilla Palatina</a>: mosaicos dorados y techo árabe. Al lado está el jardín de <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=San%20Giovanni%20degli%20Eremiti%2C%20Via%20dei%20Benedettini%2020%2C%20Palermo" target="_blank" rel="noopener">San Giovanni degli Eremiti</a>.</p></div>
-    <div class="momento"><b>Mediodía</b><p>Bajad al <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Mercado%20de%20Ballar%C3%B2%2C%20Piazza%20Ballar%C3%B2%2C%20Via%20Ballar%C3%B2%20y%20Piazza%20del%20Carmine%2C%20Palermo" target="_blank" rel="noopener">mercado de Ballarò</a> cuando está más vivo y comed en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Calessino%2C%20Via%20Giovanni%20Naso%205%2C%20Palermo" target="_blank" rel="noopener">Calessino</a>, de mediodía y sin ceremonia.</p></div>
-    <div class="momento"><b>Tarde</b><p>La <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Ges%C3%B9%2C%20Piazza%20Casa%20Professa%2021%2C%20Palermo" target="_blank" rel="noopener">Casa Professa</a>, forrada de mármoles de colores (cierra a las 16:30). Luego, siesta: la casa está al lado.</p></div>
-    <div class="momento"><b>Noche</b><p>Una copa de vino siciliano en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Scecco%20Rampante%2C%20Piazzetta%20Pietro%20Speciale%203%2C%20Palermo" target="_blank" rel="noopener">Scecco Rampante</a>. De jueves a sábado, cena en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Bersagliere%2C%20Via%20San%20Nicol%C3%B2%20all%27Albergheria%2038%2C%20Palermo" target="_blank" rel="noopener">Bersagliere</a>; el lunes, en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Moltivolti%2C%20Via%20Giuseppe%20Mario%20Puglia%2021%2C%20Palermo" target="_blank" rel="noopener">Moltivolti</a>.</p></div>
-    <div class="tip">Comprad antes la entrada de la Capilla. Hombros y rodillas cubiertos.</div>
-  </article>
-  <article class="dia-plan" id="dia2">
-    <div class="banner"><img loading="lazy" decoding="async" src="img/cupulas.jpg" alt="La Martorana y las cúpulas rojas de San Cataldo"><div class="pie">La Martorana y las cúpulas rojas de San Cataldo</div></div>
-    <h3>Día 2 · Tejados, cúpulas rojas y el mercado del Capo</h3>
-    <p class="fechas-chip">Id de miércoles a sábado</p>
-    <div class="momento"><b>Mañana</b><p>Los <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Catedral%20y%20sus%20tejados%2C%20Via%20Vittorio%20Emanuele%20490%2C%20Palermo" target="_blank" rel="noopener">tejados de la Catedral</a> a las 9:30, recién abiertos. Después, el <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Mercado%20del%20Capo%2C%20Via%20Porta%20Carini%20y%20Via%20Cappuccinelle%2C%20Palermo" target="_blank" rel="noopener">mercado del Capo</a>: tiene que ser <b>antes de la una</b>.</p></div>
-    <div class="momento"><b>Mediodía</b><p>Comed de pie en el mercado, o acercaos a <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Panelle%20e%20Crocch%C3%A8%20%E2%80%93%20No%20Zu%20Tot%C3%B2%2C%20Via%20dei%20Candelai%203/5%2C%20Palermo" target="_blank" rel="noopener">No Zu Totò</a> a por un pan con <b>panelle y crocchè</b>.</p></div>
-    <div class="momento"><b>Tarde</b><p>Los <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Quattro%20Canti%20y%20Fontana%20Pretoria%2C%20Piazza%20Vigliena%20y%20Piazza%20Pretoria%2C%20Palermo" target="_blank" rel="noopener">Quattro Canti</a>, los mosaicos de <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=La%20Martorana%2C%20Piazza%20Bellini%203%2C%20Palermo" target="_blank" rel="noopener">La Martorana</a> y las cúpulas rojas de <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=San%20Cataldo%2C%20Piazza%20Bellini%203%2C%20Palermo" target="_blank" rel="noopener">San Cataldo</a>. Terminad con un <b>cannolo</b> en el claustro de <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=I%20Segreti%20del%20Chiostro%2C%20Piazza%20Bellini%201%2C%20Palermo" target="_blank" rel="noopener">I Segreti del Chiostro</a>, que cierra a las 17:30.</p></div>
-    <div class="momento"><b>Noche</b><p>Cena en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Ai%20Cascinari%2C%20Via%20d%27Ossuna%2043/45%2C%20Palermo" target="_blank" rel="noopener">Ai Cascinari</a>, cocina palermitana de manual. De postre, <b>brioche con helado</b> en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Cappadonia%20Gelati%2C%20Via%20Vittorio%20Emanuele%20401%2C%20Palermo" target="_blank" rel="noopener">Cappadonia</a>.</p></div>
-    <div class="tip">Reservad Ai Cascinari: +39 091 651 9804.</div>
-  </article>
-  <article class="dia-plan" id="dia3">
-    <div class="banner"><img loading="lazy" decoding="async" src="img/cala.jpg" alt="La Cala, el puerto viejo"><div class="pie">La Cala, el puerto viejo</div></div>
-    <h3>Día 3 · La Kalsa, el puerto viejo y noche de brasas</h3>
-    <p class="fechas-chip">Id de martes a sábado; mejor de jueves a sábado</p>
-    <div class="momento"><b>Mañana</b><p>El <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Palazzo%20Abatellis%2C%20Via%20Alloro%204%2C%20Palermo" target="_blank" rel="noopener">Palazzo Abatellis</a>, pequeño y con dos obras maestras. Luego, los ficus gigantes del <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Jard%C3%ADn%20Bot%C3%A1nico%2C%20Via%20Lincoln%202%2C%20Palermo" target="_blank" rel="noopener">Jardín Botánico</a>.</p></div>
-    <div class="momento"><b>Mediodía</b><p>Pan con panelle en la plaza, en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Friggitoria%20Chiluzzo%2C%20Piazza%20della%20Kalsa%2011%2C%20Palermo" target="_blank" rel="noopener">Chiluzzo</a>. Si os atrevéis con el <b>bocadillo de bazo</b>, el bueno es el de <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Pani%20ca%27%20Meusa%20Porta%20Carbone%2C%20Via%20Cala%2062%2C%20Palermo" target="_blank" rel="noopener">Porta Carbone</a>, frente al puerto.</p></div>
-    <div class="momento"><b>Tarde</b><p><a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Palazzo%20Butera%2C%20Via%20Butera%2018%2C%20Palermo" target="_blank" rel="noopener">Palazzo Butera</a> una hora larga antes de que caiga el sol, y paseo junto al mar por <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=La%20Cala%2C%20Porta%20Felice%20y%20Foro%20Italico%2C%20Foro%20Italico%20Umberto%20I%2C%20Palermo" target="_blank" rel="noopener">el Foro Italico y la Cala</a>.</p></div>
-    <div class="momento"><b>Noche</b><p>Cena en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Buatta%20Cucina%20Popolana%2C%20Via%20Vittorio%20Emanuele%20176%2C%20Palermo" target="_blank" rel="noopener">Buatta</a>. Después, la <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=La%20Vucciria%2C%20Piazza%20Caracciolo%2C%20Palermo" target="_blank" rel="noopener">Vucciria</a>: <b>stigghiola</b> a la brasa y un vasito en la <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Taverna%20Azzurra%2C%20Discesa%20Maccherronai%209%2C%20Palermo" target="_blank" rel="noopener">Taverna Azzurra</a>, antes de las once.</p></div>
-    <div class="tip">En los puestos de brasa, preguntad el precio antes de pedir.</div>
-  </article>
-  <article class="dia-plan" id="dia4">
-    <div class="banner"><img loading="lazy" decoding="async" src="img/mondello.jpg" alt="La bahía de Mondello"><div class="pie">La bahía de Mondello</div></div>
-    <h3>Día 4 · Mosaicos en Monreale y tarde de mar</h3>
-    <p class="fechas-chip">Id de martes a viernes</p>
-    <div class="momento"><b>Mañana</b><p>Autobús 389 desde Piazza Indipendenza, cerca de casa, hasta <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Monreale%3A%20catedral%20de%20los%20mosaicos%20y%20claustro%2C%20Piazza%20Guglielmo%20II%2C%20Monreale" target="_blank" rel="noopener">Monreale</a>. Id pronto: la catedral cierra de 12:45 a 14:00.</p></div>
-    <div class="momento"><b>Mediodía</b><p>Vuelta al centro y autobús 806 a <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Playa%20de%20Mondello%2C%20Viale%20Regina%20Elena%2C%20Mondello%2C%20Palermo" target="_blank" rel="noopener">Mondello</a>. Pescado en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=L%27angolo%20di%20Mondello%20%E2%80%93%20Trattoria%20da%20Franco%2C%20Via%20Mondello%2015%2C%20Palermo" target="_blank" rel="noopener">Trattoria da Franco</a>, que da comidas hasta las 15:30.</p></div>
-    <div class="momento"><b>Tarde</b><p>Paseo por la bahía y <b>brioche con helado</b> en el <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Bar%20Galatea%2C%20Viale%20Galatea%2057%2C%20Palermo" target="_blank" rel="noopener">Bar Galatea</a>.</p></div>
-    <div class="momento"><b>Noche</b><p>Copa en la <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Enoteca%20Picone%2C%20Via%20Guglielmo%20Marconi%2036%2C%20Palermo" target="_blank" rel="noopener">Enoteca Picone</a> y cena de pescado en <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Osteria%20Mercede%2C%20Via%20Sammartino%201%2C%20Palermo" target="_blank" rel="noopener">Osteria Mercede</a>.</p></div>
-    <div class="tip">El 389 ha cambiado varias veces este año: comprobadlo el mismo día. Mercede se reserva por teléfono: +39 091 332243.</div>
-  </article>
-  <article class="dia-plan" id="dia5">
-    <div class="banner"><img loading="lazy" decoding="async" src="img/cefalu.jpg" alt="Cefalù, a unos 50 minutos en tren"><div class="pie">Cefalù, a unos 50 minutos en tren</div></div>
-    <h3>Día 5 · Cefalù, en tren</h3>
-    <p class="fechas-chip">Id cualquier día; el domingo hay menos trenes</p>
-    <div class="momento"><b>Mañana</b><p>Tren directo a <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Cefal%C3%B9%2C%20Piazza%20del%20Duomo%2C%20Cefal%C3%B9" target="_blank" rel="noopener">Cefalù</a> y subida a la <b>Rocca</b> antes de que apriete el sol. En invierno la última entrada es a las 15.</p></div>
-    <div class="momento"><b>Mediodía</b><p>Comida en el pueblo, y la catedral.</p></div>
-    <div class="momento"><b>Tarde</b><p>Playa o paseo por el puerto viejo, y tren de vuelta.</p></div>
-    <div class="momento"><b>Noche</b><p>Para despediros, <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Aja%20Mola%2C%20Via%20dei%20Cassari%2039%2C%20Palermo" target="_blank" rel="noopener">Aja Mola</a>: pescado en versión moderna, junto a la Cala.</p></div>
-    <div class="tip">Aja Mola se reserva por la web.</div>
-  </article>
-  <div class="tip"><b>Si llueve.</b> Plan de interior: la <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20y%20Capilla%20Palatina%2C%20Piazza%20del%20Parlamento%201%2C%20Palermo" target="_blank" rel="noopener">Capilla Palatina</a>, la <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Galer%C3%ADa%20de%20Arte%20Moderno%2C%20Via%20Sant%27Anna%2021%2C%20Palermo" target="_blank" rel="noopener">Galería de Arte Moderno</a> (abre todos los días) y, de martes a sábado, el <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Museo%20de%20las%20Marionetas%20y%20funci%C3%B3n%20de%20pupi%2C%20Piazzetta%20Antonio%20Pasqualino%205%2C%20Palermo" target="_blank" rel="noopener">Museo de las Marionetas</a> con la función de las 17.</div>
-
+<section id="dia2" class="etapa-sec dia-sec d2" data-v="dias" data-t="Jue 31" data-dia-fecha="2026-12-31">
+  <div class="dia-cab"><img src="img/politeama.jpg" alt=""><span class="dt-num"><b>31</b>dic</span><div><small>Jueves<span class="clima" data-clima="2026-12-31"></span></small><h2>Mercado, tejados y Nochevieja en la plaza</h2></div></div>
+  <p class="intro">Mañana de mercado y vistas, siesta, y a la calle. Hoy muchos sitios cierran antes: no dejéis la comida para tarde.</p>
+  <div class="rutas sans"><a href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=38.11579,13.36131&waypoints=38.11862%2C13.35407%7C38.11432%2C13.35603%7C38.11474%2C13.36289" target="_blank" rel="noopener">🚶 Mañana a pie</a><a href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=38.12478,13.35599&waypoints=38.11538%2C13.36287%7C38.11850%2C13.36117" target="_blank" rel="noopener">🌙 Tarde y noche</a></div>
+  <ol class="paradas">
+      <li class="parada p-comer" data-h="9:00"><span class="p-hora">9:00</span><div class="p-caja"><img src="img/pescado-capo.jpg" alt="" loading="lazy" width="96" height="96"><h4>Mercado del Capo</h4><p>Pescado, verdura y fritos recién hechos. Id pronto: a mediodía recogen, y en Nochevieja quizá antes.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Mercado%20del%20Capo%2C%20Via%20Porta%20Carini%20y%20Via%20Cappuccinelle%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-ver" data-h="10:30"><span class="p-hora">10:30</span><div class="p-caja"><img src="img/catedral.jpg" alt="" loading="lazy" width="96" height="96"><h4>Tejados de la Catedral</h4><p>Se sube a la azotea y se ve la ciudad entera. La entrada de solo tejados cuesta 7 €.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Catedral%20y%20sus%20tejados%2C%20Via%20Vittorio%20Emanuele%20490%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-ver" data-h="11:45"><span class="p-hora">11:45</span><div class="p-caja"><img src="img/cupulas.jpg" alt="" loading="lazy" width="96" height="96"><h4>Quattro Canti y las cúpulas rojas</h4><p>El cruce barroco, la fuente Pretoria, los mosaicos de la Martorana y San Cataldo. Está todo junto.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=La%20Martorana%2C%20Piazza%20Bellini%203%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="13:00"><span class="p-hora">13:00</span><div class="p-caja"><img src="img/canti.jpg" alt="" loading="lazy" width="96" height="96"><h4>Comida en Bisso Bistrot</h4><p>En los mismos Quattro Canti. Hoy cierra a las 18, así que solo vale para comer.</p><span class="seguro">✓ Horario de fiesta publicado</span><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Bisso%20Bistrot%2C%20Via%20Maqueda%20172A%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a><a href="tel:+393281314595">📞 Reservar</a></div></div></li>
+      <li class="parada p-comer" data-h="15:00"><span class="p-hora">15:00</span><div class="p-caja"><img src="img/platos/cannolo.jpg" alt="" loading="lazy" width="96" height="96"><h4>Cannolo en un convento</h4><p>La dulcería del monasterio de Santa Caterina. El cannolo es enorme: uno para los dos, en el claustro.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=I%20Segreti%20del%20Chiostro%2C%20Piazza%20Bellini%201%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="18:00"><span class="p-hora">18:00</span><div class="p-caja"><img src="img/platos/arancina.jpg" alt="" loading="lazy" width="96" height="96"><h4>Cenar algo pronto</h4><p>Passìu, comida callejera hasta las 23, os queda de camino. En la plaza ya no se cena.</p><span class="seguro">✓ Horario de fiesta publicado</span><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Pass%C3%ACu%2C%20Via%20Bandiera%2039%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a><a href="tel:+393383022335">📞 Reservar</a></div></div></li>
+      <li class="parada p-ver" data-h="19:30"><span class="p-hora">19:30</span><div class="p-caja"><img src="img/politeama.jpg" alt="" loading="lazy" width="96" height="96"><h4>L’Anno che verrà, en el Politeama</h4><p>La Nochevieja de la RAI, en directo desde las 21 en la plaza. Id con tiempo: hay control en las entradas y no se ha publicado a qué hora abren.</p><p class="p-ojo">Es gratis, pero hace falta entrada con código QR.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Piazza%20Ruggero%20Settimo%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+  </ol>
+  <div class="dos-planes"><div><h4>¿Os quedáis sin entrada?</h4><p>Cenad sentados. <b>Buatta</b> y <b>Aja Mola</b> dan menú de Nochevieja a 130 € por persona, sin vino. Reservad ya.</p><div class="s-bot"><a href="tel:+39091322378">📞 Buatta</a><a href="tel:+390917296599">📞 Aja Mola</a><a href="https://ajamolapalermo.it/menu-capodanno-2026/" target="_blank" rel="noopener">Ver el menú</a></div></div>
+    <div><h4>Volver a casa</h4><p>Andando, una media hora por Via Maqueda, casi todo recto. Al llegar a Ballarò, por las calles con luz. La parada de tren Politeama está cerrada hasta el día 1 a las 9, y los taxis se cogen en Piazza Sturzo.</p></div></div>
 </section>
 
-<section id="probar" class="etapa-sec" data-v="probar">
+<section id="dia3" class="etapa-sec dia-sec d3" data-v="dias" data-t="Vie 1" data-dia-fecha="2027-01-01">
+  <div class="dia-cab"><img src="img/cala.jpg" alt=""><span class="dt-num"><b>1</b>ene</span><div><small>Viernes<span class="clima" data-clima="2027-01-01"></span></small><h2>Año Nuevo sin prisa</h2></div></div>
+  <p class="intro">Abre poco, pero lo bueno está cerca de casa. Lo único que no podéis improvisar hoy es la comida: reservadla ya.</p>
+  <div class="rutas sans"><a href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=38.11550,13.34995&waypoints=38.11766%2C13.36011%7C38.10957%2C13.35469" target="_blank" rel="noopener">🚶 Mañana a pie</a><a href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=38.11743,13.35864&waypoints=38.11183%2C13.33924%7C38.11966%2C13.37126%7C38.11475%2C13.35896" target="_blank" rel="noopener">🌙 Tarde y noche</a></div>
+  <ol class="paradas">
+      <li class="parada p-comer" data-h="10:00"><span class="p-hora">10:00</span><div class="p-caja"><img src="img/platos/cannolo.jpg" alt="" loading="lazy" width="96" height="96"><h4>Desayuno dulce</h4><p>Cannoli rellenos al momento en Via Maqueda. Hoy tiene puesto que abre de 10 a 24.</p><span class="seguro">✓ Horario de fiesta publicado</span><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Cannoli%20%26%20Co.%2C%20Via%20Maqueda%20266%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-ver" data-h="11:15"><span class="p-hora">11:15</span><div class="p-caja"><h4>San Giovanni degli Eremiti</h4><p>Cinco cúpulas rojas y un claustro con jardín, a dos pasos de casa.</p><span class="seguro">✓ Abre de 9 a 13</span><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=San%20Giovanni%20degli%20Eremiti%2C%20Via%20dei%20Benedettini%2020%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="12:45"><span class="p-hora">12:45</span><div class="p-caja"><img src="img/platos/pasta-sarde.jpg" alt="" loading="lazy" width="96" height="96"><h4>Comida en Ai Cascinari</h4><p>La mejor trattoria de la guía, y hoy da comidas de 12:30 a 14:30. Bucatini con sardinas e involtini de pez espada.</p><span class="seguro">✓ Horario de fiesta publicado</span><p class="p-ojo">Llamad antes del 31, que ese día cierra.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Ai%20Cascinari%2C%20Via%20d%27Ossuna%2043/45%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a><a href="tel:+390916519804">📞 Reservar</a></div></div></li>
+      <li class="parada p-ver" data-h="15:00"><span class="p-hora">15:00</span><div class="p-caja"><h4>Catacumbas de los Capuchinos</h4><p>Solo si os va lo macabro: miles de momias vestidas. Está cerca de la comida.</p><span class="seguro">✓ Abre en Año Nuevo</span><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Catacumbas%20de%20los%20Capuchinos%2C%20Piazza%20Cappuccini%201%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-ver" data-h="16:15"><span class="p-hora">16:15</span><div class="p-caja"><img src="img/cala.jpg" alt="" loading="lazy" width="96" height="96"><h4>Paseo junto al mar</h4><p>El puerto viejo y el paseo marítimo con la última luz. Anochece hacia las cinco.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=La%20Cala%2C%20Porta%20Felice%20y%20Foro%20Italico%2C%20Foro%20Italico%20Umberto%20I%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="18:00"><span class="p-hora">18:00</span><div class="p-caja"><img src="img/platos/granita.jpg" alt="" loading="lazy" width="96" height="96"><h4>Brioche con helado</h4><p>El mejor helado de la ciudad. Sin horario de fiesta publicado: miradlo en Maps antes de ir.</p><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Cappadonia%20Gelati%2C%20Via%20Vittorio%20Emanuele%20401%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a></div></div></li>
+      <li class="parada p-comer" data-h="20:00"><span class="p-hora">20:00</span><div class="p-caja"><img src="img/platos/busiate.jpg" alt="" loading="lazy" width="96" height="96"><h4>Cena en Pane e Alivi</h4><p>Hoy abre de 19 a 23:30. Si está lleno, Bisso Bistrot da cenas hasta las 23.</p><span class="seguro">✓ Horario de fiesta publicado</span><div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Pane%20e%20Alivi%2C%20Piazza%20Sant%27Onofrio%2017%2C%20Palermo" target="_blank" rel="noopener">📍 Maps</a><a href="tel:+390917842934">📞 Reservar</a></div></div></li>
+  </ol>
+  <div class="dos-planes"><div><h4>Concierto de Año Nuevo</h4><p>A las 18:30 en el <b>Teatro Massimo</b>, con orquesta y coro. Y a las 18, la Sinfónica Siciliana en el Politeama. Los dos son de pago.</p><div class="s-bot"><a href="https://www.teatromassimo.it/" target="_blank" rel="noopener">Entradas del Massimo</a></div></div>
+    <div><h4>Lo que se come hoy</h4><p><b>Lasagne cacate</b>, con ragú y ricotta: el plato de Año Nuevo en Palermo. De estas fechas son también el <b>buccellato</b>, un roscón relleno de higo, y las lentejas de medianoche.</p></div></div>
+</section>
+
+
+<section id="comer" class="etapa-sec" data-v="comer" data-t="Mejores">
+  <div class="kicker">Si solo vais a tres de cada cosa</div>
+  <h2>Los mejores</h2>
+  <div class="podio">
+    <div class="podio-col"><img src="img/platos/pane-meusa.jpg" alt="Pani ca meusa en bollo con sésamo y un gajo de limón" loading="lazy" width="800" height="600"><div class="podio-cab">🥙 De pie</div><ol>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Pani%20ca%27%20Meusa%20Porta%20Carbone%2C%20Via%20Cala%2062%2C%20Palermo" target="_blank" rel="noopener"><b>Pani ca' Meusa Porta Carbone</b></a> <small>el bocadillo de bazo, frente al puerto · la Kalsa y la Vucciria</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Friggitoria%20Chiluzzo%2C%20Piazza%20della%20Kalsa%2011%2C%20Palermo" target="_blank" rel="noopener"><b>Friggitoria Chiluzzo</b></a> <small>pane e panelle en la plaza · la Kalsa y la Vucciria</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Forno%20Storico%20Pietro%20Marino%2C%20Via%20Albergheria%2010%2C%20Palermo" target="_blank" rel="noopener"><b>Forno Storico Pietro Marino</b></a> <small>sfincione, en vuestra calle · Ballarò</small></li>
+    </ol></div>
+    <div class="podio-col"><img src="img/platos/anelletti.jpg" alt="Plato de anelletti al horno con ragú" loading="lazy" width="800" height="600"><div class="podio-cab">🍝 Trattoria</div><ol>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Ai%20Cascinari%2C%20Via%20d%27Ossuna%2043/45%2C%20Palermo" target="_blank" rel="noopener"><b>Trattoria Ai Cascinari</b></a> <small>cocina palermitana de manual · el Capo y la Catedral</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Buatta%20Cucina%20Popolana%2C%20Via%20Vittorio%20Emanuele%20176%2C%20Palermo" target="_blank" rel="noopener"><b>Buatta Cucina Popolana</b></a> <small>para probar los clásicos sentados · la Kalsa y la Vucciria</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Calessino%2C%20Via%20Giovanni%20Naso%205%2C%20Palermo" target="_blank" rel="noopener"><b>Trattoria Calessino</b></a> <small>de mediodía, junto al mercado · Ballarò</small></li>
+    </ol></div>
+    <div class="podio-col"><img src="img/platos/pasta-ricci.jpg" alt="Espaguetis con erizo de mar y perejil" loading="lazy" width="800" height="600"><div class="podio-cab">🐟 Pescado</div><ol>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Mercede%2C%20Via%20Sammartino%201%2C%20Palermo" target="_blank" rel="noopener"><b>Osteria Mercede</b></a> <small>la carta cambia con el pescado del día · el Politeama</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Corona%20Trattoria%2C%20Via%20Guglielmo%20Marconi%209%2C%20Palermo" target="_blank" rel="noopener"><b>Corona Trattoria</b></a> <small>casa familiar; hay que reservar · el Politeama</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Aja%20Mola%2C%20Via%20dei%20Cassari%2039%2C%20Palermo" target="_blank" rel="noopener"><b>Aja Mola</b></a> <small>la versión moderna, junto a la Cala · la Kalsa y la Vucciria</small></li>
+    </ol></div>
+    <div class="podio-col"><img src="img/platos/cannolo.jpg" alt="Un cannolo con una guinda junto a un capuchino" loading="lazy" width="800" height="600"><div class="podio-cab">🥖 Cannolo</div><ol>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Cappello%2C%20Via%20Colonna%20Rotta%2068%2C%20Palermo" target="_blank" rel="noopener"><b>Pasticceria Cappello</b></a> <small>el mejor situado en las catas; cierra el miércoles · Ballarò</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=I%20Segreti%20del%20Chiostro%2C%20Piazza%20Bellini%201%2C%20Palermo" target="_blank" rel="noopener"><b>I Segreti del Chiostro</b></a> <small>enorme y dentro de un convento · el Capo y la Catedral</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Costa%2C%20Via%20Maqueda%20174%2C%20Palermo" target="_blank" rel="noopener"><b>Pasticceria Costa</b></a> <small>junto a los Quattro Canti, hasta tarde · el Capo y la Catedral</small></li>
+    </ol></div>
+    <div class="podio-col"><img src="img/platos/cassata.jpg" alt="Cassata siciliana vista desde arriba, con fruta confitada" loading="lazy" width="800" height="600"><div class="podio-cab">🍰 Cassata</div><ol>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Oscar%201965%2C%20Via%20Mariano%20Migliaccio%2039%2C%20Palermo" target="_blank" rel="noopener"><b>Oscar 1965</b></a> <small>la preferida de la crítica; lejos del centro · el Politeama</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Costa%2C%20Via%20Maqueda%20174%2C%20Palermo" target="_blank" rel="noopener"><b>Pasticceria Costa</b></a> <small>la mejor sin salir del centro · el Capo y la Catedral</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Bar%20Rosanero%2C%20Piazzetta%20Porta%20Reale%206%2C%20Palermo" target="_blank" rel="noopener"><b>Bar Rosanero</b></a> <small>en un bar de barrio · la Kalsa y la Vucciria</small></li>
+    </ol></div>
+    <div class="podio-col"><img src="img/platos/granita.jpg" alt="Granita de almendra y chocolate con brioche" loading="lazy" width="800" height="600"><div class="podio-cab">🍨 Brioche con helado</div><ol>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Cappadonia%20Gelati%2C%20Via%20Vittorio%20Emanuele%20401%2C%20Palermo" target="_blank" rel="noopener"><b>Cappadonia Gelati</b></a> <small>el mejor helado de la ciudad · el Capo y la Catedral</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Gelateria%20Da%20Ciccio%2C%20Corso%20dei%20Mille%2073%2C%20Palermo" target="_blank" rel="noopener"><b>Gelateria Da Ciccio</b></a> <small>popular, detrás de la estación · Ballarò</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Bar%20Marocco%2C%20Via%20Vittorio%20Emanuele%20494%2C%20Palermo" target="_blank" rel="noopener"><b>Bar Marocco</b></a> <small>enfrente de la Catedral · el Capo y la Catedral</small></li>
+    </ol></div>
+    <div class="podio-col"><img src="img/platos/marsala.jpg" alt="Una botella de Marsala Vergine junto a una copa servida" loading="lazy" width="800" height="600"><div class="podio-cab">🍷 Una copa</div><ol>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Scecco%20Rampante%2C%20Piazzetta%20Pietro%20Speciale%203%2C%20Palermo" target="_blank" rel="noopener"><b>Scecco Rampante</b></a> <small>vino siciliano a un paseo de casa · Ballarò</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Taverna%20Azzurra%2C%20Discesa%20Maccherronai%209%2C%20Palermo" target="_blank" rel="noopener"><b>Taverna Azzurra</b></a> <small>la taberna de la Vucciria · la Kalsa y la Vucciria</small></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&query=Dal%20Barone%2C%20Via%20Alessandro%20Paternostro%2087%2C%20Palermo" target="_blank" rel="noopener"><b>Dal Barone</b></a> <small>vino natural en el bordillo · la Kalsa y la Vucciria</small></li>
+    </ol></div>
+  </div>
+
+  <a class="ir-comer sans" href="#sitios">Ver todos los sitios <span>por tipo y barrio ›</span></a>
+</section>
+
+<section id="probar" class="etapa-sec" data-v="comer" data-t="Probar">
   <div class="kicker">La lista</div>
   <h2>Qué hay que probar</h2>
   <p class="intro">Tocad una foto para saber qué es y dónde comerlo. Con el <b>＋</b> la tacháis.</p>
@@ -1354,63 +1478,20 @@
 
 </section>
 
-<section id="comer" class="etapa-sec" data-v="comer" data-t="⭐ Los mejores">
-  <div class="kicker">Si solo vais a tres de cada cosa</div>
-  <h2>Los mejores</h2>
-  <div class="podio">
-    <div class="podio-col"><img src="img/platos/pane-meusa.jpg" alt="Pani ca meusa en bollo con sésamo y un gajo de limón" loading="lazy" width="800" height="600"><div class="podio-cab">🥙 De pie</div><ol>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Pani%20ca%27%20Meusa%20Porta%20Carbone%2C%20Via%20Cala%2062%2C%20Palermo" target="_blank" rel="noopener"><b>Pani ca' Meusa Porta Carbone</b></a> <small>el bocadillo de bazo, frente al puerto · la Kalsa y la Vucciria</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Friggitoria%20Chiluzzo%2C%20Piazza%20della%20Kalsa%2011%2C%20Palermo" target="_blank" rel="noopener"><b>Friggitoria Chiluzzo</b></a> <small>pane e panelle en la plaza · la Kalsa y la Vucciria</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Forno%20Storico%20Pietro%20Marino%2C%20Via%20Albergheria%2010%2C%20Palermo" target="_blank" rel="noopener"><b>Forno Storico Pietro Marino</b></a> <small>sfincione, en vuestra calle · Ballarò</small></li>
-    </ol></div>
-    <div class="podio-col"><img src="img/platos/anelletti.jpg" alt="Plato de anelletti al horno con ragú" loading="lazy" width="800" height="600"><div class="podio-cab">🍝 Trattoria</div><ol>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Ai%20Cascinari%2C%20Via%20d%27Ossuna%2043/45%2C%20Palermo" target="_blank" rel="noopener"><b>Trattoria Ai Cascinari</b></a> <small>cocina palermitana de manual · el Capo y la Catedral</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Buatta%20Cucina%20Popolana%2C%20Via%20Vittorio%20Emanuele%20176%2C%20Palermo" target="_blank" rel="noopener"><b>Buatta Cucina Popolana</b></a> <small>para probar los clásicos sentados · la Kalsa y la Vucciria</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Calessino%2C%20Via%20Giovanni%20Naso%205%2C%20Palermo" target="_blank" rel="noopener"><b>Trattoria Calessino</b></a> <small>de mediodía, junto al mercado · Ballarò</small></li>
-    </ol></div>
-    <div class="podio-col"><img src="img/platos/pasta-ricci.jpg" alt="Espaguetis con erizo de mar y perejil" loading="lazy" width="800" height="600"><div class="podio-cab">🐟 Pescado</div><ol>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Mercede%2C%20Via%20Sammartino%201%2C%20Palermo" target="_blank" rel="noopener"><b>Osteria Mercede</b></a> <small>la carta cambia con el pescado del día · el Politeama</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Corona%20Trattoria%2C%20Via%20Guglielmo%20Marconi%209%2C%20Palermo" target="_blank" rel="noopener"><b>Corona Trattoria</b></a> <small>casa familiar; hay que reservar · el Politeama</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Aja%20Mola%2C%20Via%20dei%20Cassari%2039%2C%20Palermo" target="_blank" rel="noopener"><b>Aja Mola</b></a> <small>la versión moderna, junto a la Cala · la Kalsa y la Vucciria</small></li>
-    </ol></div>
-    <div class="podio-col"><img src="img/platos/cannolo.jpg" alt="Un cannolo con una guinda junto a un capuchino" loading="lazy" width="800" height="600"><div class="podio-cab">🥖 Cannolo</div><ol>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Cappello%2C%20Via%20Colonna%20Rotta%2068%2C%20Palermo" target="_blank" rel="noopener"><b>Pasticceria Cappello</b></a> <small>el mejor situado en las catas; cierra el miércoles · Ballarò</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=I%20Segreti%20del%20Chiostro%2C%20Piazza%20Bellini%201%2C%20Palermo" target="_blank" rel="noopener"><b>I Segreti del Chiostro</b></a> <small>enorme y dentro de un convento · el Capo y la Catedral</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Costa%2C%20Via%20Maqueda%20174%2C%20Palermo" target="_blank" rel="noopener"><b>Pasticceria Costa</b></a> <small>junto a los Quattro Canti, hasta tarde · el Capo y la Catedral</small></li>
-    </ol></div>
-    <div class="podio-col"><img src="img/platos/cassata.jpg" alt="Cassata siciliana vista desde arriba, con fruta confitada" loading="lazy" width="800" height="600"><div class="podio-cab">🍰 Cassata</div><ol>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Oscar%201965%2C%20Via%20Mariano%20Migliaccio%2039%2C%20Palermo" target="_blank" rel="noopener"><b>Oscar 1965</b></a> <small>la preferida de la crítica; lejos del centro · el Politeama</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Costa%2C%20Via%20Maqueda%20174%2C%20Palermo" target="_blank" rel="noopener"><b>Pasticceria Costa</b></a> <small>la mejor sin salir del centro · el Capo y la Catedral</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Bar%20Rosanero%2C%20Piazzetta%20Porta%20Reale%206%2C%20Palermo" target="_blank" rel="noopener"><b>Bar Rosanero</b></a> <small>en un bar de barrio · la Kalsa y la Vucciria</small></li>
-    </ol></div>
-    <div class="podio-col"><img src="img/platos/granita.jpg" alt="Granita de almendra y chocolate con brioche" loading="lazy" width="800" height="600"><div class="podio-cab">🍨 Brioche con helado</div><ol>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Cappadonia%20Gelati%2C%20Via%20Vittorio%20Emanuele%20401%2C%20Palermo" target="_blank" rel="noopener"><b>Cappadonia Gelati</b></a> <small>el mejor helado de la ciudad · el Capo y la Catedral</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Gelateria%20Da%20Ciccio%2C%20Corso%20dei%20Mille%2073%2C%20Palermo" target="_blank" rel="noopener"><b>Gelateria Da Ciccio</b></a> <small>popular, detrás de la estación · Ballarò</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Bar%20Marocco%2C%20Via%20Vittorio%20Emanuele%20494%2C%20Palermo" target="_blank" rel="noopener"><b>Bar Marocco</b></a> <small>enfrente de la Catedral · el Capo y la Catedral</small></li>
-    </ol></div>
-    <div class="podio-col"><img src="img/platos/marsala.jpg" alt="Una botella de Marsala Vergine junto a una copa servida" loading="lazy" width="800" height="600"><div class="podio-cab">🍷 Una copa</div><ol>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Scecco%20Rampante%2C%20Piazzetta%20Pietro%20Speciale%203%2C%20Palermo" target="_blank" rel="noopener"><b>Scecco Rampante</b></a> <small>vino siciliano a un paseo de casa · Ballarò</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Taverna%20Azzurra%2C%20Discesa%20Maccherronai%209%2C%20Palermo" target="_blank" rel="noopener"><b>Taverna Azzurra</b></a> <small>la taberna de la Vucciria · la Kalsa y la Vucciria</small></li>
-      <li><a href="https://www.google.com/maps/search/?api=1&query=Dal%20Barone%2C%20Via%20Alessandro%20Paternostro%2087%2C%20Palermo" target="_blank" rel="noopener"><b>Dal Barone</b></a> <small>vino natural en el bordillo · la Kalsa y la Vucciria</small></li>
-    </ol></div>
-  </div>
-
-  <a class="ir-comer sans" href="#sitios">Ver todos los sitios <span>por tipo y barrio ›</span></a>
-</section>
-
-<section id="sitios" class="etapa-sec" data-v="comer" data-t="Todos los sitios">
+<section id="sitios" class="etapa-sec" data-v="comer" data-t="Todos">
   <div class="kicker">Elegid tipo y barrio</div>
   <h2>Todos los sitios</h2>
   <div class="chips sans" id="chipsTipo">
     <button class="activo" data-t="">Todo</button><button data-t="calle">🥙 De pie</button><button data-t="comer">🍝 Mesa</button><button data-t="dulce">🍨 Dulce y café</button><button data-t="bar">🍷 Copas</button><button data-t="tienda">🛍️ Para llevar</button>
   </div>
   <label class="sel-zona sans">Barrio <select id="selZona"><option value="">Todos</option><option value="ballaro">Ballarò, vuestro barrio</option><option value="capo">Capo, Catedral y Massimo</option><option value="kalsa">Kalsa y Vucciria</option><option value="politeama">Politeama y la Zisa</option><option value="mondello">Mondello</option><option value="excursiones">Fuera de Palermo</option></select></label>
+  <p class="presu-nota">Horarios de una semana normal. Para fiestas, <a href="#abre">¿qué abre?</a></p>
   <p class="cuantos sans" id="cuantos" aria-live="polite"></p>
     <ul class="sitios" id="listaSitios">
       <li data-t="calle" data-z="ballaro"><details class="s-plega"><summary><img class="s-mini" src="img/platos/sfincione.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Forno Storico Pietro Marino</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>De pie · Ballarò · 1 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Horno de barrio en vuestra misma calle, dentro del mercado de Ballarò. Sfincione, pane cunzato y arancine. El sfincione está a un paso de casa y lo recomienda Katie Parla.</p>
         <span class="pedir"><b>Pedid</b> Sfincione, también el blanco con ricotta y cebolla caramelizada, si ese día lo hay. Os lo calientan.</span>
-        <ul class="s-datos"><li>📌 Via Albergheria 10</li><li>🕐 lun-sáb 7:30-20 · dom 10:30-13</li><li>💶 € · Porción de sfincione caliente, 1,50 € según una reseña (Restaurant Guru). Entre 1 y 10 € por persona.</li><li>🏠 a unos 1 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via Albergheria 10</li><li>🕐 lun-sáb 7:30-20 · dom 10:30-13</li><li>💶 € · Porción de sfincione caliente, 1,50 € según una reseña (Restaurant Guru). Entre 1 y 10 € por persona.</li><li>🎆 31 dic: 7:30-20 (sin confirmar) · 1 ene: 7:30-20 (sin confirmar)</li><li>🏠 a unos 1 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Forno%20Storico%20Pietro%20Marino%2C%20Via%20Albergheria%2010%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a></div></div></details></li>
       <li data-t="calle" data-z="ballaro"><details class="s-plega"><summary><img class="s-mini" src="img/platos/arancina.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Antonello Street Food – Specialità Arancine</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>De pie · Ballarò · 4 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Puesto pequeño con unas mesas detrás, dedicado a las arancine. 4,9 sobre 5 en Google con 136 reseñas, varias de 2026, y está muy cerca de casa.</p>
@@ -1425,7 +1506,7 @@
       <li data-t="comer" data-z="ballaro"><details class="s-plega"><summary><span class="s-mini s-emo" aria-hidden="true">🍝</span><span class="s-cab"><span class="nombre">Trattoria Calessino</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Mesa · Ballarò · 7 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Trattoria de mediodía pegada al mercado de Ballarò, con mesas en la calle, pasta casera y pescado a la plancha. Come la gente del mercado y casi todo ronda los 8 €.</p>
         <span class="pedir"><b>Pedid</b> Calamar a la plancha, pasta alla palina o pasta al ragù; dorada si la hay.</span>
-        <ul class="s-datos"><li>📌 Via Giovanni Naso 5</li><li>🕐 lun 11:30-17 · mar cerrado · mié 11-17 · jue 11-16:30 · vie 11-17 · sáb 11:30-17 · dom 11-17</li><li>💶 €€ · Calamar a la plancha 8 €, platos de pasta 8 €, cerveza 2,50 € (reseña de Google, jun-2026).</li><li>📞 No consta que haga falta. Tel. +39 324 956 6811</li><li>🏠 a unos 7 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via Giovanni Naso 5</li><li>🕐 lun 11:30-17 · mar cerrado · mié 11-17 · jue 11-16:30 · vie 11-17 · sáb 11:30-17 · dom 11-17</li><li>💶 €€ · Calamar a la plancha 8 €, platos de pasta 8 €, cerveza 2,50 € (reseña de Google, jun-2026).</li><li>🎆 31 dic: 11-16:30 (sin confirmar) · 1 ene: cerrado</li><li>📞 No consta que haga falta. Tel. +39 324 956 6811</li><li>🏠 a unos 7 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Calessino%2C%20Via%20Giovanni%20Naso%205%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a></div></div></details></li>
       <li data-t="bar" data-z="ballaro"><details class="s-plega"><summary><span class="s-mini s-emo" aria-hidden="true">🍷</span><span class="s-cab"><span class="nombre">Scecco Rampante</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Copas · Ballarò · 8 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Enoteca con mesas en una placita entre Ballarò y la Catedral: más de 400 vinos sicilianos, sobre todo ecológicos, naturales y biodinámicos. La mejor opción de vino natural cerca de casa.</p>
@@ -1435,17 +1516,17 @@
       <li data-t="dulce" data-z="capo"><details class="s-plega"><summary><span class="s-mini s-emo" aria-hidden="true">🍨</span><span class="s-cab"><span class="nombre">Cappadonia Gelati</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Dulce y café · El Capo y la Catedral · 9 min a pie</small></span></summary><div class="s-cuerpo">
         <p>La heladería de Antonio Cappadonia, maestro heladero de Cerda, a dos pasos de la Catedral. La única de Palermo con Tre Coni del Gambero Rosso; en la guía 2027 recibió además un premio a su trayectoria.</p>
         <span class="pedir"><b>Pedid</b> Un sorbete de fruta de temporada y pistacho, en brioche.</span>
-        <ul class="s-datos"><li>📌 Via Vittorio Emanuele 401</li><li>🕐 lun-vie 10-23 · sáb 10-00 · dom 10-23</li><li>💶 €</li><li>🏠 a unos 9 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via Vittorio Emanuele 401</li><li>🕐 lun-vie 10-23 · sáb 10-00 · dom 10-23</li><li>💶 €</li><li>🎆 31 dic: 10-23 (sin confirmar) · 1 ene: 10-23 (sin confirmar)</li><li>🏠 a unos 9 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Cappadonia%20Gelati%2C%20Via%20Vittorio%20Emanuele%20401%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://www.cappadonia.it/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="dulce" data-z="capo"><details class="s-plega"><summary><img class="s-mini" src="img/platos/cannolo.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Pasticceria Costa</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Dulce y café · El Capo y la Catedral · 12 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Pastelería clásica de Palermo con tienda junto a los Quattro Canti y mesas para sentarse. Buenos cannoli y cassata en pleno centro y hasta tarde: empató en cabeza en la cata de cannoli de Dissapore.</p>
         <span class="pedir"><b>Pedid</b> Cannolo y cassata; también iris frita y granita.</span>
-        <ul class="s-datos"><li>📌 Via Maqueda 174</li><li>🕐 lun-jue 8:30-23:30 · vie y sáb 8:30-00 · dom 8:30-23:30</li><li>💶 €</li><li>🏠 a unos 12 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via Maqueda 174</li><li>🕐 lun-jue 8:30-23:30 · vie y sáb 8:30-00 · dom 8:30-23:30</li><li>💶 €</li><li>🎆 31 dic: 8:30-23:30 (sin confirmar) · 1 ene: 8:30-24 (sin confirmar)</li><li>🏠 a unos 12 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Costa%2C%20Via%20Maqueda%20174%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://www.pasticceriacosta.com/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="dulce" data-z="capo"><details class="s-plega"><summary><img class="s-mini" src="img/platos/cannolo.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">I Segreti del Chiostro</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Dulce y café · El Capo y la Catedral · 12 min a pie</small></span></summary><div class="s-cuerpo">
         <p>La dulcería del monasterio de Santa Caterina, abierta en 2017 para recuperar las recetas de los conventos de Palermo. Se come en el claustro, junto a la fuente. Es el único sitio donde probar juntos los dulces que hacían las monjas, y el cannolo te lo rellenan delante.</p>
         <span class="pedir"><b>Pedid</b> Un cannolo para compartir (es enorme) y algo que no veréis en otro sitio: minne di vergine, trionfo di gola, fedde del cancelliere o un biscotto riccio de pistacho.</span>
-        <ul class="s-datos"><li>📌 Piazza Bellini 1</li><li>🕐 todos los días 10-17:30</li><li>💶 € · Cannolo: 4,50 € y 6 € según dos reseñas de Wanderlog (en 2021 costaba 2,50 €). Trionfo di gola, 6 € la ración en 2021.</li><li>🏠 a unos 12 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Piazza Bellini 1</li><li>🕐 todos los días 10-17:30</li><li>💶 € · Cannolo: 4,50 € y 6 € según dos reseñas de Wanderlog (en 2021 costaba 2,50 €). Trionfo di gola, 6 € la ración en 2021.</li><li>🎆 31 dic: 10-17:30 (sin confirmar) · 1 ene: 10-17:30 (sin confirmar)</li><li>🏠 a unos 12 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=I%20Segreti%20del%20Chiostro%2C%20Piazza%20Bellini%201%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://isegretidelchiostro.shop/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="dulce" data-z="ballaro"><details class="s-plega"><summary><img class="s-mini" src="img/platos/cannolo.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Pasticceria Cappello</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Dulce y café · Ballarò · 13 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Pastelería de barrio detrás del Palacio Real, que empezó como lechería en los años cuarenta. Es la casa de la setteveli palermitana. La setteveli de referencia y un cannolo rellenado al momento que 50 Top Italy puso tercero de su lista en 2023.</p>
@@ -1465,7 +1546,7 @@
       <li data-t="comer" data-z="capo"><details class="s-plega"><summary><img class="s-mini" src="img/platos/pasta-sarde.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Trattoria Ai Cascinari</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Mesa · El Capo y la Catedral · 16 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Trattoria familiar de toda la vida entre el Capo y la Zisa, fuera de las calles de paso. Clientela local, buen trato y cocina siciliana sin adornos.</p>
         <span class="pedir"><b>Pedid</b> Bucatini con sardinas, sarde a beccafico e involtini de pez espada.</span>
-        <ul class="s-datos"><li>📌 Via d'Ossuna 43/45</li><li>🕐 lun y mar cerrado · mié-vie 19-22 · sáb y dom 12:30-14:30 / 19:30-22</li><li>💶 €€ · Unos 60 € para dos con entrante, pastas, segundo y postre (reseña sin fecha).</li><li>📞 Sí, sobre todo el domingo a mediodía. Tel. +39 091 651 9804</li><li>🏠 a unos 16 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via d'Ossuna 43/45</li><li>🕐 lun y mar cerrado · mié-vie 19-22 · sáb y dom 12:30-14:30 / 19:30-22</li><li>💶 €€ · Unos 60 € para dos con entrante, pastas, segundo y postre (reseña sin fecha).</li><li>🎆 31 dic: cerrado · 1 ene: 12:30-14:30</li><li>📞 Sí, sobre todo el domingo a mediodía. Tel. +39 091 651 9804</li><li>🏠 a unos 16 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Ai%20Cascinari%2C%20Via%20d%27Ossuna%2043/45%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://www.cascinari.com/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="bar" data-z="kalsa"><details class="s-plega"><summary><span class="s-mini s-emo" aria-hidden="true">🍷</span><span class="s-cab"><span class="nombre">Vermuteria Palermo</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Copas · La Kalsa y la Vucciria · 16 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Bar de vermut con vinilos y luz baja, del equipo del cóctel bar I Corrieri. Abrió en mayo de 2025. Bar revelación en los Barawards: primero de Sicilia y séptimo de Italia en enero de 2026.</p>
@@ -1480,7 +1561,7 @@
       <li data-t="comer" data-z="kalsa"><details class="s-plega"><summary><img class="s-mini" src="img/platos/pasta-sarde.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Buatta Cucina Popolana</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Mesa · La Kalsa y la Vucciria · 17 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Cocina popular siciliana en una antigua tienda junto a la Vucciria, con casquería, pescado y verdura. Bib Gourmand de Michelin y el sitio más completo para repasar los clásicos en una sola cena.</p>
         <span class="pedir"><b>Pedid</b> Bucatini con sardinas e hinojo, anelletti Buatta, sarde a beccafico y, si os va, ravioli de «quinto quarto».</span>
-        <ul class="s-datos"><li>📌 Via Vittorio Emanuele 176</li><li>🕐 todos los días 12-24</li><li>💶 €€ · Caponata 9 €, anelletti y bucatini con sardinas 16 €, sarde a beccafico 16 €, cannolo 4 €, cubierto 3 €; menú degustación 60 € (web, dic-2026).</li><li>📞 Recomendable. Tel. +39 091 322378</li><li>🏠 a unos 17 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via Vittorio Emanuele 176</li><li>🕐 todos los días 12-24</li><li>💶 €€ · Caponata 9 €, anelletti y bucatini con sardinas 16 €, sarde a beccafico 16 €, cannolo 4 €, cubierto 3 €; menú degustación 60 € (web, dic-2026).</li><li>🎆 31 dic: cena con menú, 130 € · 1 ene: 12-24 (sin confirmar)</li><li>📞 Recomendable. Tel. +39 091 322378</li><li>🏠 a unos 17 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Buatta%20Cucina%20Popolana%2C%20Via%20Vittorio%20Emanuele%20176%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://www.buattapalermo.it/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="bar" data-z="kalsa"><details class="s-plega"><summary><span class="s-mini s-emo" aria-hidden="true">🍷</span><span class="s-cab"><span class="nombre">Dal Barone</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Copas · La Kalsa y la Vucciria · 17 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Bar de vinos naturales minúsculo, con taburetes y gente sentada en el bordillo. Fue de los primeros en servir vino natural en Palermo y sigue siendo el más citado.</p>
@@ -1505,12 +1586,12 @@
       <li data-t="comer" data-z="kalsa"><details class="s-plega"><summary><img class="s-mini" src="img/platos/gambero-rosso.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Aja Mola</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Mesa · La Kalsa y la Vucciria · 20 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Trattoria de mar contemporánea con cocina a la vista, junto a la Cala. Pescado de la costa siciliana tratado con ideas propias, y vinos de pequeños productores.</p>
         <span class="pedir"><b>Pedid</b> Crudos y cocidos de mar, polpetta de sardinas a la palermitana, espagueti con gamba roja.</span>
-        <ul class="s-datos"><li>📌 Via dei Cassari 39</li><li>🕐 lun y mar 12:30-15 / 19:30-23:30 · mié 19:30-23:30 · jue-dom 12:30-15 / 19:30-23:30</li><li>💶 €€€ · Crudos y cocidos 36 €, pastas 22-24 €, pescado del día 26 €, menú 65 €, cubierto 3 € (web, dic-2026).</li><li>📞 Sí, por la web. Tel. +39 091 729 6599</li><li>🏠 a unos 20 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via dei Cassari 39</li><li>🕐 lun y mar 12:30-15 / 19:30-23:30 · mié 19:30-23:30 · jue-dom 12:30-15 / 19:30-23:30</li><li>💶 €€€ · Crudos y cocidos 36 €, pastas 22-24 €, pescado del día 26 €, menú 65 €, cubierto 3 € (web, dic-2026).</li><li>🎆 31 dic: cena con menú, 130 € · 1 ene: 12:30-15 / 19:30-23:30 (sin confirmar)</li><li>📞 Sí, por la web. Tel. +39 091 729 6599</li><li>🏠 a unos 20 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Aja%20Mola%2C%20Via%20dei%20Cassari%2039%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://ajamolapalermo.it/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="calle" data-z="kalsa"><details class="s-plega"><summary><img class="s-mini" src="img/platos/pane-meusa.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Pani ca' Meusa Porta Carbone</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>De pie · La Kalsa y la Vucciria · 23 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Mostrador histórico frente al puerto viejo, dedicado al bocadillo de bazo. El pane ca' meusa más citado: Gambero Rosso, Dissapore, Scatti di Gusto y Katie Parla.</p>
         <span class="pedir"><b>Pedid</b> Pane ca' meusa con caciocavallo y limón, y una cerveza.</span>
-        <ul class="s-datos"><li>📌 Via Cala 62</li><li>🕐 lun-sáb 8-22 · dom 11-22</li><li>💶 € · 3-3,50 € el bocadillo, según reseñas; Gambero Rosso calcula unos 10 € por persona.</li><li>🏠 a unos 23 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via Cala 62</li><li>🕐 lun-sáb 8-22 · dom 11-22</li><li>💶 € · 3-3,50 € el bocadillo, según reseñas; Gambero Rosso calcula unos 10 € por persona.</li><li>🎆 31 dic: 8-23 (sin confirmar) · 1 ene: 8-23 (sin confirmar)</li><li>🏠 a unos 23 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Pani%20ca%27%20Meusa%20Porta%20Carbone%2C%20Via%20Cala%2062%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a></div></div></details></li>
       <li data-t="calle" data-z="kalsa"><details class="s-plega"><summary><img class="s-mini" src="img/platos/pane-panelle.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Friggitoria Chiluzzo</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>De pie · La Kalsa y la Vucciria · 25 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Friggitoria de barrio, desde 1943 según su web, con cola de palermitanos a mediodía. El pane e panelle de referencia: Gambero Rosso, Dissapore, Italy Segreta y 4,7 en Google con más de 1.300 reseñas.</p>
@@ -1545,7 +1626,7 @@
       <li data-t="comer" data-z="politeama"><details class="s-plega"><summary><img class="s-mini" src="img/platos/pasta-sarde.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Corona Trattoria</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Mesa · El Politeama · 33 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Trattoria de pescado llevada por una familia, con el género llegado de Terrasini. La cena de pescado más redonda de la ciudad sin ser un restaurante de lujo.</p>
         <span class="pedir"><b>Pedid</b> Bucatini con sardinas, busiate con tenerumi y mejillones, involtini de pez espada, gamba roja cruda.</span>
-        <ul class="s-datos"><li>📌 Via Guglielmo Marconi 9</li><li>🕐 lun cerrado · mar 12:30-14:30 · mié-sáb 12:30-14:30 / 19:30-22:30 · dom cerrado</li><li>💶 €€€ · 30-40 € por persona (Sluurpy); bucatini con sardinas 13 € en 2024 (Scatti di Gusto).</li><li>📞 Imprescindible. Tel. +39 091 335139</li><li>🏠 a unos 33 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via Guglielmo Marconi 9</li><li>🕐 lun cerrado · mar 12:30-14:30 · mié-sáb 12:30-14:30 / 19:30-22:30 · dom cerrado</li><li>💶 €€€ · 30-40 € por persona (Sluurpy); bucatini con sardinas 13 € en 2024 (Scatti di Gusto).</li><li>🎆 31 dic: cerrado · 1 ene: cerrado</li><li>📞 Imprescindible. Tel. +39 091 335139</li><li>🏠 a unos 33 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Corona%20Trattoria%2C%20Via%20Guglielmo%20Marconi%209%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="http://www.coronatrattoria.com/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="comer" data-z="politeama"><details class="s-plega"><summary><img class="s-mini" src="img/platos/sfincione.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Ammodo – La Pizza di Daniele Vaccarella</span><span class="nota n3" title="3 de 3: imprescindible" aria-label="3 de 3 estrellas: imprescindible">★★★<i></i></span><small>Mesa · El Politeama</small></span></summary><div class="s-cuerpo">
         <p>Pizzería de autor en la zona norte, con siete masas a elegir y harinas sicilianas. Tre Spicchi en la guía Gambero Rosso 2026, citada también en la de 2027, y masas que no veréis en el centro.</p>
@@ -1650,7 +1731,7 @@
       <li data-t="comer" data-z="capo"><details class="s-plega"><summary><img class="s-mini" src="img/platos/pasta-norma.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Osteria Pane e Alivi</span><span class="nota n2" title="2 de 3: muy bueno" aria-label="2 de 3 estrellas: muy bueno">★★<i>☆</i></span><small>Mesa · El Capo y la Catedral · 14 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Osteria con terraza cubierta en una placita junto a Via Maqueda. Carta amplia y servicio amable para cenar bien en el centro.</p>
         <span class="pedir"><b>Pedid</b> Calamarata alla norma, bucatini con sardinas y caponata.</span>
-        <ul class="s-datos"><li>📌 Piazza Sant'Onofrio 17</li><li>🕐 lun y mar 19-23 · mié cerrado · jue-sáb 19-23 · dom 12:30-15 / 19-23</li><li>💶 €€ · Caponata 6 €, calamarata alla norma 12 €, bucatini con sardinas 14 €, espaguetis con erizos 25 € (web, dic-2026).</li><li>📞 Sí, por la web. Tel. +39 091 784 2934</li><li>🏠 a unos 14 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Piazza Sant'Onofrio 17</li><li>🕐 lun y mar 19-23 · mié cerrado · jue-sáb 19-23 · dom 12:30-15 / 19-23</li><li>💶 €€ · Caponata 6 €, calamarata alla norma 12 €, bucatini con sardinas 14 €, espaguetis con erizos 25 € (web, dic-2026).</li><li>🎆 31 dic: 19-23 (sin confirmar) · 1 ene: 13-15:30 / 19-23:30</li><li>📞 Sí, por la web. Tel. +39 091 784 2934</li><li>🏠 a unos 14 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Pane%20e%20Alivi%2C%20Piazza%20Sant%27Onofrio%2017%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://osteriapaneealivi.com/it" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="calle" data-z="capo"><details class="s-plega"><summary><img class="s-mini" src="img/platos/arancina.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Ke Palle – Arancine d'Autore</span><span class="nota n2" title="2 de 3: muy bueno" aria-label="2 de 3 estrellas: muy bueno">★★<i>☆</i></span><small>De pie · El Capo y la Catedral · 15 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Arancineria céntrica con muchos rellenos, clásicos e inventados, incluidos vegetarianos y veganos. Turística por la calle en la que está, pero empató en el primer puesto en la cata de All Food Sicily.</p>
@@ -1775,7 +1856,7 @@
       <li data-t="comer" data-z="kalsa"><details class="s-plega"><summary><img class="s-mini" src="img/platos/caponata.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Osteria Alivàru</span><span class="nota n2" title="2 de 3: muy bueno" aria-label="2 de 3 estrellas: muy bueno">★★<i>☆</i></span><small>Mesa · La Kalsa y la Vucciria · 21 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Osteria junto a Piazza Magione, de Carlo Napoli, de familia dedicada a las aceitunas. Producto cuidado y platos conocidos en una calle tranquila de la Kalsa.</p>
         <span class="pedir"><b>Pedid</b> Caponata, parmigiana de berenjena y pasta con gambas y pistacho.</span>
-        <ul class="s-datos"><li>📌 Via della Vetriera 1</li><li>🕐 lun-sáb 12:30-15:30 / 19:30-22:30 · dom cerrado</li><li>💶 €€</li><li>📞 Recomendable. Tel. +39 340 308 1048</li><li>🏠 a unos 21 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via della Vetriera 1</li><li>🕐 lun-sáb 12:30-15:30 / 19:30-22:30 · dom cerrado</li><li>💶 €€</li><li>🎆 31 dic: cerrado · 1 ene: 13-16</li><li>📞 Recomendable. Tel. +39 340 308 1048</li><li>🏠 a unos 21 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Aliv%C3%A0ru%2C%20Via%20della%20Vetriera%201%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://www.alivaru.com/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="dulce" data-z="capo"><details class="s-plega"><summary><img class="s-mini" src="img/platos/cassata.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Pasticceria Scimone</span><span class="nota n2" title="2 de 3: muy bueno" aria-label="2 de 3 estrellas: muy bueno">★★<i>☆</i></span><small>Dulce y café · El Capo y la Catedral · 21 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Pastelería tradicional entre el Capo y la Zisa, con clientela del barrio. Buen sitio para una cassata o una cassatina sin pagar precio de centro.</p>
@@ -1965,7 +2046,7 @@
       <li data-t="dulce" data-z="capo"><details class="s-plega"><summary><img class="s-mini" src="img/platos/cannolo.jpg" alt="" loading="lazy" width="64" height="64"><span class="s-cab"><span class="nombre">Cannoli &amp; Co.</span><span class="nota n1" title="1 de 3: correcto, o plan B" aria-label="1 de 3 estrellas: correcto, o plan B">★<i>☆☆</i></span><small>Dulce y café · El Capo y la Catedral · 15 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Tienda dedicada a los cannoli en la calle más turística de Palermo. Los preparan a la vista y abre hasta la noche.</p>
         <span class="pedir"><b>Pedid</b> El de ricotta clásico, sin complicarse con los sabores.</span>
-        <ul class="s-datos"><li>📌 Via Maqueda 266</li><li>🕐 lun-jue 10-23 · vie y sáb 10-00 · dom 10-23</li><li>💶 €</li><li>🏠 a unos 15 min andando de casa</li></ul>
+        <ul class="s-datos"><li>📌 Via Maqueda 266</li><li>🕐 lun-jue 10-23 · vie y sáb 10-00 · dom 10-23</li><li>💶 €</li><li>🎆 31 dic: 10-21 · 1 ene: 10-24</li><li>🏠 a unos 15 min andando de casa</li></ul>
         <div class="s-bot"><a href="https://www.google.com/maps/search/?api=1&query=Cannoli%20%26%20Co.%2C%20Via%20Maqueda%20266%2C%20Palermo" target="_blank" rel="noopener">📍 Abrir en Maps</a><a href="https://www.cannolieco.it/" target="_blank" rel="noopener">🌐 Web</a></div></div></details></li>
       <li data-t="comer" data-z="capo"><details class="s-plega"><summary><span class="s-mini s-emo" aria-hidden="true">🍝</span><span class="s-cab"><span class="nombre">L'Acerba Osteria Dinamica</span><span class="nota n1" title="1 de 3: correcto, o plan B" aria-label="1 de 3 estrellas: correcto, o plan B">★<i>☆☆</i></span><small>Mesa · El Capo y la Catedral · 16 min a pie</small></span></summary><div class="s-cuerpo">
         <p>Osteria joven con cocina siciliana retocada, junto al mercado del Capo. Para una noche con platos distintos a los de siempre.</p>
@@ -2008,57 +2089,95 @@
   <p class="presu-nota">★★★ imprescindible · ★★ muy bueno · ★ plan B. <b>€</b> menos de 15 € por persona · <b>€€</b> de 15 a 35 · <b>€€€</b> más de 35. La foto pequeña es del plato, no del local.</p>
 </section>
 
-<section id="abre" class="etapa-sec" data-v="comer" data-t="Qué abre cada día">
-  <div class="kicker">Para no comerse un cierre</div>
-  <h2>Qué restaurantes abren cada día</h2>
-  <p class="intro"><b>sí</b>: mediodía y noche · <b>—</b>: cerrado. Los horarios cambian: confirmad por teléfono o en Maps.</p>
-  <div class="chips sans" id="chipsSem"><button data-n="1">Lun</button><button data-n="2">Mar</button><button data-n="3">Mié</button><button data-n="4">Jue</button><button data-n="5">Vie</button><button data-n="6">Sáb</button><button data-n="7">Dom</button></div>
-  <div class="tabla-wrap">
-    <table class="hoteles tabla-abre">
-      <thead><tr><th></th><th>lun</th><th>mar</th><th>mié</th><th>jue</th><th>vie</th><th>sáb</th><th>dom</th></tr></thead>
-      <tbody>
-      <tr><td class="ab-n"><a href="#kalsa">Aja Mola</a></td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-medio">noche</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#politeama">Ammodo – La Pizza di Daniele Vaccarella</a></td><td class="ab-no">—</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td></tr>
-      <tr><td class="ab-n"><a href="#kalsa">Buatta Cucina Popolana</a></td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#politeama">Corona Trattoria</a></td><td class="ab-no">—</td><td class="ab-medio">mediodía</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#politeama">Osteria Mercede</a></td><td class="ab-medio">noche</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#capo">Trattoria Ai Cascinari</a></td><td class="ab-no">—</td><td class="ab-no">—</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#capo">Trattoria Al Vecchio Club Rosanero</a></td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#ballaro">Trattoria Calessino</a></td><td class="ab-medio">mediodía</td><td class="ab-no">—</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td></tr>
-      <tr><td class="ab-n"><a href="#ballaro">Trattoria Trapani</a></td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-medio">mediodía</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#politeama">Trattoria da Pino</a></td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#politeama">Archestrato di Gela</a></td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td></tr>
-      <tr><td class="ab-n"><a href="#mondello">Badalamenti Cucina e Bottega</a></td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#politeama">Bebop</a></td><td class="ab-medio">noche</td><td class="ab-no">—</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td></tr>
-      <tr><td class="ab-n"><a href="#kalsa">Casa del Brodo dal Dottore</a></td><td class="ab-si">sí</td><td class="ab-no">—</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#kalsa">CiCala</a></td><td class="ab-no">—</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-medio">mediodía</td></tr>
-      <tr><td class="ab-n"><a href="#kalsa">Fúnnaco PizzaLab</a></td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td></tr>
-      <tr><td class="ab-n"><a href="#mondello">L'angolo di Mondello – Trattoria da Franco</a></td><td class="ab-no">—</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#capo">Le Angeliche</a></td><td class="ab-no">—</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-medio">mediodía</td></tr>
-      <tr><td class="ab-n"><a href="#capo">MEC Restaurant</a></td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#kalsa">Molo Sant'Erasmo</a></td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#ballaro">Moltivolti</a></td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#capo">Odori e Sapori al Vecchio Monte</a></td><td class="ab-no">—</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#kalsa">Osteria Alivàru</a></td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#capo">Osteria Pane e Alivi</a></td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-no">—</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#ballaro">Santamarina Bistrot</a></td><td class="ab-medio">noche</td><td class="ab-no">—</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#ballaro">Trattoria Bersagliere</a></td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#politeama">Trattoria Casamichele</a></td><td class="ab-medio">noche</td><td class="ab-no">—</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">mediodía</td></tr>
-      <tr><td class="ab-n"><a href="#ballaro">Trattoria Familiare da Michele &amp; Jolanda</a></td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#mondello">Trattoria Il Delfino</a></td><td class="ab-no">—</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td></tr>
-      <tr><td class="ab-n"><a href="#politeama">Trattoria Piccolo Napoli</a></td><td class="ab-medio">noche</td><td class="ab-no">—</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-medio">noche</td><td class="ab-no">—</td></tr>
-      <tr><td class="ab-n"><a href="#kalsa">Trattoria al Ferro di Cavallo</a></td><td class="ab-medio">mediodía</td><td class="ab-medio">mediodía</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-si">sí</td><td class="ab-no">—</td></tr>
-      </tbody>
-    </table>
+<section id="abre" class="etapa-sec" data-v="comer" data-t="¿Qué abre?">
+  <h2>¿Qué abre en fiestas?</h2>
+  <p class="intro"><b>Confirmado</b> es que el sitio ha publicado su horario de fiesta. <b>Sin confirmar</b>, que solo consta el de siempre: llamad o mirad Maps antes de ir. Con los mercados no contéis el día 1.</p>
+  <div class="chips sans" id="chipsAbre"><button data-n="31">Jueves 31</button><button data-n="1">Viernes 1</button></div>
+  <div class="abre-dia" data-abre="31">
+    <h3>Para comer</h3>
+    <ul class="abre-lista">
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Cannoli%20%26%20Co.%2C%20Via%20Maqueda%20266%2C%20Palermo" target="_blank" rel="noopener">Cannoli &amp; Co.</a><span>10-21</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Bisso%20Bistrot%2C%20Via%20Maqueda%20172A%2C%20Palermo" target="_blank" rel="noopener">Bisso Bistrot</a><span>9-18</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20dei%20Vespri%2C%20Palermo" target="_blank" rel="noopener">Osteria dei Vespri</a><span>12:30-14:30 / 19-22:30</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Salutami%20a%20Nonna%2C%20Piazza%20Conte%20Federico%2024%2C%20Palermo" target="_blank" rel="noopener">Osteria Salutami a’ Nonna</a><span>12-15:30</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Isgr%C3%B2%20al%20Capo%2C%20Via%20Mura%20di%20Porta%20Carini%2068%2C%20Palermo" target="_blank" rel="noopener">Isgrò al Capo</a><span>12:30-15 / 19:30-22</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=L%27Ottava%20Nota%2C%20Via%20Butera%2055%2C%20Palermo" target="_blank" rel="noopener">L’Ottava Nota</a><span>19:30-23</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Maqueda%2C%20Via%20Maqueda%20345%2C%20Palermo" target="_blank" rel="noopener">Osteria Maqueda</a><span>12-24</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Pass%C3%ACu%2C%20Via%20Bandiera%2039%2C%20Palermo" target="_blank" rel="noopener">Passìu, comida callejera</a><span>12:45-23</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Buatta%20Cucina%20Popolana%2C%20Via%20Vittorio%20Emanuele%20176%2C%20Palermo" target="_blank" rel="noopener">Buatta</a><span>cena con menú, 130 €</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Aja%20Mola%2C%20Via%20dei%20Cassari%2039%2C%20Palermo" target="_blank" rel="noopener">Aja Mola</a><span>cena con menú, 130 €</span><i>confirmado</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Pane%20e%20Alivi%2C%20Piazza%20Sant%27Onofrio%2017%2C%20Palermo" target="_blank" rel="noopener">Osteria Pane e Alivi</a><span>19-23</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Forno%20Storico%20Pietro%20Marino%2C%20Via%20Albergheria%2010%2C%20Palermo" target="_blank" rel="noopener">Forno Pietro Marino</a><span>7:30-20</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Pani%20ca%27%20Meusa%20Porta%20Carbone%2C%20Via%20Cala%2062%2C%20Palermo" target="_blank" rel="noopener">Porta Carbone</a><span>8-23</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Cappadonia%20Gelati%2C%20Via%20Vittorio%20Emanuele%20401%2C%20Palermo" target="_blank" rel="noopener">Cappadonia</a><span>10-23</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Costa%2C%20Via%20Maqueda%20174%2C%20Palermo" target="_blank" rel="noopener">Pasticceria Costa</a><span>8:30-23:30</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=I%20Segreti%20del%20Chiostro%2C%20Piazza%20Bellini%201%2C%20Palermo" target="_blank" rel="noopener">I Segreti del Chiostro</a><span>10-17:30</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Calessino%2C%20Via%20Giovanni%20Naso%205%2C%20Palermo" target="_blank" rel="noopener">Trattoria Calessino</a><span>11-16:30</span><i>sin confirmar</i></li>
+      <li class="ab-no"><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Ai%20Cascinari%2C%20Via%20d%27Ossuna%2043/45%2C%20Palermo" target="_blank" rel="noopener">Trattoria Ai Cascinari</a><span>cerrado</span><i>cierra</i></li>
+      <li class="ab-no"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Aliv%C3%A0ru%2C%20Via%20della%20Vetriera%201%2C%20Palermo" target="_blank" rel="noopener">Osteria Alivàru</a><span>cerrado</span><i>cierra</i></li>
+      <li class="ab-no"><a href="https://www.google.com/maps/search/?api=1&query=Corona%20Trattoria%2C%20Via%20Guglielmo%20Marconi%209%2C%20Palermo" target="_blank" rel="noopener">Corona Trattoria</a><span>cerrado</span><i>cierra</i></li>
+    </ul>
+    <h3>Para ver</h3>
+    <ul class="abre-lista">
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Museo%20de%20las%20Marionetas%20y%20funci%C3%B3n%20de%20pupi%2C%20Piazzetta%20Antonio%20Pasqualino%205%2C%20Palermo" target="_blank" rel="noopener">Museo de las Marionetas</a><span>10-18, sin función</span><i>confirmado</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=San%20Giovanni%20degli%20Eremiti%2C%20Via%20dei%20Benedettini%2020%2C%20Palermo" target="_blank" rel="noopener">San Giovanni degli Eremiti</a><span>9-19</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Castello%20della%20Zisa%2C%20Palermo" target="_blank" rel="noopener">Castillo de la Zisa</a><span>9-18:30</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Catacumbas%20de%20los%20Capuchinos%2C%20Piazza%20Cappuccini%201%2C%20Palermo" target="_blank" rel="noopener">Catacumbas de los Capuchinos</a><span>9-12:10 y desde las 15</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Santa%20Caterina%3A%20iglesia%2C%20claustro%20y%20terrazas%2C%20Piazza%20Bellini%202%20%28entrada%20tambi%C3%A9n%20por%20Discesa%20dei%20Giudici%2033%29%2C%20Palermo" target="_blank" rel="noopener">Santa Caterina y sus terrazas</a><span>9-17</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Palazzo%20Abatellis%2C%20Via%20Alloro%204%2C%20Palermo" target="_blank" rel="noopener">Palazzo Abatellis</a><span>9-19</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Teatro%20Massimo%2C%20Piazza%20Verdi%2C%20Palermo" target="_blank" rel="noopener">Teatro Massimo, visita</a><span>9:30-18</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Catedral%20y%20sus%20tejados%2C%20Via%20Vittorio%20Emanuele%20490%2C%20Palermo" target="_blank" rel="noopener">Catedral y tejados</a><span>9:30-17</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20y%20Capilla%20Palatina%2C%20Piazza%20del%20Parlamento%201%2C%20Palermo" target="_blank" rel="noopener">Capilla Palatina</a><span>8:30-16:30</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Jard%C3%ADn%20Bot%C3%A1nico%2C%20Via%20Lincoln%202%2C%20Palermo" target="_blank" rel="noopener">Jardín Botánico</a><span>9-17</span><i>sin confirmar</i></li>
+    </ul>
+  </div>
+  <div class="abre-dia" data-abre="1">
+    <h3>Para comer</h3>
+    <ul class="abre-lista">
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Ai%20Cascinari%2C%20Via%20d%27Ossuna%2043/45%2C%20Palermo" target="_blank" rel="noopener">Trattoria Ai Cascinari</a><span>12:30-14:30</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Pane%20e%20Alivi%2C%20Piazza%20Sant%27Onofrio%2017%2C%20Palermo" target="_blank" rel="noopener">Osteria Pane e Alivi</a><span>13-15:30 / 19-23:30</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Aliv%C3%A0ru%2C%20Via%20della%20Vetriera%201%2C%20Palermo" target="_blank" rel="noopener">Osteria Alivàru</a><span>13-16</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Cannoli%20%26%20Co.%2C%20Via%20Maqueda%20266%2C%20Palermo" target="_blank" rel="noopener">Cannoli &amp; Co.</a><span>10-24</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Bisso%20Bistrot%2C%20Via%20Maqueda%20172A%2C%20Palermo" target="_blank" rel="noopener">Bisso Bistrot</a><span>hasta las 23</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20dei%20Vespri%2C%20Palermo" target="_blank" rel="noopener">Osteria dei Vespri</a><span>12:30-14:30 / 19-22:30</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Salutami%20a%20Nonna%2C%20Piazza%20Conte%20Federico%2024%2C%20Palermo" target="_blank" rel="noopener">Osteria Salutami a’ Nonna</a><span>12-15:30</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Isgr%C3%B2%20al%20Capo%2C%20Via%20Mura%20di%20Porta%20Carini%2068%2C%20Palermo" target="_blank" rel="noopener">Isgrò al Capo</a><span>12:30-15</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=L%27Ottava%20Nota%2C%20Via%20Butera%2055%2C%20Palermo" target="_blank" rel="noopener">L’Ottava Nota</a><span>12:30-15</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20Maqueda%2C%20Via%20Maqueda%20345%2C%20Palermo" target="_blank" rel="noopener">Osteria Maqueda</a><span>12-24</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Pass%C3%ACu%2C%20Via%20Bandiera%2039%2C%20Palermo" target="_blank" rel="noopener">Passìu, comida callejera</a><span>12:45-23:30</span><i>confirmado</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Buatta%20Cucina%20Popolana%2C%20Via%20Vittorio%20Emanuele%20176%2C%20Palermo" target="_blank" rel="noopener">Buatta</a><span>12-24</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Aja%20Mola%2C%20Via%20dei%20Cassari%2039%2C%20Palermo" target="_blank" rel="noopener">Aja Mola</a><span>12:30-15 / 19:30-23:30</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Forno%20Storico%20Pietro%20Marino%2C%20Via%20Albergheria%2010%2C%20Palermo" target="_blank" rel="noopener">Forno Pietro Marino</a><span>7:30-20</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Pani%20ca%27%20Meusa%20Porta%20Carbone%2C%20Via%20Cala%2062%2C%20Palermo" target="_blank" rel="noopener">Porta Carbone</a><span>8-23</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Cappadonia%20Gelati%2C%20Via%20Vittorio%20Emanuele%20401%2C%20Palermo" target="_blank" rel="noopener">Cappadonia</a><span>10-23</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Pasticceria%20Costa%2C%20Via%20Maqueda%20174%2C%20Palermo" target="_blank" rel="noopener">Pasticceria Costa</a><span>8:30-24</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=I%20Segreti%20del%20Chiostro%2C%20Piazza%20Bellini%201%2C%20Palermo" target="_blank" rel="noopener">I Segreti del Chiostro</a><span>10-17:30</span><i>sin confirmar</i></li>
+      <li class="ab-no"><a href="https://www.google.com/maps/search/?api=1&query=Trattoria%20Calessino%2C%20Via%20Giovanni%20Naso%205%2C%20Palermo" target="_blank" rel="noopener">Trattoria Calessino</a><span>cerrado</span><i>cierra</i></li>
+      <li class="ab-no"><a href="https://www.google.com/maps/search/?api=1&query=Corona%20Trattoria%2C%20Via%20Guglielmo%20Marconi%209%2C%20Palermo" target="_blank" rel="noopener">Corona Trattoria</a><span>cerrado</span><i>cierra</i></li>
+    </ul>
+    <h3>Para ver</h3>
+    <ul class="abre-lista">
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=San%20Giovanni%20degli%20Eremiti%2C%20Via%20dei%20Benedettini%2020%2C%20Palermo" target="_blank" rel="noopener">San Giovanni degli Eremiti</a><span>9-13</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Castello%20della%20Zisa%2C%20Palermo" target="_blank" rel="noopener">Castillo de la Zisa</a><span>9-13</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Catacumbas%20de%20los%20Capuchinos%2C%20Piazza%20Cappuccini%201%2C%20Palermo" target="_blank" rel="noopener">Catacumbas de los Capuchinos</a><span>abre; id a las 15</span><i>confirmado</i></li>
+      <li class="ab-si"><a href="https://www.google.com/maps/search/?api=1&query=Santa%20Caterina%3A%20iglesia%2C%20claustro%20y%20terrazas%2C%20Piazza%20Bellini%202%20%28entrada%20tambi%C3%A9n%20por%20Discesa%20dei%20Giudici%2033%29%2C%20Palermo" target="_blank" rel="noopener">Santa Caterina y sus terrazas</a><span>abre</span><i>confirmado</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Palazzo%20Abatellis%2C%20Via%20Alloro%204%2C%20Palermo" target="_blank" rel="noopener">Palazzo Abatellis</a><span>9-13:30 en festivos</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Teatro%20Massimo%2C%20Piazza%20Verdi%2C%20Palermo" target="_blank" rel="noopener">Teatro Massimo, visita</a><span>9:30-18</span><i>sin confirmar</i></li>
+      <li class="ab-quiza"><a href="https://www.google.com/maps/search/?api=1&query=Catedral%20y%20sus%20tejados%2C%20Via%20Vittorio%20Emanuele%20490%2C%20Palermo" target="_blank" rel="noopener">Catedral y tejados</a><span>misas; tejados, sin confirmar</span><i>sin confirmar</i></li>
+      <li class="ab-no"><a href="https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20y%20Capilla%20Palatina%2C%20Piazza%20del%20Parlamento%201%2C%20Palermo" target="_blank" rel="noopener">Capilla Palatina</a><span>no contéis con ella</span><i>cierra</i></li>
+      <li class="ab-no"><a href="https://www.google.com/maps/search/?api=1&query=Museo%20de%20las%20Marionetas%20y%20funci%C3%B3n%20de%20pupi%2C%20Piazzetta%20Antonio%20Pasqualino%205%2C%20Palermo" target="_blank" rel="noopener">Museo de las Marionetas</a><span>cerrado</span><i>cierra</i></li>
+      <li class="ab-no"><a href="https://www.google.com/maps/search/?api=1&query=Jard%C3%ADn%20Bot%C3%A1nico%2C%20Via%20Lincoln%202%2C%20Palermo" target="_blank" rel="noopener">Jardín Botánico</a><span>cerrado</span><i>cierra</i></li>
+    </ul>
   </div>
 
+  <p class="presu-nota">Consultado el 28 de diciembre. Bisso, Vespri, Salutami a’ Nonna, Isgrò, Ottava Nota, Osteria Maqueda y Passìu están aquí porque abren; no los hemos comparado con el resto de la guía.</p>
 </section>
 
 <section id="callejera" class="etapa-sec" data-v="dias" data-t="Ruta callejera">
   <div class="kicker">Una mañana entera comiendo</div>
   <h2>Ruta callejera desde la puerta de casa</h2>
   <p class="intro">Siete paradas, unos cinco kilómetros con la vuelta. <b>Salid a las diez, sin desayunar</b>, y pedid
-  <b>una pieza para los dos</b> en cada sitio. Cualquier día menos el domingo.</p>
+  <b>una pieza para los dos</b> en cada sitio. Hacedla el <b>miércoles 30</b>, en lugar del plan de ese día: el 31 cierran antes y el 1 no hay mercado.</p>
   <ol class="ruta-pasos">
     <li><b>Forno Storico Pietro Marino</b> · 10:00<br>En vuestra misma calle, en el número 10. Una porción de <b>sfincione</b> caliente.</li>
     <li><b>Mercado de Ballarò</b> · 10:20<br>Cruzadlo despacio. Los valientes, <b>frittola</b> en Frittola di Ballarò (Via Nino Martoglio 2; cierra a la una).</li>
@@ -2068,18 +2187,8 @@
     <li><b>Porta Carbone</b> · 13:15<br>Via Cala 62, frente al puerto viejo. <b>Pane ca' meusa</b> con limón y una cerveza. Si no os va la casquería, saltadla.</li>
     <li><b>Friggitoria Chiluzzo</b> · 14:15<br>Piazza della Kalsa 11. El último <b>pane e panelle</b>. Llegad antes de las tres y media.</li>
   </ol>
-  <div class="tip"><b>Y por la noche:</b> la <b>Vucciria</b>, desde las nueve y sobre todo de jueves a sábado, con
+  <div class="tip"><b>Y por la noche:</b> la <b>Vucciria</b>, desde las nueve, con
   <b>stigghiola</b> a la brasa y cerveza en la plaza.</div>
-
-  <h3 class="sub-h">Qué mercado y cuándo</h3>
-  <div class="tabla-wrap"><table class="hoteles">
-    <thead><tr><th>Mercado</th><th>Cuándo está vivo</th><th>Domingo</th></tr></thead>
-    <tbody>
-      <tr><td><a href="#ballaro"><b>Ballarò</b></a></td><td>De 9 a 13. El sábado, a reventar</td><td>Solo por la mañana</td></tr>
-      <tr><td><a href="#capo"><b>Capo</b></a></td><td>De 8 a 13. Los fritos, hacia las 12</td><td>No contéis con él</td></tr>
-      <tr><td><a href="#kalsa"><b>Vucciria</b></a></td><td>De noche, desde las 21. De día, casi nada</td><td>Bares y algún puesto</td></tr>
-      <tr><td><a href="#politeama"><b>Borgo Vecchio</b></a></td><td>Por la mañana; de noche, según la guía que leáis</td><td>Cerrado</td></tr>
-    </tbody></table></div>
 
   <details class="bcard-plega"><summary>Cuánto cuesta cada cosa</summary>
     <div class="tabla-wrap"><table class="hoteles"><tbody>
@@ -2111,7 +2220,7 @@
   </details>
 </section>
 
-<section id="mapa" class="etapa-sec" data-v="ver" data-t="🗺️ Mapa">
+<section id="mapa" class="etapa-sec" data-v="ver" data-t="Mapa">
   <div class="kicker">Para hacerse el mapa mental</div>
   <h2>Dónde está cada cosa</h2>
   <p class="intro">El casco viejo se cruza a pie en media hora. De casa a la Catedral hay un paseo corto,
@@ -2475,6 +2584,7 @@
   </div>
   <p class="intro">Arena clara y agua turquesa entre dos montes, a media hora larga en autobús. Fuera del verano, para pasear y comer pescado.</p>
   <div class="tip"><b>Un buen plan:</b> Monte Pellegrino por la mañana, bajar a comer pescado y brioche con helado mirando al mar.</div>
+  <div class="tip"><b>En tres días, no lo metería.</b> Se os va media jornada, y el 31 y el 1 los autobuses y los horarios son de fiesta. Queda para otra vez.</div>
   <a class="ir-comer sans" href="#sitios" data-zona="mondello">🍽️ Dónde comer aquí <span>5 sitios ›</span></a>
   <h3 class="sub-h">No os lo perdáis</h3>
   <div class="dias planes">
@@ -2507,6 +2617,7 @@
     <div class="pie">Cefalù, a menos de una hora en tren</div>
   </div>
   <p class="intro">Si solo hacéis una, <b>Monreale</b>: está a un autobús de casa y sus mosaicos son lo mejor de Sicilia. Con un día entero, <b>Cefalù</b>. Con coche se abre lo demás.</p>
+  <div class="tip"><b>En tres días, no lo metería.</b> Se os va media jornada, y el 31 y el 1 los autobuses y los horarios son de fiesta. Queda para otra vez.</div>
   <a class="ir-comer sans" href="#sitios" data-zona="excursiones">🍽️ Dónde comer aquí <span>2 sitios ›</span></a>
   <h3 class="sub-h">No os lo perdáis</h3>
   <div class="dias planes">
@@ -2564,7 +2675,7 @@
   </div>
 </section>
 
-<section id="transporte" class="etapa-sec" data-v="info" data-t="🚆 Llegar y moverse">
+<section id="transporte" class="etapa-sec" data-v="info" data-t="Llegar y moverse">
   <div class="kicker">Llegar y moverse</div>
   <h2>Del aeropuerto a casa</h2>
   <div class="tabla-wrap"><table class="hoteles">
@@ -2573,15 +2684,16 @@
     <tr><td><b>🚌 Autobús</b><br>Prestia e Comandè</td><td>6 € por internet<br>6,50 € a bordo</td><td>Cada media hora, de 5:05 a 1:05 desde el aeropuerto. Unos 50 minutos hasta la estación central, y de ahí 10–15 a pie.</td></tr>
     <tr><td><b>🚕 Taxi</b><br>si llegáis tarde</td><td>44 o 50 €</td><td>Tarifa fija por zonas, y vuestra calle queda entre dos: <b>preguntad el precio antes de subir</b>. El compartido sale a unos 10 € por persona, pero hacen falta cuatro.</td></tr>
   </tbody></table></div>
-  <div class="tip"><b>Hasta el 17 de enero de 2027 hay obras:</b> no circulan trenes de 21:30 a 5:00 (salvo la noche del domingo al
-  lunes), y el autobús que los sustituye <b>no para en Orleans</b>. Por la noche, autobús o taxi.
+  <div class="tip"><b>Hay obras:</b> no circulan trenes de 21:30 a 5:00 ninguna de vuestras noches, y el autobús que los sustituye <b>no para en Orleans</b>. Por la noche, autobús o taxi.
   <a href="https://www.trenitalia.com/it/informazioni/lavori-programmati/20261104-lavori-potenziamento-linee-palermo-centrale-palermo-aeroporto-palermo-notarbartolo-palermo-politeama.html" target="_blank" rel="noopener">Aviso de Trenitalia</a></div>
+
+  <div class="tip"><b>Por el concierto:</b> del 30 a las 14:00 al 1 a las 7:00 se corta el tráfico alrededor del Politeama, y la estación <b>Politeama</b> cierra del 30 a las 11:00 al 1 a las 9:00. El autobús del aeropuerto, cogedlo en la <b>estación central</b>.</div>
 
   <h3 class="sub-h">Moverse</h3>
   <ul class="lista-ver">
     <li><b>Por el centro, a pie.</b> No hace falta otra cosa.</li>
-    <li><b>Autobús:</b> 1,40 € los 90 minutos si lo compráis antes (apps MyAMAT o Palermobilità, estancos); 1,80 € a bordo. El día entero, 3,50 €.</li>
-    <li><b>A Mondello:</b> línea 806, desde la zona del Politeama.</li>
+    <li><b>Autobús:</b> 0,70 € los 90 minutos hasta el 10 de enero, solo en las apps MyAMAT o Palermobilità. A bordo, 1,80 €.</li>
+    <li><b>A Mondello:</b> línea 806, desde la zona del Politeama. Hasta el día 1 puede ir desviada.</li>
     <li><b>A Monreale:</b> línea 389, desde Piazza Indipendenza, junto al Palacio Real. Este año ha cambiado varias veces: comprobadla el mismo día.</li>
   </ul>
   <details class="bcard-plega"><summary>Si alquiláis coche</summary>
@@ -2598,8 +2710,8 @@
   <div class="kicker">Lo que conviene saber</div>
   <h2>Guía práctica</h2>
   <ul class="lista-ver">
-    <li><b>Horas de comer:</b> de 12:30 a 14:30 y de 19:30 a 22:30. Muchos restaurantes cierran el lunes o el domingo por la noche.</li>
-    <li><b>Reservad</b> la cena del viernes y del sábado y la comida del domingo.</li>
+    <li><b>Horas de comer:</b> de 12:30 a 14:30 y de 19:30 a 22:30.</li>
+    <li><b>Reservad</b> todas las comidas del 31 y del 1.</li>
     <li><b>Coperto:</b> 2–4 € por persona por sentarse. Es normal y tiene que venir en la carta. Propina, no se espera.</li>
     <li><b>El café</b>, de pie en la barra: poco más de 1 €. Sentados puede costar bastante más.</li>
     <li><b>Tasa turística:</b> 4 € por persona y noche en pisos y B&amp;B, cuatro noches como mucho. Puede que os la pidan aparte.</li>
@@ -2624,19 +2736,9 @@
       <li><b>Consulado honorario de España:</b> 091 320954.</li>
       <li><b>Farmacia de guardia:</b> la lista está en la puerta de cualquier farmacia.</li>
     </ul></details>
-  <details class="bcard-plega"><summary>Qué se come en cada época del año</summary>
-    <div class="tabla-wrap"><table class="hoteles"><tbody>
-      <tr><td><b>Enero–febrero</b></td><td>Mandarina tardía de Ciaculli. En febrero empieza la mejor ricotta, o sea, los mejores cannoli.</td></tr>
-      <tr><td><b>Marzo–abril</b></td><td>San José, el 19: sfince. Alcachofas, habas y guisantes en la frittedda. En Pascua, cassata.</td></tr>
-      <tr><td><b>Mayo–junio</b></td><td>Veda del erizo: no lo pidáis fresco. Nísperos, y granita de mora en junio.</td></tr>
-      <tr><td><b>Julio–agosto</b></td><td>Festino de Santa Rosalía, el 14 y 15 de julio: caracoles, pulpo y sfincione por la calle. Gelo de sandía.</td></tr>
-      <tr><td><b>Septiembre–octubre</b></td><td>Mango siciliano e higos chumbos. En octubre, circo callejero en vuestro barrio (Ballarò Buskers).</td></tr>
-      <tr><td><b>Noviembre</b></td><td>Frutta martorana por Difuntos y galletas de anís con moscatel por San Martín.</td></tr>
-      <tr><td><b>Diciembre</b></td><td>Santa Lucía, el 13: nadie come pan ni pasta y la ciudad entera se atiborra de arancine.</td></tr>
-    </tbody></table></div></details>
 </section>
 
-<section id="frases" class="etapa-sec" data-v="info" data-t="🗣️ Frases">
+<section id="frases" class="etapa-sec" data-v="info" data-t="Frases">
   <div class="kicker">Para pedir sin señalar</div>
   <h2>Frases para comer</h2>
   <p class="intro">Las mayúsculas marcan la sílaba fuerte. Las consonantes dobles se alargan.</p>
@@ -2684,40 +2786,23 @@
   </tbody></table></div></details>
 </section>
 
-<section id="tiempo" class="etapa-sec" data-v="info" data-t="🌡️ Tiempo">
+<section id="tiempo" class="etapa-sec" data-v="info" data-t="Tiempo">
   <div class="kicker">Qué meter en la maleta</div>
   <h2>El tiempo</h2>
   <p class="intro">Los próximos siete días en Palermo. Se actualiza al abrir la guía.</p>
   <div class="tiempo-rejilla" id="tiempoRejilla">
     <div class="t-dia mojado" data-t="2026-12-28"><div class="t-cuando"><b>lunes 28</b><span>de diciembre</span></div><div class="t-icono" aria-hidden="true">🌦️</div><div class="t-cielo">lluvia floja</div><div class="t-grados"><b>16°</b><span>12°</span></div><div class="t-lluvia">💧 60%</div><div class="t-viento">💨 9 km/h</div></div>
-    <div class="t-dia" data-t="2026-12-29"><div class="t-cuando"><b>martes 29</b><span>de diciembre</span></div><div class="t-icono" aria-hidden="true">⛅</div><div class="t-cielo">nubes y claros</div><div class="t-grados"><b>16°</b><span>10°</span></div><div class="t-lluvia">💧 18%</div><div class="t-viento">💨 7 km/h</div></div>
+    <div class="t-dia" data-t="2026-12-29"><div class="t-cuando"><b>martes 29</b><span>de diciembre</span></div><div class="t-icono" aria-hidden="true">⛅</div><div class="t-cielo">nubes y claros</div><div class="t-grados"><b>16°</b><span>10°</span></div><div class="t-lluvia">💧 10%</div><div class="t-viento">💨 7 km/h</div></div>
     <div class="t-dia" data-t="2026-12-30"><div class="t-cuando"><b>miércoles 30</b><span>de diciembre</span></div><div class="t-icono" aria-hidden="true">☁️</div><div class="t-cielo">nublado</div><div class="t-grados"><b>18°</b><span>10°</span></div><div class="t-lluvia">💧 0%</div><div class="t-viento">💨 6 km/h</div></div>
     <div class="t-dia" data-t="2026-12-31"><div class="t-cuando"><b>jueves 31</b><span>de diciembre</span></div><div class="t-icono" aria-hidden="true">☁️</div><div class="t-cielo">nublado</div><div class="t-grados"><b>19°</b><span>11°</span></div><div class="t-lluvia">💧 0%</div><div class="t-viento">💨 18 km/h</div></div>
-    <div class="t-dia" data-t="2027-01-01"><div class="t-cuando"><b>viernes 1</b><span>de enero</span></div><div class="t-icono" aria-hidden="true">🌦️</div><div class="t-cielo">chubascos</div><div class="t-grados"><b>15°</b><span>11°</span></div><div class="t-lluvia">💧 45%</div><div class="t-viento">💨 7 km/h</div></div>
-    <div class="t-dia" data-t="2027-01-02"><div class="t-cuando"><b>sábado 2</b><span>de enero</span></div><div class="t-icono" aria-hidden="true">☁️</div><div class="t-cielo">nublado</div><div class="t-grados"><b>16°</b><span>10°</span></div><div class="t-lluvia">💧 18%</div><div class="t-viento">💨 15 km/h</div></div>
+    <div class="t-dia mojado" data-t="2027-01-01"><div class="t-cuando"><b>viernes 1</b><span>de enero</span></div><div class="t-icono" aria-hidden="true">🌦️</div><div class="t-cielo">chubascos</div><div class="t-grados"><b>15°</b><span>11°</span></div><div class="t-lluvia">💧 52%</div><div class="t-viento">💨 7 km/h</div></div>
+    <div class="t-dia" data-t="2027-01-02"><div class="t-cuando"><b>sábado 2</b><span>de enero</span></div><div class="t-icono" aria-hidden="true">☁️</div><div class="t-cielo">nublado</div><div class="t-grados"><b>16°</b><span>10°</span></div><div class="t-lluvia">💧 27%</div><div class="t-viento">💨 15 km/h</div></div>
     <div class="t-dia" data-t="2027-01-03"><div class="t-cuando"><b>domingo 3</b><span>de enero</span></div><div class="t-icono" aria-hidden="true">🌧️</div><div class="t-cielo">lluvia</div><div class="t-grados"><b>16°</b><span>14°</span></div><div class="t-lluvia">💧 43%</div><div class="t-viento">💨 28 km/h</div></div>
   </div>
   <div class="t-pie sans"><span id="tiempoSello">Predicción del 28 de diciembre</span></div>
-  <details class="bcard-plega"><summary>Cómo es cada mes</summary>
-    <div class="tabla-wrap"><table class="hoteles"><thead><tr><th>Mes</th><th>Máxima</th><th>Mínima</th><th>Días de lluvia</th></tr></thead><tbody>
-<tr><td><b>enero</b></td><td>15°</td><td>9°</td><td>12</td></tr>
-<tr><td><b>febrero</b></td><td>15°</td><td>9°</td><td>8</td></tr>
-<tr><td><b>marzo</b></td><td>17°</td><td>10°</td><td>12</td></tr>
-<tr><td><b>abril</b></td><td>19°</td><td>12°</td><td>8</td></tr>
-<tr><td><b>mayo</b></td><td>22°</td><td>15°</td><td>8</td></tr>
-<tr><td><b>junio</b></td><td>27°</td><td>20°</td><td>4</td></tr>
-<tr><td><b>julio</b></td><td>30°</td><td>23°</td><td>2</td></tr>
-<tr><td><b>agosto</b></td><td>30°</td><td>23°</td><td>5</td></tr>
-<tr><td><b>septiembre</b></td><td>27°</td><td>21°</td><td>10</td></tr>
-<tr><td><b>octubre</b></td><td>24°</td><td>17°</td><td>11</td></tr>
-<tr><td><b>noviembre</b></td><td>20°</td><td>14°</td><td>13</td></tr>
-<tr><td><b>diciembre</b></td><td>16°</td><td>11°</td><td>11</td></tr>
-</tbody></table></div>
-    <p class="presu-nota">Media real de 2016 a 2025 (Open-Meteo). Día de lluvia: 1 mm o más.</p>
-  </details>
 </section>
 
-<section id="offline" class="etapa-sec" data-v="info" data-t="📥 Sin conexión">
+<section id="offline" class="etapa-sec" data-v="info" data-t="Sin conexión">
   <div class="kicker">Para el móvil</div>
   <h2>Verla sin conexión</h2>
   <p class="intro">Guardadla en el móvil antes de salir y funciona sin datos: sitios, horarios, buscador y hasta el GPS. Solo hace falta conexión para abrir Google Maps.</p>
@@ -2740,12 +2825,16 @@
     <li><a href="https://commons.wikimedia.org/wiki/File%3ABallar%C3%B2%2C_puesto_de_fruta%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG" target="_blank" rel="noopener">Ballarò, puesto de fruta, Palermo, Sicilia, Italia, 2015.JPG</a> · CC BY-SA 4.0 · Benjamín Núñez González</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3ACattedrale%2C_Palermo%2C_vista_laterale.jpg" target="_blank" rel="noopener">Cattedrale, Palermo, vista laterale.jpg</a> · CC BY-SA 4.0 · Archeologo</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3ALa_Cala_%28Palermo%29_22_06_2026_03.jpg" target="_blank" rel="noopener">La Cala (Palermo) 22 06 2026 03.jpg</a> · CC0 · Effems</li>
-    <li><a href="https://commons.wikimedia.org/wiki/File%3APalermo-AP-p1070686.jpg" target="_blank" rel="noopener">Palermo-AP-p1070686.jpg</a> · FAL · Antoine Pitrou</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File%3APalermo_-_Teatro_Politeama_Garibaldi_-_2025-09-07_17-33-55_001.JPG" target="_blank" rel="noopener">Palermo - Teatro Politeama Garibaldi - 2025-09-07 17-33-55 001.JPG</a> · CC BY-SA 4.0 · Camy1968</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3AMondello_%2841405248292%29.jpg" target="_blank" rel="noopener">Mondello (41405248292).jpg</a> · CC BY 2.0 · Jorge Franganillo from Barcelona, Spain</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3ACefalu_75IMG_20180506_150719_%2843078388960%29.jpg" target="_blank" rel="noopener">Cefalu 75IMG 20180506 150719 (43078388960).jpg</a> · CC BY-SA 2.0 · János Korom Dr.  &gt;17 Million views from Wien, Austria</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3AStreet_food_Palermo.jpg" target="_blank" rel="noopener">Street food Palermo.jpg</a> · CC BY-SA 4.0 · Macieklew</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3APalermo_Mercato_Il_Capo_%2840733448244%29.jpg" target="_blank" rel="noopener">Palermo Mercato Il Capo (40733448244).jpg</a> · CC BY 2.0 · Jorge Franganillo from Barcelona, Spain</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3A1143_wurde_die_Kirche_Santa_Maria_dell%C2%B4_Ammiraglio_in_Palermo_erbaut._01.jpg" target="_blank" rel="noopener">1143 wurde die Kirche Santa Maria dell´ Ammiraglio in Palermo erbaut. 01.jpg</a> · CC BY-SA 4.0 · Holger Uwe Schmitt</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File%3ACappella_Palatina_Kuppel.jpg" target="_blank" rel="noopener">Cappella Palatina Kuppel.jpg</a> · CC BY-SA 3.0 de · Woodguy</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File%3AQuattro_canti_%28Palermo%29_03.jpg" target="_blank" rel="noopener">Quattro canti (Palermo) 03.jpg</a> · CC BY 4.0 · Derbrauni</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File%3AMercato_del_Capo.jpg" target="_blank" rel="noopener">Mercato del Capo.jpg</a> · CC BY-SA 4.0 · Pmk58</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File%3AInsegna_Vucciria.JPG" target="_blank" rel="noopener">Insegna Vucciria.JPG</a> · CC BY-SA 4.0 · Pmk58</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3AArancina_Norma_Palermo_01.jpg" target="_blank" rel="noopener">Arancina Norma Palermo 01.jpg</a> · CC0 · Mediocrity</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3APanelle.jpg" target="_blank" rel="noopener">Panelle.jpg</a> · CC BY 3.0 · Dedda71</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3ASfincione_palermitano_3.jpg" target="_blank" rel="noopener">Sfincione palermitano 3.jpg</a> · CC BY 2.0 · Scott Weiner</li>
@@ -2846,7 +2935,7 @@
 <script>
 /* ---------- SECCIONES: solo se ve una a la vez ---------- */
 (function(){
-  var secs = [].slice.call(document.querySelectorAll('main section[data-v]')), tabs = [].slice.call(document.querySelectorAll('.tabs a')),
+  var secs = [].slice.call(document.querySelectorAll('main section[data-v]')), tabs = [].slice.call(document.querySelectorAll('nav a[data-v]')),
       sub = document.getElementById('subnav'), hero = document.querySelector('.hero'), actual = null;
   function pinta(sec){
     var v = sec.dataset.v, hermanas = secs.filter(function(s){ return s.dataset.v === v; });
@@ -2867,9 +2956,8 @@
     var li = el.closest('#listaSitios > li'); if (li) window.filtraSitios('', '', true);
     var pi = el.closest('.probar-item'); if (pi && pi.classList.contains('oculto')) window.filtraProbar(pi.dataset.g.split(' ')[0]);
     if (li || pi || el.closest('.plan-card')) { var caja = (li || pi || el.closest('.plan-card')), d = caja.matches('details') ? caja : caja.querySelector('details'); if (d) d.open = true; }
-    var dp = el.closest('.dia-plan'); if (dp) { window.enseñaDia(dp.id); el = sec; }
-    if (el === sec) window.scrollTo(0, sec.dataset.v === 'inicio' ? 0 : Math.min(window.scrollY, 0));
-    else el.scrollIntoView({block: el.matches('article') ? 'start' : 'center'});
+    if (el === sec) window.scrollTo(0, 0);
+    else el.scrollIntoView({block: el.id ? 'start' : 'center'});
   };
   function segunHash(){
     var el = null, h = decodeURIComponent(location.hash.slice(1));
@@ -2886,20 +2974,71 @@
   });
   window.addEventListener('hashchange', segunHash);
 
-  /* --- plan por días: un día cada vez --- */
-  var chD = document.querySelectorAll('#chipsDia button'), arts = document.querySelectorAll('.dia-plan');
-  window.enseñaDia = function(id){
-    arts.forEach(function(a){ a.classList.toggle('oculto', a.id !== id); });
-    chD.forEach(function(b){ b.classList.toggle('activo', b.dataset.d === id); b.setAttribute('aria-pressed', b.dataset.d === id); });
-  };
-  chD.forEach(function(b){ b.onclick = function(){ window.enseñaDia(b.dataset.d); }; });
-  window.enseñaDia('dia1');
+  /* --- qué abre: el 31 o el 1 --- */
+  var chA = document.querySelectorAll('#chipsAbre button'), abD = document.querySelectorAll('.abre-dia');
+  function abreDia(n){
+    abD.forEach(function(d){ d.classList.toggle('oculto', d.dataset.abre !== n); });
+    chA.forEach(function(b){ b.classList.toggle('activo', b.dataset.n === n); b.setAttribute('aria-pressed', b.dataset.n === n); });
+  }
+  chA.forEach(function(b){ b.onclick = function(){ abreDia(b.dataset.n); }; });
 
-  /* --- qué abre cada día: en el móvil, un día cada vez, empezando por hoy --- */
-  var abre = document.getElementById('abre'), chS = document.querySelectorAll('#chipsSem button');
-  function semana(n){ abre.dataset.n = n; chS.forEach(function(b){ b.classList.toggle('activo', b.dataset.n == n); b.setAttribute('aria-pressed', b.dataset.n == n); }); }
-  chS.forEach(function(b){ b.onclick = function(){ semana(b.dataset.n); }; });
-  semana(new Date().getDay() || 7);
+  /* --- la hora de Palermo; ?hoy=2026-12-31T19:00 para probar --- */
+  var prueba = /[?&]hoy=([\d-]+T[\d:]+)/.exec(location.search);
+  if (prueba) { var fijo = new Date(prueba[1] + ':00+01:00'); window.RELOJ = function(){ return fijo; }; }
+  function reloj(){
+    var o = {};
+    new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Rome', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hour12:false})
+      .formatToParts(window.RELOJ ? window.RELOJ() : new Date()).forEach(function(p){ o[p.type] = p.value; });
+    return {f: o.year + '-' + o.month + '-' + o.day, m: (+o.hour % 24) * 60 + +o.minute};
+  }
+
+  /* --- inicio: lo que toca ahora --- */
+  var caja = document.getElementById('ahora'), tabDias = document.getElementById('tabDias');
+  function minutos(h){ var p = h.split(':'); return p[0] * 60 + +p[1]; }
+  function pintaAhora(){
+    var r = reloj(), sec = document.querySelector('[data-dia-fecha="' + r.f + '"]');
+    document.querySelectorAll('.parada.toca').forEach(function(p){ p.classList.remove('toca'); });
+    if (!sec) {
+      var falta = Math.round((Date.parse('2026-12-30') - Date.parse(r.f)) / 864e5);
+      caja.innerHTML = falta > 0
+        ? '<small>' + (falta === 1 ? 'Es mañana' : 'Faltan ' + falta + ' días') + '</small><b>Tres días en Palermo, con Nochevieja en medio</b><a href="#antes">Ver qué hay que reservar</a>'
+        : '<small>De vuelta</small><b>Aquí se queda la guía, por si volvéis</b><a href="#probar">Ver lo que habéis probado</a>';
+      return;
+    }
+    tabDias.setAttribute('href', '#' + sec.id);
+    var ps = [].slice.call(sec.querySelectorAll('.parada')), i = 0;
+    while (i < ps.length - 1 && minutos(ps[i + 1].dataset.h) <= r.m) i++;
+    var p = ps[i], sig = ps[i + 1], ya = minutos(p.dataset.h) <= r.m;
+    p.classList.add('toca');
+    caja.innerHTML = '<small>' + (ya ? 'Ahora toca' : 'Lo primero, a las ' + p.dataset.h) + '</small><b>' + p.querySelector('h4').textContent + '</b>' +
+      (ya && sig ? '<span>Después, a las ' + sig.dataset.h + ': ' + sig.querySelector('h4').textContent + '</span>' : '') +
+      '<div><a href="' + p.querySelector('.s-bot a').href + '" target="_blank" rel="noopener">📍 Llevadme</a><a class="sec" href="#' + sec.id + '">Ver el día</a></div>';
+    caja.className = 'ahora ' + sec.className.match(/\bd\d\b/)[0];
+  }
+  pintaAhora(); setInterval(pintaAhora, 60000);
+  abreDia(reloj().f >= '2027-01-01' ? '1' : '31');
+
+  /* --- el tiempo de cada día, sacado de la tabla del tiempo --- */
+  var rej = document.getElementById('tiempoRejilla');
+  function clima(){
+    document.querySelectorAll('[data-clima]').forEach(function(c){
+      var d = rej.querySelector('[data-t="' + c.dataset.clima + '"]'); if (!d) return;
+      var g = d.querySelector('.t-grados b'); if (!g) return;
+      c.textContent = ' · ' + d.querySelector('.t-icono').textContent + ' ' + g.textContent + ' · ' + d.querySelector('.t-lluvia').textContent.trim();
+    });
+  }
+  clima(); new MutationObserver(clima).observe(rej, {childList: true, subtree: true});
+
+  /* --- antes de ir: tachar lo reservado --- */
+  var KA = 'palermo-antes', hecho = {}, lisA = document.querySelectorAll('#antes li');
+  try { hecho = JSON.parse(localStorage.getItem(KA)) || {}; } catch(e){}
+  function pintaAntes(){
+    var n = 0;
+    lisA.forEach(function(li){ var si = !!hecho[li.dataset.id]; if (si) n++; li.classList.toggle('hecho', si); li.querySelector('.an-ok').setAttribute('aria-pressed', si); });
+    document.getElementById('antesCuenta').textContent = n + ' de ' + lisA.length;
+  }
+  lisA.forEach(function(li){ li.querySelector('.an-ok').onclick = function(){ hecho[li.dataset.id] = !hecho[li.dataset.id]; try { localStorage.setItem(KA, JSON.stringify(hecho)); } catch(e){} pintaAntes(); }; });
+  pintaAntes();
 
   /* --- todos los sitios: tipo y barrio --- */
   var lis = [].slice.call(document.querySelectorAll('#listaSitios > li')), T = '', Z = '', tope = 8,
@@ -3204,7 +3343,7 @@ function avisaNueva(reg){
     boton.disabled = true;
     if (!('caches' in window)) { texto.textContent = 'Tu navegador no permite guardarlos'; return; }
     var hechos = 0;
-    caches.open('guias-palermo-v2').then(function(c){
+    caches.open('guias-palermo-v3').then(function(c){
       return rutas.reduce(function(cadena, r){
         return cadena.then(function(){
           return c.add(new Request(r, {cache: 'reload'})).catch(function(){}).then(function(){
@@ -3220,180 +3359,6 @@ function avisaNueva(reg){
       boton.disabled = false;
     });
   }
-})();
-</script>
-<script>
-/* ---------- HOY: lo que toca según la fecha ---------- */
-(function(){
-  var host = document.getElementById('hoy');
-  if (!host) return;
-
-  var dias = [].slice.call(document.querySelectorAll('[data-fecha]'));
-  if (!dias.length) return;
-
-  var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto',
-               'septiembre','octubre','noviembre','diciembre'];
-  var SEMANA = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
-
-  function iso(d){ return d.toISOString().slice(0,10); }
-  function deIso(s){ var p = s.split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
-  function bonita(d){ return SEMANA[d.getDay()] + ' ' + d.getDate() + ' de ' + MESES[d.getMonth()]; }
-  function mmss(s){ return Math.floor(s/60) + ':' + String(Math.round(s)%60).padStart(2,'0'); }
-
-  // en los días de traslado hay dos bloques con la misma fecha: si no se quitan
-  // los repetidos, indexOf devuelve siempre el primero y las flechas ‹ › se quedan
-  // clavadas en ese día sin poder pasar al siguiente.
-  var fechas = dias.map(function(d){ return d.dataset.fecha; }).sort()
-                   .filter(function(f, n, todas){ return f !== todas[n-1]; });
-  var PRIMERA = fechas[0], ULTIMA = fechas[fechas.length-1];
-
-  // día que se está mostrando: hoy, o el que el usuario elija con las flechas
-  var elegido = null;
-
-  function bloquesDe(fecha){
-    return dias.filter(function(d){ return d.dataset.fecha === fecha; });
-  }
-
-  function seccionDe(bloque){
-    var s = bloque.closest('section.etapa-sec');
-    return s ? {id: s.id, titulo: (s.querySelector('h2')||{}).textContent || ''} : null;
-  }
-
-  function pinta(fecha){
-    var bloques = bloquesDe(fecha);
-    if (!bloques.length) { host.innerHTML = ''; return; }
-
-    var d = deIso(fecha);
-    var numero = bloques[0].querySelector('h4').textContent.match(/Día\s+(\d+)/);
-    // en los días de traslado hay dos bloques: se sale de uno y se duerme en el otro.
-    // El título los muestra encadenados y la comida y el hotel son los del destino.
-    var secs = bloques.map(seccionDe).filter(Boolean);
-    var sec = secs[secs.length - 1];
-    var nombres = [], vistos = {};
-    secs.forEach(function(x){
-      var n = x.titulo.split('—')[0].trim();
-      if (!vistos[n]) { vistos[n] = 1; nombres.push(n); }
-    });
-    var esHoy = fecha === iso(new Date());
-
-    // plan: el texto de todos los bloques de esa fecha
-    var plan = bloques.map(function(b){
-      var titulo = b.querySelector('h4').cloneNode(true);
-      var f = titulo.querySelector('.fecha'); if (f) f.remove();
-      // el madrugador y los avisos se pintan aparte, en su propia caja. Si no se
-      // excluyen aquí, sus párrafos salen otra vez dentro del texto del día.
-      var ps = [].slice.call(b.querySelectorAll('p')).filter(function(p){
-        return !p.closest('.madrugador, .tip');
-      }).map(function(p){ return p.innerHTML; }).join(' ');
-      // los avisos del día (.tip) llevan lo importante: horarios raros, planes B, timos
-      var tip = b.querySelector('.tip');
-      var mad = b.querySelector('.madrugador');
-      return '<p style="margin-bottom:8px"><b>' + titulo.textContent.trim() + '</b> — ' + ps + '</p>' +
-             (mad ? '<div class="hoy-tip hoy-mad">' + mad.innerHTML + '</div>' : '') +
-             (tip ? '<div class="hoy-tip">' + tip.innerHTML + '</div>' : '');
-    }).join('');
-
-    // audios de esos días
-    var audios = [];
-    if (typeof AUDIOS !== 'undefined') {
-      bloques.forEach(function(b){
-        AUDIOS.filter(function(p){ return p.s === b.dataset.dia; }).forEach(function(p){ audios.push(p); });
-      });
-    }
-
-    // comida y hotel de la etapa
-    var comer = sec ? document.querySelector('#' + sec.id + ' .comer') : null;
-    // Por si alguna sección se queda sin lista propia: se busca una hermana
-    // con el mismo nombre base y se usa la suya.
-    if (sec && (!comer || !comer.querySelector('.sitios > li'))) {
-      var raiz = sec.id.replace(/\d+$/, '');
-      var hermana = [].slice.call(document.querySelectorAll('section.etapa-sec')).filter(function(x){
-        return x.id !== sec.id && x.id.replace(/\d+$/, '') === raiz && x.querySelector('.comer .sitios > li');
-      })[0];
-      if (hermana) comer = hermana.querySelector('.comer');
-    }
-    var sitios = comer ? [].slice.call(comer.querySelectorAll('.sitios > li')).slice(0,3) : [];
-
-    var h = '<div class="hoy-caja' + (esHoy ? '' : ' hoy-caja') + '">';
-    h += '<div class="hoy-cab"><span class="hoy-eti">' + (esHoy ? '● Hoy' : 'Día del viaje') + '</span>';
-    h += '<span class="hoy-fecha">' + bonita(d) + '</span></div>';
-    h += '<h2>' + (numero ? 'Día ' + numero[1] + ' · ' : '') + nombres.join(' → ') + '</h2>';
-    h += '<div class="hoy-plan">' + plan + '</div>';
-
-    h += '<div class="hoy-rejilla">';
-    if (audios.length) {
-      h += '<div class="hoy-tarjeta"><h4>🎧 Para escuchar hoy</h4>';
-      audios.forEach(function(p){
-        h += '<button class="hoy-audio" data-audio="' + p.id + '"><span class="ic">▶</span>' +
-             '<span>' + p.t + '</span><span class="du">' + mmss(p.d) + '</span></button>';
-      });
-      h += '</div>';
-    }
-    if (sitios.length) {
-      h += '<div class="hoy-tarjeta"><h4>🍜 Dónde comer por aquí</h4><ul>';
-      sitios.forEach(function(li){
-        var n = li.querySelector('.nombre'), a = li.querySelector('a');
-        if (n && a) h += '<li><a href="' + a.href + '" target="_blank" rel="noopener">' + n.textContent + '</a></li>';
-      });
-      var secComer = comer ? comer.closest('section') : sec;
-      h += '</ul><a href="#' + (secComer ? secComer.id : '') + '" style="font-size:.84rem">ver los ' +
-           (comer ? comer.querySelectorAll('.sitios > li').length : 0) + ' sitios →</a></div>';
-    }
-    h += '</div>';
-
-    h += '<div class="hoy-pie">';
-    if (sec) h += '<a class="hoy-btn" href="#' + sec.id + '">Ver la etapa completa</a>';
-    h += '<a class="hoy-btn ghost" href="#hoteles">Mi hotel</a>';
-    h += '<div class="hoy-nav"><button id="hoyAnt" title="Día anterior">‹</button>' +
-         (esHoy ? '' : '<button id="hoyVolver" title="Volver a hoy" style="width:auto;padding:0 12px;font-size:.82rem">hoy</button>') +
-         '<button id="hoySig" title="Día siguiente">›</button></div>';
-    h += '</div></div>';
-
-    host.innerHTML = h;
-
-    // reproducir con el reproductor de la audioguía
-    host.querySelectorAll('[data-audio]').forEach(function(b){
-      b.onclick = function(){
-        var real = document.querySelector('.pista[data-id="' + b.dataset.audio + '"]');
-        if (real) real.click();
-      };
-    });
-    var i = fechas.indexOf(fecha);
-    var ant = host.querySelector('#hoyAnt'), sig = host.querySelector('#hoySig'), vol = host.querySelector('#hoyVolver');
-    if (ant) ant.onclick = function(){ elegido = fechas[Math.max(0, i-1)]; pinta(elegido); };
-    if (sig) sig.onclick = function(){ elegido = fechas[Math.min(fechas.length-1, i+1)]; pinta(elegido); };
-    if (vol) vol.onclick = function(){ elegido = null; arranca(); };
-  }
-
-  function cuentaAtras(dias_faltan){
-    host.innerHTML =
-      '<div class="hoy-caja hoy-cuenta">' +
-        '<div class="hoy-cab"><span class="hoy-eti">Cuenta atrás</span></div>' +
-        '<h2>' + (dias_faltan === 1 ? 'Mañana salís' : 'Faltan ' + dias_faltan + ' días') + '</h2>' +
-        '<div class="hoy-plan">Cuando empiece el viaje, aquí aparecerá automáticamente el plan del día, ' +
-        'los audios que tocan y dónde comer cerca.</div>' +
-        '<div class="hoy-pie"><button class="hoy-btn" id="hoyVerPrimero">Ver el primer día</button></div>' +
-      '</div>';
-    host.querySelector('#hoyVerPrimero').onclick = function(){ elegido = PRIMERA; pinta(PRIMERA); };
-  }
-
-  function arranca(){
-    var hoy = iso(new Date());
-    if (elegido) return pinta(elegido);
-    if (hoy < PRIMERA) {
-      var faltan = Math.round((deIso(PRIMERA) - deIso(hoy)) / 86400000);
-      return cuentaAtras(faltan);
-    }
-    if (hoy > ULTIMA) {
-      host.innerHTML = '<div class="hoy-caja hoy-cuenta"><div class="hoy-cab">' +
-        '<span class="hoy-eti">El viaje terminó</span></div><h2>Ya estáis de vuelta</h2>' +
-        '<div class="hoy-plan">Aquí queda todo por si queréis recordarlo.</div></div>';
-      return;
-    }
-    pinta(hoy);
-  }
-
-  arranca();
 })();
 </script>
 <script>
@@ -3678,19 +3643,25 @@ function avisaNueva(reg){
   /* la hora de Palermo, aunque el móvil siga en otra zona */
   function ahora(){
     var o = {};
-    new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Rome', weekday:'short', hour:'2-digit', minute:'2-digit', hour12:false})
-      .formatToParts(new Date()).forEach(function(p){ o[p.type] = p.value; });
-    return {d: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(o.weekday), m: (+o.hour % 24)*60 + +o.minute};
+    new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Rome', weekday:'short', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hour12:false})
+      .formatToParts(window.RELOJ ? window.RELOJ() : new Date()).forEach(function(p){ o[p.type] = p.value; });
+    return {d: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(o.weekday), m: (+o.hour % 24)*60 + +o.minute, f: o.year + '-' + o.month + '-' + o.day};
   }
-  function hhmm(m){ m = m % 1440; var x = m % 60; return Math.floor(m/60) + (x ? ':' + String(x).padStart(2,'0') : ''); }
+  function hhmm(m){ if (m === 1440) return '24'; m = m % 1440; var x = m % 60; return Math.floor(m/60) + (x ? ':' + String(x).padStart(2,'0') : ''); }
   function abierto(s){
     if (!s.h) return null;
-    var t = ahora(), hoy = s.h[t.d], ayer = s.h[(t.d+6)%7], i;
+    var t = ahora(), fi = {'2026-12-31':0,'2027-01-01':1}[t.f], pub = fi !== undefined && s.f && s.f[fi], hoy = pub || s.h[t.d], ayer = s.h[(t.d+6)%7], i;
     for (i = 0; i < ayer.length; i++) if (ayer[i][1] > 1440 && t.m < ayer[i][1]-1440) return {ok:1, t:'abierto hasta las ' + hhmm(ayer[i][1])};
     for (i = 0; i < hoy.length; i++) if (t.m >= hoy[i][0] && t.m < hoy[i][1]) return {ok:1, t:'abierto hasta las ' + hhmm(hoy[i][1])};
     for (i = 0; i < hoy.length; i++) if (t.m < hoy[i][0]) return {ok:0, t:'abre hoy a las ' + hhmm(hoy[i][0])};
     return {ok:0, t: hoy.length ? 'ya ha cerrado hoy' : 'hoy cierra'};
   }
+  var abiertoNormal = abierto;
+  abierto = function(s){          // el 31 y el 1, lo que no ha publicado horario de fiesta se avisa
+    var a = abiertoNormal(s), f = {'2026-12-31':0,'2027-01-01':1}[ahora().f];
+    if (a && f !== undefined && !(s.f && s.f[f]) && a.ok) a.t = 'horario de siempre, ' + a.t.replace('abierto ', '') + '; hoy es fiesta, confirmadlo';
+    return a;
+  };
   window.abiertoAhora = abierto;
 
   function pinta(){

@@ -228,11 +228,22 @@ await p.click('#ballaro .ir-comer'); await p.waitForTimeout(120);
 const fz = await p.evaluate(() => ({ h: location.hash, z: document.querySelector('#selZona').value, n: [...document.querySelectorAll('#listaSitios > li')].filter(l => l.offsetHeight).map(l => l.dataset.z) }));
 fz.h === '#sitios' && fz.z === 'ballaro' && fz.n.length && fz.n.every(z => z === 'ballaro') ? bien('«Dónde comer aquí» filtra por el barrio') : mal('filtro por barrio: ' + JSON.stringify(fz));
 await p.evaluate(() => { location.hash = 'dia3'; }); await p.waitForTimeout(120);
-(await p.evaluate(() => { const v = [...document.querySelectorAll('.dia-plan')].filter(a => a.offsetHeight).map(a => a.id); return v.length === 1 && v[0] === 'dia3'; })) ? bien('cada día se abre solo') : mal('los días no se separan');
+(await p.evaluate(() => document.querySelectorAll('#dia3 .parada').length > 5 && document.querySelector('#dia3').offsetHeight > 0)) ? bien('el día 3 se abre solo') : mal('el día 3 no se abre');
 await p.goBack(); await p.waitForTimeout(120); await p.goBack(); await p.waitForTimeout(120);
 (await p.evaluate(() => document.querySelector('#ballaro').offsetHeight)) ? bien('el botón atrás vuelve a la sección anterior') : mal('el botón atrás no vuelve');
 await p.fill('#buscar', 'cappadonia'); await p.waitForTimeout(150); await p.click('#resultados a'); await p.waitForTimeout(400);
 (await p.evaluate(() => { const n = [...document.querySelectorAll('.nombre')].find(x => /Cappadonia/.test(x.textContent)); const r = n.getBoundingClientRect(); return n.closest('details').open && r.top > 0 && r.bottom < innerHeight; })) ? bien('el buscador salta a la ficha y la abre') : mal('el buscador no lleva a la ficha');
+
+grupo('EL VIAJE, CON EL RELOJ CAMBIADO');
+for (const [h, espera] of [['2026-12-29T10:00', /Es mañana/], ['2026-12-30T09:00', /Lo primero.*Sfincione/s], ['2026-12-31T13:20', /Ahora toca.*Bisso/s], ['2026-12-31T23:50', /Anno che verr/], ['2027-01-01T13:00', /Ai Cascinari/], ['2027-01-02T10:00', /De vuelta/]]) {
+  const q = await nav.newPage({ viewport: { width: 390, height: 844 } });
+  await q.goto(URL_BASE + '?hoy=' + h); await q.waitForTimeout(500);
+  const t = await q.evaluate(() => { const s = SITIOS.find(x => /Cascinari/.test(x.n)), m = SITIOS.find(x => /^Mercado del Capo/.test(x.n)); return [document.querySelector('#ahora').textContent, document.querySelector('#tabDias').getAttribute('href'), (abiertoAhora(s) || {}).t, (abiertoAhora(m) || {}).t]; });
+  espera.test(t[0]) ? bien(h + ' → ' + t.join(' | ')) : mal(h + ' → ' + t.join(' | '));
+  await q.close();
+}
+await p.evaluate(() => { location.hash = 'inicio'; }); await p.waitForTimeout(100); await p.click('#antes .an-ok');
+(await p.evaluate(() => document.querySelector('#antesCuenta').textContent)).startsWith('1 de') ? bien('«Antes de ir» se tacha') : mal('«Antes de ir» no se tacha');
 
 grupo('CONSOLA');
 errores.length ? mal('errores de JavaScript: ' + [...new Set(errores)].slice(0,4).join(' | '))

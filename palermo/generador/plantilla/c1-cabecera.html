@@ -2,27 +2,24 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="fechas">Para Antonio y Álvaro</div>
-    <h1>Palermo a bocados</h1>
-    <p class="sub">Una ciudad que se come de pie, por la calle y a cualquier hora. Y dormís al lado
-    de Ballarò, su mercado más vivo: bajáis a la calle y ya estáis comiendo.</p>
+    <div class="fechas">Antonio y Álvaro · 30 dic – 1 ene</div>
+    <h1>Palermo<br>a bocados</h1>
   </div>
 </header>
 
 <nav class="sans"><div class="nav-inner"><div class="wrap tabs">
-  <a href="#inicio" data-v="inicio"><i>🏠</i>Inicio</a>
-  <a href="#dias" data-v="dias"><i>🗓️</i>Días</a>
-  <a href="#comer" data-v="comer"><i>🍽️</i>Comer</a>
-  <a href="#probar" data-v="probar"><i>🍋</i>Probar</a>
-  <a href="#mapa" data-v="ver"><i>🏛️</i>Ver</a>
-  <a href="#transporte" data-v="info"><i>ℹ️</i>Info</a>
+  <a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a>
+  <a href="#dia1" data-v="dias" id="tabDias"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span>Días</span></a>
+  <button class="tab-cerca" type="button" onclick="abrirCerca()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span>Cerca</span></button>
+  <a href="#comer" data-v="comer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v7a2 2 0 0 0 2 2v9M5 3v5M9 3v9M11 3v7a2 2 0 0 1-2 2M17 21v-7h-2V7c0-2.500 1-4 2-4z"/></svg><span>Comer</span></a>
+  <a href="#mapa" data-v="ver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9 12 4l8 5zM5 20h14M7 9v8M12 9v8M17 9v8"/></svg><span>Ver</span></a>
 </div>
   <div class="buscador sans">
     <span class="lupa">🔍</span>
-    <input id="buscar" type="search" placeholder="Buscar…" aria-label="Buscar en la guía" autocomplete="off">
+    <input id="buscar" type="search" placeholder="Buscar plato, sitio…" aria-label="Buscar en la guía" autocomplete="off">
     <div class="resultados" id="resultados"></div>
   </div>
-  <button class="gps-btn" type="button" onclick="abrirCerca()">📍 Cerca</button>
+  <a class="info-btn" href="#transporte" data-v="info" aria-label="Información práctica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.800v.2"/></svg><span>Info</span></a>
   <button id="tema" class="tema-btn sans" aria-label="Cambiar a modo oscuro">☾</button>
 </div></nav>
 
@@ -30,27 +27,28 @@
 <div class="subnav chips sans" id="subnav" hidden></div>
 
 <section class="resumen" id="inicio" data-v="inicio">
-  <button class="gps-grande sans" type="button" onclick="abrirCerca()"><span>📍</span><b>¿Qué tengo cerca?</b><small>El GPS os dice qué hay al lado y si está abierto</small></button>
-  <div class="puertas">
-    <a href="#dias"><img src="img/ballaro.jpg" alt=""><b>Plan por días</b><span>Cinco días contados, de la mañana a la noche</span></a>
-    <a href="#comer"><img src="img/comer.jpg" alt=""><b>Dónde comer</b><span>Los tres mejores de cada cosa, y todos los demás</span></a>
-    <a href="#probar"><img src="img/platos/arancina.jpg" alt=""><b>Qué probar</b><span>Los platos con foto, para ir tachando</span></a>
-    <a href="#callejera"><img src="img/platos/pane-panelle.jpg" alt=""><b>Ruta callejera</b><span>Siete paradas desde la puerta de casa</span></a>
-    <a href="#mapa"><img src="img/catedral.jpg" alt=""><b>Qué ver</b><span>Por barrios, con mapa</span></a>
-    <a href="#transporte"><img src="img/mondello.jpg" alt=""><b>Info</b><span>Aeropuerto, frases, tiempo y consejos</span></a>
+  <div class="ahora" id="ahora" aria-live="polite"><small>Vuestro viaje</small><b>Tres días en Palermo, con Nochevieja en medio</b></div>
+
+  <h2>El plan</h2>
+  <div class="dias-tarj">
+{{TARJETAS}}  </div>
+
+  <div class="antes" id="antes">
+    <h2>Antes de ir <span id="antesCuenta"></span></h2>
+    <p>Con las fiestas de por medio, esto no se puede dejar para allí.</p>
+    <ul>
+{{ANTES}}    </ul>
   </div>
-  <div class="kicker">El viaje, de un vistazo</div>
-  <h2>Dormís al lado del mercado</h2>
-  <p class="intro">Via Albergheria está en <b>Ballarò</b>, en pleno centro. Casi todo queda a menos de media hora andando.</p>
-{{LINEA}}
-  <div class="tip"><b>Tres cosas que os ahorran disgustos:</b> los mercados son de <b>mañana</b>; el <b>domingo</b> cierra buena parte de los
-  puestos; y si el pescado va <b>al peso</b>, preguntad el total antes de que lo corten.</div>
+
+  <h2>A mano</h2>
+  <div class="puertas">
+    <a href="#probar"><img src="img/platos/arancina.jpg" alt=""><b>Qué probar</b><span>Platos con foto, para ir tachando</span></a>
+    <a href="#comer"><img src="img/comer.jpg" alt=""><b>Los mejores</b><span>Tres de cada cosa</span></a>
+    <a href="#abre"><img src="img/vucciria.jpg" alt=""><b>¿Qué abre?</b><span>El 31 y el día 1</span></a>
+    <a href="#callejera"><img src="img/platos/pane-panelle.jpg" alt=""><b>Ruta callejera</b><span>Siete paradas desde casa</span></a>
+    <a href="#mapa"><img src="img/canti.jpg" alt=""><b>Qué ver</b><span>Por barrios, con mapa</span></a>
+    <a href="#frases"><img src="img/ballaro.jpg" alt=""><b>Frases</b><span>Para pedir sin señalar</span></a>
+  </div>
 </section>
 
-<section id="dias" class="etapa-sec" data-v="dias" data-t="Plan por días">
-  <div class="kicker">Sin prisa y comiendo</div>
-  <h2>Plan por días</h2>
-  <p class="intro">Cambiad el orden como queráis: cada día dice cuándo hacerlo para no encontraros nada cerrado. Todo lo subrayado se abre en Maps.</p>
-  <div class="chips sans" id="chipsDia"><button data-d="dia1">Día 1</button><button data-d="dia2">Día 2</button><button data-d="dia3">Día 3</button><button data-d="dia4">Día 4</button><button data-d="dia5">Día 5</button></div>
 {{DIAS}}
-</section>

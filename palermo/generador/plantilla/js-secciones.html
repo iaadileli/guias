@@ -1,7 +1,7 @@
 <script>
 /* ---------- SECCIONES: solo se ve una a la vez ---------- */
 (function(){
-  var secs = [].slice.call(document.querySelectorAll('main section[data-v]')), tabs = [].slice.call(document.querySelectorAll('.tabs a')),
+  var secs = [].slice.call(document.querySelectorAll('main section[data-v]')), tabs = [].slice.call(document.querySelectorAll('nav a[data-v]')),
       sub = document.getElementById('subnav'), hero = document.querySelector('.hero'), actual = null;
   function pinta(sec){
     var v = sec.dataset.v, hermanas = secs.filter(function(s){ return s.dataset.v === v; });
@@ -22,9 +22,8 @@
     var li = el.closest('#listaSitios > li'); if (li) window.filtraSitios('', '', true);
     var pi = el.closest('.probar-item'); if (pi && pi.classList.contains('oculto')) window.filtraProbar(pi.dataset.g.split(' ')[0]);
     if (li || pi || el.closest('.plan-card')) { var caja = (li || pi || el.closest('.plan-card')), d = caja.matches('details') ? caja : caja.querySelector('details'); if (d) d.open = true; }
-    var dp = el.closest('.dia-plan'); if (dp) { window.enseñaDia(dp.id); el = sec; }
-    if (el === sec) window.scrollTo(0, sec.dataset.v === 'inicio' ? 0 : Math.min(window.scrollY, 0));
-    else el.scrollIntoView({block: el.matches('article') ? 'start' : 'center'});
+    if (el === sec) window.scrollTo(0, 0);
+    else el.scrollIntoView({block: el.id ? 'start' : 'center'});
   };
   function segunHash(){
     var el = null, h = decodeURIComponent(location.hash.slice(1));
@@ -41,20 +40,71 @@
   });
   window.addEventListener('hashchange', segunHash);
 
-  /* --- plan por días: un día cada vez --- */
-  var chD = document.querySelectorAll('#chipsDia button'), arts = document.querySelectorAll('.dia-plan');
-  window.enseñaDia = function(id){
-    arts.forEach(function(a){ a.classList.toggle('oculto', a.id !== id); });
-    chD.forEach(function(b){ b.classList.toggle('activo', b.dataset.d === id); b.setAttribute('aria-pressed', b.dataset.d === id); });
-  };
-  chD.forEach(function(b){ b.onclick = function(){ window.enseñaDia(b.dataset.d); }; });
-  window.enseñaDia('dia1');
+  /* --- qué abre: el 31 o el 1 --- */
+  var chA = document.querySelectorAll('#chipsAbre button'), abD = document.querySelectorAll('.abre-dia');
+  function abreDia(n){
+    abD.forEach(function(d){ d.classList.toggle('oculto', d.dataset.abre !== n); });
+    chA.forEach(function(b){ b.classList.toggle('activo', b.dataset.n === n); b.setAttribute('aria-pressed', b.dataset.n === n); });
+  }
+  chA.forEach(function(b){ b.onclick = function(){ abreDia(b.dataset.n); }; });
 
-  /* --- qué abre cada día: en el móvil, un día cada vez, empezando por hoy --- */
-  var abre = document.getElementById('abre'), chS = document.querySelectorAll('#chipsSem button');
-  function semana(n){ abre.dataset.n = n; chS.forEach(function(b){ b.classList.toggle('activo', b.dataset.n == n); b.setAttribute('aria-pressed', b.dataset.n == n); }); }
-  chS.forEach(function(b){ b.onclick = function(){ semana(b.dataset.n); }; });
-  semana(new Date().getDay() || 7);
+  /* --- la hora de Palermo; ?hoy=2026-12-31T19:00 para probar --- */
+  var prueba = /[?&]hoy=([\d-]+T[\d:]+)/.exec(location.search);
+  if (prueba) { var fijo = new Date(prueba[1] + ':00+01:00'); window.RELOJ = function(){ return fijo; }; }
+  function reloj(){
+    var o = {};
+    new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Rome', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hour12:false})
+      .formatToParts(window.RELOJ ? window.RELOJ() : new Date()).forEach(function(p){ o[p.type] = p.value; });
+    return {f: o.year + '-' + o.month + '-' + o.day, m: (+o.hour % 24) * 60 + +o.minute};
+  }
+
+  /* --- inicio: lo que toca ahora --- */
+  var caja = document.getElementById('ahora'), tabDias = document.getElementById('tabDias');
+  function minutos(h){ var p = h.split(':'); return p[0] * 60 + +p[1]; }
+  function pintaAhora(){
+    var r = reloj(), sec = document.querySelector('[data-dia-fecha="' + r.f + '"]');
+    document.querySelectorAll('.parada.toca').forEach(function(p){ p.classList.remove('toca'); });
+    if (!sec) {
+      var falta = Math.round((Date.parse('2026-12-30') - Date.parse(r.f)) / 864e5);
+      caja.innerHTML = falta > 0
+        ? '<small>' + (falta === 1 ? 'Es mañana' : 'Faltan ' + falta + ' días') + '</small><b>Tres días en Palermo, con Nochevieja en medio</b><a href="#antes">Ver qué hay que reservar</a>'
+        : '<small>De vuelta</small><b>Aquí se queda la guía, por si volvéis</b><a href="#probar">Ver lo que habéis probado</a>';
+      return;
+    }
+    tabDias.setAttribute('href', '#' + sec.id);
+    var ps = [].slice.call(sec.querySelectorAll('.parada')), i = 0;
+    while (i < ps.length - 1 && minutos(ps[i + 1].dataset.h) <= r.m) i++;
+    var p = ps[i], sig = ps[i + 1], ya = minutos(p.dataset.h) <= r.m;
+    p.classList.add('toca');
+    caja.innerHTML = '<small>' + (ya ? 'Ahora toca' : 'Lo primero, a las ' + p.dataset.h) + '</small><b>' + p.querySelector('h4').textContent + '</b>' +
+      (ya && sig ? '<span>Después, a las ' + sig.dataset.h + ': ' + sig.querySelector('h4').textContent + '</span>' : '') +
+      '<div><a href="' + p.querySelector('.s-bot a').href + '" target="_blank" rel="noopener">📍 Llevadme</a><a class="sec" href="#' + sec.id + '">Ver el día</a></div>';
+    caja.className = 'ahora ' + sec.className.match(/\bd\d\b/)[0];
+  }
+  pintaAhora(); setInterval(pintaAhora, 60000);
+  abreDia(reloj().f >= '2027-01-01' ? '1' : '31');
+
+  /* --- el tiempo de cada día, sacado de la tabla del tiempo --- */
+  var rej = document.getElementById('tiempoRejilla');
+  function clima(){
+    document.querySelectorAll('[data-clima]').forEach(function(c){
+      var d = rej.querySelector('[data-t="' + c.dataset.clima + '"]'); if (!d) return;
+      var g = d.querySelector('.t-grados b'); if (!g) return;
+      c.textContent = ' · ' + d.querySelector('.t-icono').textContent + ' ' + g.textContent + ' · ' + d.querySelector('.t-lluvia').textContent.trim();
+    });
+  }
+  clima(); new MutationObserver(clima).observe(rej, {childList: true, subtree: true});
+
+  /* --- antes de ir: tachar lo reservado --- */
+  var KA = 'palermo-antes', hecho = {}, lisA = document.querySelectorAll('#antes li');
+  try { hecho = JSON.parse(localStorage.getItem(KA)) || {}; } catch(e){}
+  function pintaAntes(){
+    var n = 0;
+    lisA.forEach(function(li){ var si = !!hecho[li.dataset.id]; if (si) n++; li.classList.toggle('hecho', si); li.querySelector('.an-ok').setAttribute('aria-pressed', si); });
+    document.getElementById('antesCuenta').textContent = n + ' de ' + lisA.length;
+  }
+  lisA.forEach(function(li){ li.querySelector('.an-ok').onclick = function(){ hecho[li.dataset.id] = !hecho[li.dataset.id]; try { localStorage.setItem(KA, JSON.stringify(hecho)); } catch(e){} pintaAntes(); }; });
+  pintaAntes();
 
   /* --- todos los sitios: tipo y barrio --- */
   var lis = [].slice.call(document.querySelectorAll('#listaSitios > li')), T = '', Z = '', tope = 8,

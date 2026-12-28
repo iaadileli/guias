@@ -11,6 +11,7 @@ Para Antonio y Álvaro. Sin fechas de viaje: los horarios van de lunes a domingo
 5. Subir el nombre de la caché en `sw.js` en cada publicación.
 
 ## Decisiones
+- **28-dic, tercera versión, con fechas (30-dic a 1-ene)**: diseño cobalto y limón (`css-diseno.html`, Fraunces en `img/`), barra de cinco con GPS en el centro, «Ahora toca» en Inicio según la hora de Palermo (probar con `?hoy=2026-12-31T19:00`), `DIAS_PLAN` por paradas con hora, `ANTES` (reservas), `ABRE_COMER`/`ABRE_VER` y `FESTIVO_GPS` (qué abre el 31 y el 1) en `curado.py`. WebKit de Playwright se cuelga en este Mac: Safari, sin probar.
 - **28-dic, rehecha por secciones** (la primera versión era una tira de fichas y no gustó): barra Inicio/Días/Comer/Probar/Ver/Info, solo se ve una sección a la vez (`js-secciones.html`, `css-secciones.html`), días contados en `curado.py` (`DIAS_PLAN`), sitios plegados con filtro por tipo y barrio.
 - En la web pone «Via Albergheria», sin el número: es pública.
 - Lo no confirmado lleva ⚠ en su ficha; heladerías cerradas por temporada, también.

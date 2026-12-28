@@ -115,6 +115,8 @@ def li_sitio(x):
     else: datos.append('🕐 sin horario fiable: miradlo en Maps')
     pr = ' · '.join(t for t in [x.get('precio'), x.get('precio_txt')] if t)
     if pr: datos.append('💶 ' + esc(pr))
+    fx = next((r for r in C.ABRE_COMER if r[1] == x['nombre']), None)
+    if fx: datos.append('🎆 31 dic: %s · 1 ene: %s' % (fx[2] + (' (sin confirmar)' if fx[3] == 0 else ''), fx[4] + (' (sin confirmar)' if fx[5] == 0 else '')))
     if x.get('reservar') and x['_tipo'] in ('comer', 'bar'): datos.append('📞 ' + esc(x['reservar']))
     casa = desde_casa(x)
     if casa: datos.append('🏠 ' + casa)
@@ -177,19 +179,41 @@ print('e-sitios.html · %d fichas' % len(todos))
 
 # ------------------------------------------------------------------- plan por días
 POR_NOMBRE = {x['nombre']: x for x in PLANES + CALLE + REST + DULCE + BARES}
-def enlaza(t):
-    def f(m):
-        n, _, txt = m.group(1).partition('|')
-        return '<a class="mapa" href="%s" target="_blank" rel="noopener">%s</a>' % (maps(POR_NOMBRE[n]), txt or n)
-    return re.sub(r'\[\[(.+?)\]\]', f, t)
-linea, dias = ['  <ol class="linea-dias">'], []
+def lugar(ref, q=None): return maps(POR_NOMBRE[ref]) if ref else 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(q)
+def ruta(ps):
+    c = ['%.5f,%.5f' % tuple(POR_NOMBRE[p['ref']]['_c'] if p['ref'] else p['c']) for p in ps]
+    return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=%s&waypoints=%s' % (c[-1], urllib.parse.quote('|'.join(c[:-1])))
+def parada(p):
+    foto = '<img src="img/%s.jpg" alt="" loading="lazy" width="96" height="96">' % p['f'] if p.get('f') else ''
+    url = lugar(p['ref'], p.get('q'))
+    x = ''
+    if p.get('sello'): x += '<span class="seguro">✓ %s</span>' % p['sello']
+    if p.get('ojo'): x += '<p class="p-ojo">%s</p>' % p['ojo']
+    bot = '<a href="%s" target="_blank" rel="noopener">📍 Maps</a>' % url
+    if p.get('tel'): bot += '<a href="tel:%s">📞 Reservar</a>' % p['tel'].replace(' ', '')
+    return ('      <li class="parada p-%s" data-h="%s"><span class="p-hora">%s</span><div class="p-caja">%s<h4>%s</h4><p>%s</p>%s<div class="s-bot">%s</div></div></li>'
+            % (p['k'], p['h'], p['h'], foto, p['t'], p['x'], x, bot))
+tarj, dias = [], []
 for i, d in enumerate(C.DIAS_PLAN, 1):
-    linea.append('    <li><a href="#dia%d"><b>%s · %s</b><span>%s</span></a></li>' % (i, d['n'], d['tit'], d['corto']))
-    dias.append('  <article class="dia-plan" id="dia%d">\n    <div class="banner"><img loading="lazy" decoding="async" src="img/%s.jpg" alt="%s"><div class="pie">%s</div></div>\n    <h3>%s · %s</h3>\n    <p class="fechas-chip">Id %s</p>\n%s\n    <div class="tip">%s</div>\n  </article>' % (
-        i, d['foto'], html.escape(d['pie']), d['pie'], d['n'], d['tit'], d['cuando'],
-        '\n'.join('    <div class="momento"><b>%s</b><p>%s</p></div>' % (m, enlaza(t)) for m, t in d['partes']), d['ojo']))
-open(P + 'e-linea.html', 'w').write('\n'.join(linea + ['  </ol>']) + '\n')
-open(P + 'e-dias.html', 'w').write('\n'.join(dias) + '\n  <div class="tip"><b>Si llueve.</b> %s</div>\n' % enlaza(C.LLUVIA))
+    pp, corte = d['paradas'], next(j for j, p in enumerate(d['paradas']) if int(p['h'].split(':')[0]) >= 14)
+    tarj.append('    <a class="dia-tarj d%d" href="#dia%d" data-fecha="%s"><img src="img/%s.jpg" alt=""><span class="dt-num"><b>%s</b>%s</span><span class="dt-txt"><small>%s</small><b>%s</b><span>%s</span></span></a>'
+                % (i, i, d['fecha'], d['foto'], d['n'], d['mes'], d['sem'], d['tit'], d['corto']))
+    dias.append(('<section id="dia%d" class="etapa-sec dia-sec d%d" data-v="dias" data-t="%s %s" data-dia-fecha="%s">\n  <div class="dia-cab"><img src="img/%s.jpg" alt=""><span class="dt-num"><b>%s</b>%s</span><div><small>%s<span class="clima" data-clima="%s"></span></small><h2>%s</h2></div></div>\n  <p class="intro">%s</p>\n'
+                 '  <div class="rutas sans"><a href="%s" target="_blank" rel="noopener">🚶 Mañana a pie</a><a href="%s" target="_blank" rel="noopener">🌙 Tarde y noche</a></div>\n  <ol class="paradas">\n%s\n  </ol>\n  %s\n</section>\n')
+                % (i, i, d['sem'][:3], d['n'], d['fecha'], d['foto'], d['n'], d['mes'], d['sem'], d['fecha'], d['tit'], d['entrada'], ruta(pp[:corte]), ruta(pp[corte:]), '\n'.join(map(parada, pp)), d['extra'] if d.get('extra') else ''))
+open(P + 'e-tarjetas.html', 'w').write('\n'.join(tarj) + '\n')
+open(P + 'e-dias.html', 'w').write('\n'.join(dias))
+open(P + 'e-antes.html', 'w').write('\n'.join('    <li data-id="%s"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: %s"></button><div><b>%s</b><p>%s</p></div>%s</li>' % (
+    k, t, t, x, ''.join('<a class="an-ir" href="%s"%s>%s</a>' % (u, ' target="_blank" rel="noopener"' if u.startswith('http') else '', e) for e, u in L)) for k, t, x, L in C.ANTES) + '\n')
+def filas_abre(L, dia):
+    i = 2 if dia == 31 else 4
+    out = []
+    for r in sorted(L, key=lambda r: {1: 0, 0: 1, -1: 2}[r[i + 1]]):
+        est = {1: ('si', 'confirmado'), 0: ('quiza', 'sin confirmar'), -1: ('no', 'cierra')}[r[i + 1]]
+        url = lugar(r[1]) if r[1] in POR_NOMBRE else lugar(None, r[1] if 'Palermo' in r[1] else r[1] + ', Palermo')
+        out.append('      <li class="ab-%s"><a href="%s" target="_blank" rel="noopener">%s</a><span>%s</span><i>%s</i></li>' % (est[0], url, esc(r[0]), r[i] if r[i + 1] >= 0 or 'cont' in r[i] else 'cerrado', est[1]))
+    return '    <ul class="abre-lista">\n%s\n    </ul>\n' % '\n'.join(out)
+open(P + 'e-abre.html', 'w').write(''.join('  <div class="abre-dia" data-abre="%d">\n    <h3>Para comer</h3>\n%s    <h3>Para ver</h3>\n%s  </div>\n' % (d, filas_abre(C.ABRE_COMER, d), filas_abre(C.ABRE_VER, d)) for d in (31, 1)))
 
 open(P + 'comer/leyenda.html', 'w').write('  <div class="leyenda-sellos">' + ''.join(
     '<span><i style="background:%s">%s</i>%s</span>' % (COLOR[k], cuerpo_sello(k), TITULO[k]) for k in SVG) +
@@ -206,21 +230,12 @@ for x in CALLE + REST + DULCE + BARES + TIENDAS + PLANES:
                'c': x['_tipo'], 's': s[0] if s else '', 'r': (x.get('nota') or 0) if x['_tipo'] not in ('plan', 'tienda') else 0,
                'la': round(x['_c'][0], 6), 'lo': round(x['_c'][1], 6), 'ap': 0, 'q': consulta(x),
                'p': [k for k in x.get('prueba') or [] if k in NOMBRE_PLATO],
+               'f': [None if t is None else C.franjas(t) if t else [] for t in C.FESTIVO_GPS.get(x['nombre'], (None, None))],
                'h': [C.franjas(t) for t in ds] if ds and all(not t or C.franjas(t) for t in ds) else None})
 open('sitios.js', 'w').write('const PLATOS=%s;\nconst SITIOS=%s;\n' % (
     json.dumps(NOMBRE_PLATO, ensure_ascii=False, separators=(',', ':')), json.dumps(js, ensure_ascii=False, separators=(',', ':'))))
+assert not set(C.FESTIVO_GPS) - {j['n'] for j in js}, set(C.FESTIVO_GPS) - {j['n'] for j in js}
 print('sitios.js · %d sitios · %d con horario%s' % (len(js), sum(1 for j in js if j['h']), ' · SIN COORDENADAS: ' + ', '.join(faltan) if faltan else ''))
-
-# ---------------------------------------------------------- quién abre cada día
-filas = []
-for x in sorted(REST, key=ORDEN):
-    hs = C.abre(x)
-    if (x.get('nota') or 0) < 2 or not hs: continue
-    filas.append('      <tr><td class="ab-n"><a href="#%s">%s</a></td>%s</tr>' % (x['_zona'], esc(x['nombre']), ''.join(
-        '<td class="%s">%s</td>' % ({'sí': 'ab-si', '—': 'ab-no'}.get(v, 'ab-medio'), v) for v in hs)))
-open(P + 'e-abre.html', 'w').write('  <div class="tabla-wrap">\n    <table class="hoteles tabla-abre">\n      <thead><tr><th></th>%s</tr></thead>\n      <tbody>\n%s\n      </tbody>\n    </table>\n  </div>\n'
-    % (''.join('<th>%s</th>' % d for d in C.DIAS), '\n'.join(filas)))
-print('e-abre.html · %d filas' % len(filas))
 
 # ---------------------------------------------------------------------- podio
 TODOS = {x['nombre']: x for x in CALLE + REST + DULCE + BARES}

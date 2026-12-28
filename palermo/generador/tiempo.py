@@ -28,16 +28,9 @@ for i, f in enumerate(d['time']):
     filas.append('    <div class="t-dia%s" data-t="%s"><div class="t-cuando"><b>%s %d</b><span>de %s</span></div><div class="t-icono" aria-hidden="true">%s</div>'
       '<div class="t-cielo">%s</div><div class="t-grados"><b>%d°</b><span>%d°</span></div><div class="t-lluvia">💧 %d%%</div><div class="t-viento">💨 %d km/h</div></div>'
       % (' mojado' if ll >= 50 else '', f, SEMANA[x.weekday()], x.day, MESES[x.month-1], e, t, round(d['temperature_2m_max'][i]), round(d['temperature_2m_min'][i]), ll, round(d['wind_speed_10m_max'][i])))
-a = pide('https://archive-api.open-meteo.com/v1/archive?latitude=%s&longitude=%s&start_date=2016-01-01&end_date=2025-12-31'
-         '&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=%s' % (LAT, LON, TZ))['daily']
-mx, mn, ll = (collections.defaultdict(list) for _ in range(3))
-for f, u, v, p in zip(a['time'], a['temperature_2m_max'], a['temperature_2m_min'], a['precipitation_sum']):
-    if u is None: continue
-    m = int(f[5:7]); mx[m].append(u); mn[m].append(v); ll[m].append((p or 0) >= 1)
-meses = ''.join('<tr><td><b>%s</b></td><td>%d°</td><td>%d°</td><td>%d</td></tr>\n' % (MESES[m-1], round(statistics.mean(mx[m])), round(statistics.mean(mn[m])), round(sum(ll[m]) / 10)) for m in range(1, 13))
 hoy = datetime.date.today()
 open('generador/plantilla/d0-tiempo.html', 'w').write('''
-<section id="tiempo" class="etapa-sec">
+<section id="tiempo" class="etapa-sec" data-v="info" data-t="Tiempo">
   <div class="kicker">Qué meter en la maleta</div>
   <h2>El tiempo</h2>
   <p class="intro">Los próximos siete días en Palermo. Se actualiza al abrir la guía.</p>
@@ -45,12 +38,6 @@ open('generador/plantilla/d0-tiempo.html', 'w').write('''
 %s
   </div>
   <div class="t-pie sans"><span id="tiempoSello">Predicción del %d de %s</span></div>
-  <details class="bcard-plega"><summary>Cómo es cada mes</summary>
-    <div class="tabla-wrap"><table class="hoteles"><thead><tr><th>Mes</th><th>Máxima</th><th>Mínima</th><th>Días de lluvia</th></tr></thead><tbody>
-%s</tbody></table></div>
-    <p class="presu-nota">Media real de 2016 a 2025 (Open-Meteo). Día de lluvia: 1 mm o más.</p>
-  </details>
 </section>
-''' % ('\n'.join(filas), hoy.day, MESES[hoy.month-1], meses))
+''' % ('\n'.join(filas), hoy.day, MESES[hoy.month-1]))
 print('d0-tiempo.html ·', len(filas), 'días')
-print(meses)

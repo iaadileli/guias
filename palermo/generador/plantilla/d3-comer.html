@@ -1,5 +1,12 @@
 
-<section id="probar" class="etapa-sec" data-v="probar">
+<section id="comer" class="etapa-sec" data-v="comer" data-t="Mejores">
+  <div class="kicker">Si solo vais a tres de cada cosa</div>
+  <h2>Los mejores</h2>
+{{PODIO}}
+  <a class="ir-comer sans" href="#sitios">Ver todos los sitios <span>por tipo y barrio ›</span></a>
+</section>
+
+<section id="probar" class="etapa-sec" data-v="comer" data-t="Probar">
   <div class="kicker">La lista</div>
   <h2>Qué hay que probar</h2>
   <p class="intro">Tocad una foto para saber qué es y dónde comerlo. Con el <b>＋</b> la tacháis.</p>
@@ -7,30 +14,24 @@
 {{PROBAR}}
 </section>
 
-<section id="comer" class="etapa-sec" data-v="comer" data-t="⭐ Los mejores">
-  <div class="kicker">Si solo vais a tres de cada cosa</div>
-  <h2>Los mejores</h2>
-{{PODIO}}
-  <a class="ir-comer sans" href="#sitios">Ver todos los sitios <span>por tipo y barrio ›</span></a>
-</section>
-
-<section id="sitios" class="etapa-sec" data-v="comer" data-t="Todos los sitios">
+<section id="sitios" class="etapa-sec" data-v="comer" data-t="Todos">
   <div class="kicker">Elegid tipo y barrio</div>
   <h2>Todos los sitios</h2>
   <div class="chips sans" id="chipsTipo">
     <button class="activo" data-t="">Todo</button><button data-t="calle">🥙 De pie</button><button data-t="comer">🍝 Mesa</button><button data-t="dulce">🍨 Dulce y café</button><button data-t="bar">🍷 Copas</button><button data-t="tienda">🛍️ Para llevar</button>
   </div>
   <label class="sel-zona sans">Barrio <select id="selZona"><option value="">Todos</option><option value="ballaro">Ballarò, vuestro barrio</option><option value="capo">Capo, Catedral y Massimo</option><option value="kalsa">Kalsa y Vucciria</option><option value="politeama">Politeama y la Zisa</option><option value="mondello">Mondello</option><option value="excursiones">Fuera de Palermo</option></select></label>
+  <p class="presu-nota">Horarios de una semana normal. Para fiestas, <a href="#abre">¿qué abre?</a></p>
   <p class="cuantos sans" id="cuantos" aria-live="polite"></p>
 {{SITIOS}}
   <button class="ver-mas sans" id="verMas" type="button">Ver más</button>
   <p class="presu-nota">★★★ imprescindible · ★★ muy bueno · ★ plan B. <b>€</b> menos de 15 € por persona · <b>€€</b> de 15 a 35 · <b>€€€</b> más de 35. La foto pequeña es del plato, no del local.</p>
 </section>
 
-<section id="abre" class="etapa-sec" data-v="comer" data-t="Qué abre cada día">
-  <div class="kicker">Para no comerse un cierre</div>
-  <h2>Qué restaurantes abren cada día</h2>
-  <p class="intro"><b>sí</b>: mediodía y noche · <b>—</b>: cerrado. Los horarios cambian: confirmad por teléfono o en Maps.</p>
-  <div class="chips sans" id="chipsSem"><button data-n="1">Lun</button><button data-n="2">Mar</button><button data-n="3">Mié</button><button data-n="4">Jue</button><button data-n="5">Vie</button><button data-n="6">Sáb</button><button data-n="7">Dom</button></div>
+<section id="abre" class="etapa-sec" data-v="comer" data-t="¿Qué abre?">
+  <h2>¿Qué abre en fiestas?</h2>
+  <p class="intro"><b>Confirmado</b> es que el sitio ha publicado su horario de fiesta. <b>Sin confirmar</b>, que solo consta el de siempre: llamad o mirad Maps antes de ir. Con los mercados no contéis el día 1.</p>
+  <div class="chips sans" id="chipsAbre"><button data-n="31">Jueves 31</button><button data-n="1">Viernes 1</button></div>
 {{ABRE}}
+  <p class="presu-nota">Consultado el 28 de diciembre. Bisso, Vespri, Salutami a’ Nonna, Isgrò, Ottava Nota, Osteria Maqueda y Passìu están aquí porque abren; no los hemos comparado con el resto de la guía.</p>
 </section>

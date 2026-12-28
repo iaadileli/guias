@@ -271,7 +271,7 @@ function avisaNueva(reg){
     boton.disabled = true;
     if (!('caches' in window)) { texto.textContent = 'Tu navegador no permite guardarlos'; return; }
     var hechos = 0;
-    caches.open('palermo-v2').then(function(c){
+    caches.open('palermo-v3').then(function(c){
       return rutas.reduce(function(cadena, r){
         return cadena.then(function(){
           return c.add(new Request(r, {cache: 'reload'})).catch(function(){}).then(function(){
@@ -287,180 +287,6 @@ function avisaNueva(reg){
       boton.disabled = false;
     });
   }
-})();
-</script>
-<script>
-/* ---------- HOY: lo que toca según la fecha ---------- */
-(function(){
-  var host = document.getElementById('hoy');
-  if (!host) return;
-
-  var dias = [].slice.call(document.querySelectorAll('[data-fecha]'));
-  if (!dias.length) return;
-
-  var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto',
-               'septiembre','octubre','noviembre','diciembre'];
-  var SEMANA = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
-
-  function iso(d){ return d.toISOString().slice(0,10); }
-  function deIso(s){ var p = s.split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
-  function bonita(d){ return SEMANA[d.getDay()] + ' ' + d.getDate() + ' de ' + MESES[d.getMonth()]; }
-  function mmss(s){ return Math.floor(s/60) + ':' + String(Math.round(s)%60).padStart(2,'0'); }
-
-  // en los días de traslado hay dos bloques con la misma fecha: si no se quitan
-  // los repetidos, indexOf devuelve siempre el primero y las flechas ‹ › se quedan
-  // clavadas en ese día sin poder pasar al siguiente.
-  var fechas = dias.map(function(d){ return d.dataset.fecha; }).sort()
-                   .filter(function(f, n, todas){ return f !== todas[n-1]; });
-  var PRIMERA = fechas[0], ULTIMA = fechas[fechas.length-1];
-
-  // día que se está mostrando: hoy, o el que el usuario elija con las flechas
-  var elegido = null;
-
-  function bloquesDe(fecha){
-    return dias.filter(function(d){ return d.dataset.fecha === fecha; });
-  }
-
-  function seccionDe(bloque){
-    var s = bloque.closest('section.etapa-sec');
-    return s ? {id: s.id, titulo: (s.querySelector('h2')||{}).textContent || ''} : null;
-  }
-
-  function pinta(fecha){
-    var bloques = bloquesDe(fecha);
-    if (!bloques.length) { host.innerHTML = ''; return; }
-
-    var d = deIso(fecha);
-    var numero = bloques[0].querySelector('h4').textContent.match(/Día\s+(\d+)/);
-    // en los días de traslado hay dos bloques: se sale de uno y se duerme en el otro.
-    // El título los muestra encadenados y la comida y el hotel son los del destino.
-    var secs = bloques.map(seccionDe).filter(Boolean);
-    var sec = secs[secs.length - 1];
-    var nombres = [], vistos = {};
-    secs.forEach(function(x){
-      var n = x.titulo.split('—')[0].trim();
-      if (!vistos[n]) { vistos[n] = 1; nombres.push(n); }
-    });
-    var esHoy = fecha === iso(new Date());
-
-    // plan: el texto de todos los bloques de esa fecha
-    var plan = bloques.map(function(b){
-      var titulo = b.querySelector('h4').cloneNode(true);
-      var f = titulo.querySelector('.fecha'); if (f) f.remove();
-      // el madrugador y los avisos se pintan aparte, en su propia caja. Si no se
-      // excluyen aquí, sus párrafos salen otra vez dentro del texto del día.
-      var ps = [].slice.call(b.querySelectorAll('p')).filter(function(p){
-        return !p.closest('.madrugador, .tip');
-      }).map(function(p){ return p.innerHTML; }).join(' ');
-      // los avisos del día (.tip) llevan lo importante: horarios raros, planes B, timos
-      var tip = b.querySelector('.tip');
-      var mad = b.querySelector('.madrugador');
-      return '<p style="margin-bottom:8px"><b>' + titulo.textContent.trim() + '</b> — ' + ps + '</p>' +
-             (mad ? '<div class="hoy-tip hoy-mad">' + mad.innerHTML + '</div>' : '') +
-             (tip ? '<div class="hoy-tip">' + tip.innerHTML + '</div>' : '');
-    }).join('');
-
-    // audios de esos días
-    var audios = [];
-    if (typeof AUDIOS !== 'undefined') {
-      bloques.forEach(function(b){
-        AUDIOS.filter(function(p){ return p.s === b.dataset.dia; }).forEach(function(p){ audios.push(p); });
-      });
-    }
-
-    // comida y hotel de la etapa
-    var comer = sec ? document.querySelector('#' + sec.id + ' .comer') : null;
-    // Por si alguna sección se queda sin lista propia: se busca una hermana
-    // con el mismo nombre base y se usa la suya.
-    if (sec && (!comer || !comer.querySelector('.sitios > li'))) {
-      var raiz = sec.id.replace(/\d+$/, '');
-      var hermana = [].slice.call(document.querySelectorAll('section.etapa-sec')).filter(function(x){
-        return x.id !== sec.id && x.id.replace(/\d+$/, '') === raiz && x.querySelector('.comer .sitios > li');
-      })[0];
-      if (hermana) comer = hermana.querySelector('.comer');
-    }
-    var sitios = comer ? [].slice.call(comer.querySelectorAll('.sitios > li')).slice(0,3) : [];
-
-    var h = '<div class="hoy-caja' + (esHoy ? '' : ' hoy-caja') + '">';
-    h += '<div class="hoy-cab"><span class="hoy-eti">' + (esHoy ? '● Hoy' : 'Día del viaje') + '</span>';
-    h += '<span class="hoy-fecha">' + bonita(d) + '</span></div>';
-    h += '<h2>' + (numero ? 'Día ' + numero[1] + ' · ' : '') + nombres.join(' → ') + '</h2>';
-    h += '<div class="hoy-plan">' + plan + '</div>';
-
-    h += '<div class="hoy-rejilla">';
-    if (audios.length) {
-      h += '<div class="hoy-tarjeta"><h4>🎧 Para escuchar hoy</h4>';
-      audios.forEach(function(p){
-        h += '<button class="hoy-audio" data-audio="' + p.id + '"><span class="ic">▶</span>' +
-             '<span>' + p.t + '</span><span class="du">' + mmss(p.d) + '</span></button>';
-      });
-      h += '</div>';
-    }
-    if (sitios.length) {
-      h += '<div class="hoy-tarjeta"><h4>🍜 Dónde comer por aquí</h4><ul>';
-      sitios.forEach(function(li){
-        var n = li.querySelector('.nombre'), a = li.querySelector('a');
-        if (n && a) h += '<li><a href="' + a.href + '" target="_blank" rel="noopener">' + n.textContent + '</a></li>';
-      });
-      var secComer = comer ? comer.closest('section') : sec;
-      h += '</ul><a href="#' + (secComer ? secComer.id : '') + '" style="font-size:.84rem">ver los ' +
-           (comer ? comer.querySelectorAll('.sitios > li').length : 0) + ' sitios →</a></div>';
-    }
-    h += '</div>';
-
-    h += '<div class="hoy-pie">';
-    if (sec) h += '<a class="hoy-btn" href="#' + sec.id + '">Ver la etapa completa</a>';
-    h += '<a class="hoy-btn ghost" href="#hoteles">Mi hotel</a>';
-    h += '<div class="hoy-nav"><button id="hoyAnt" title="Día anterior">‹</button>' +
-         (esHoy ? '' : '<button id="hoyVolver" title="Volver a hoy" style="width:auto;padding:0 12px;font-size:.82rem">hoy</button>') +
-         '<button id="hoySig" title="Día siguiente">›</button></div>';
-    h += '</div></div>';
-
-    host.innerHTML = h;
-
-    // reproducir con el reproductor de la audioguía
-    host.querySelectorAll('[data-audio]').forEach(function(b){
-      b.onclick = function(){
-        var real = document.querySelector('.pista[data-id="' + b.dataset.audio + '"]');
-        if (real) real.click();
-      };
-    });
-    var i = fechas.indexOf(fecha);
-    var ant = host.querySelector('#hoyAnt'), sig = host.querySelector('#hoySig'), vol = host.querySelector('#hoyVolver');
-    if (ant) ant.onclick = function(){ elegido = fechas[Math.max(0, i-1)]; pinta(elegido); };
-    if (sig) sig.onclick = function(){ elegido = fechas[Math.min(fechas.length-1, i+1)]; pinta(elegido); };
-    if (vol) vol.onclick = function(){ elegido = null; arranca(); };
-  }
-
-  function cuentaAtras(dias_faltan){
-    host.innerHTML =
-      '<div class="hoy-caja hoy-cuenta">' +
-        '<div class="hoy-cab"><span class="hoy-eti">Cuenta atrás</span></div>' +
-        '<h2>' + (dias_faltan === 1 ? 'Mañana salís' : 'Faltan ' + dias_faltan + ' días') + '</h2>' +
-        '<div class="hoy-plan">Cuando empiece el viaje, aquí aparecerá automáticamente el plan del día, ' +
-        'los audios que tocan y dónde comer cerca.</div>' +
-        '<div class="hoy-pie"><button class="hoy-btn" id="hoyVerPrimero">Ver el primer día</button></div>' +
-      '</div>';
-    host.querySelector('#hoyVerPrimero').onclick = function(){ elegido = PRIMERA; pinta(PRIMERA); };
-  }
-
-  function arranca(){
-    var hoy = iso(new Date());
-    if (elegido) return pinta(elegido);
-    if (hoy < PRIMERA) {
-      var faltan = Math.round((deIso(PRIMERA) - deIso(hoy)) / 86400000);
-      return cuentaAtras(faltan);
-    }
-    if (hoy > ULTIMA) {
-      host.innerHTML = '<div class="hoy-caja hoy-cuenta"><div class="hoy-cab">' +
-        '<span class="hoy-eti">El viaje terminó</span></div><h2>Ya estáis de vuelta</h2>' +
-        '<div class="hoy-plan">Aquí queda todo por si queréis recordarlo.</div></div>';
-      return;
-    }
-    pinta(hoy);
-  }
-
-  arranca();
 })();
 </script>
 <script>
@@ -745,19 +571,25 @@ function avisaNueva(reg){
   /* la hora de Palermo, aunque el móvil siga en otra zona */
   function ahora(){
     var o = {};
-    new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Rome', weekday:'short', hour:'2-digit', minute:'2-digit', hour12:false})
-      .formatToParts(new Date()).forEach(function(p){ o[p.type] = p.value; });
-    return {d: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(o.weekday), m: (+o.hour % 24)*60 + +o.minute};
+    new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Rome', weekday:'short', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hour12:false})
+      .formatToParts(window.RELOJ ? window.RELOJ() : new Date()).forEach(function(p){ o[p.type] = p.value; });
+    return {d: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(o.weekday), m: (+o.hour % 24)*60 + +o.minute, f: o.year + '-' + o.month + '-' + o.day};
   }
-  function hhmm(m){ m = m % 1440; var x = m % 60; return Math.floor(m/60) + (x ? ':' + String(x).padStart(2,'0') : ''); }
+  function hhmm(m){ if (m === 1440) return '24'; m = m % 1440; var x = m % 60; return Math.floor(m/60) + (x ? ':' + String(x).padStart(2,'0') : ''); }
   function abierto(s){
     if (!s.h) return null;
-    var t = ahora(), hoy = s.h[t.d], ayer = s.h[(t.d+6)%7], i;
+    var t = ahora(), fi = {'2026-12-31':0,'2027-01-01':1}[t.f], pub = fi !== undefined && s.f && s.f[fi], hoy = pub || s.h[t.d], ayer = s.h[(t.d+6)%7], i;
     for (i = 0; i < ayer.length; i++) if (ayer[i][1] > 1440 && t.m < ayer[i][1]-1440) return {ok:1, t:'abierto hasta las ' + hhmm(ayer[i][1])};
     for (i = 0; i < hoy.length; i++) if (t.m >= hoy[i][0] && t.m < hoy[i][1]) return {ok:1, t:'abierto hasta las ' + hhmm(hoy[i][1])};
     for (i = 0; i < hoy.length; i++) if (t.m < hoy[i][0]) return {ok:0, t:'abre hoy a las ' + hhmm(hoy[i][0])};
     return {ok:0, t: hoy.length ? 'ya ha cerrado hoy' : 'hoy cierra'};
   }
+  var abiertoNormal = abierto;
+  abierto = function(s){          // el 31 y el 1, lo que no ha publicado horario de fiesta se avisa
+    var a = abiertoNormal(s), f = {'2026-12-31':0,'2027-01-01':1}[ahora().f];
+    if (a && f !== undefined && !(s.f && s.f[f]) && a.ok) a.t = 'horario de siempre, ' + a.t.replace('abierto ', '') + '; hoy es fiesta, confirmadlo';
+    return a;
+  };
   window.abiertoAhora = abierto;
 
   function pinta(){

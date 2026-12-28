@@ -15,10 +15,14 @@ ELEGIDAS = {   # dic-2026, tras mirar las hojas de contacto
  'ballaro':      ('fotos1.json', 'ballaro', 5, 1600),
  'catedral':     ('fotos1.json', 'catedral', 12, 1600),
  'cala':         ('fotos1.json', 'cala', 13, 1600),
- 'politeama':    ('fotos1.json', 'politeama', 2, 1600),
+ 'politeama':    ('File:Palermo - Teatro Politeama Garibaldi - 2025-09-07 17-33-55 001.JPG', 'x', 0, 1600),
  'mondello':     ('fotos1.json', 'mondello', 12, 1600),
  'cefalu':       ('fotos1.json', 'cefalu', 1, 1600),
  'cupulas':      ('fotos1.json', 'cataldo', 0, 1600),
+ 'palatina':     ('File:Cappella Palatina Kuppel.jpg', 'x', 0, 1600),
+ 'canti':        ('File:Quattro canti (Palermo) 03.jpg', 'x', 0, 1600),
+ 'pescado-capo': ('fotos1.json', 'capo', 11, 1600),
+ 'vucciria':     ('fotos1.json', 'vucciria', 1, 1600),
  'comer':        ('fotos1.json', 'callejera', 10, 1600),
 }
 
