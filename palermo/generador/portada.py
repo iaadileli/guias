@@ -33,12 +33,14 @@ def texto(xy, t, font, fill):
     for dx, dy in ((2, 2), (1, 1), (0, 2)):
         d.text((xy[0]+dx, xy[1]+dy), t, font=font, fill=(10, 8, 12))
     d.text(xy, t, font=font, fill=fill)
-texto((64, 372), 'PARA ANTONIO Y ÁLVARO',
-       font=ImageFont.truetype(SANS_B, 22), fill=(250, 232, 214))
-texto((60, 410), 'Palermo a bocados',
-       font=ImageFont.truetype(SERIF, 84), fill='white')
-texto((64, 524), 'Mercados, arancine, trattorie y cannoli',
-       font=ImageFont.truetype(SERIF, 33), fill=(250, 240, 228))
+def fina(t):   # Helvetica Neue Light en el Mac; si no está, la de siempre
+    for i in range(16):
+        try: f = ImageFont.truetype('/System/Library/Fonts/HelveticaNeue.ttc', t, index=i)
+        except OSError: break
+        if f.getname()[1] == 'Light': return f
+    return ImageFont.truetype(SERIF, t)
+texto((60, 404), 'Palermo Nochevieja', font=ImageFont.truetype(SERIF, 96), fill='white')
+texto((66, 526), 'Antonio y Álvaro', font=fina(40), fill='white')
 im.save('img/portada.jpg', quality=90, optimize=True)
 print('img/portada.jpg', im.size)
 

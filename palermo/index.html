@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Palermo a bocados</title>
+<title>Palermo Nochevieja</title>
 <meta name="description" content="Guía de Palermo para comérsela: comida callejera, trattorie, dulces y helados con dirección, horario y precio, qué hay que probar, qué ver y un GPS que os dice lo que tenéis cerca.">
 <meta name="theme-color" content="#1f4396">
 <link rel="manifest" href="manifest.webmanifest">
@@ -12,21 +12,21 @@
 <meta name="apple-mobile-web-app-title" content="Palermo">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍋</text></svg>">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Palermo a bocados">
+<meta property="og:site_name" content="Palermo Nochevieja">
 <meta property="og:locale" content="es_ES">
 <meta property="og:url" content="https://iaadileli.github.io/guias/palermo/">
-<meta property="og:title" content="Palermo a bocados">
-<meta property="og:description" content="Mercados, arancine, trattorie y cannoli. Para Antonio y Álvaro.">
-<meta property="og:image" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg">
-<meta property="og:image:secure_url" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg">
+<meta property="og:title" content="Palermo Nochevieja">
+<meta property="og:description" content="Antonio y Álvaro">
+<meta property="og:image" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?2">
+<meta property="og:image:secure_url" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?2">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Palermo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Palermo a bocados">
-<meta name="twitter:description" content="Mercados, arancine, trattorie y cannoli.">
-<meta name="twitter:image" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg">
+<meta name="twitter:title" content="Palermo Nochevieja">
+<meta name="twitter:description" content="Antonio y Álvaro">
+<meta name="twitter:image" content="https://iaadileli.github.io/guias/palermo/img/portada.jpg?2">
 <style>
   :root{
     --crema:#fbf8f2; --tinta:#26282b; --tinta2:#5f6b70;
@@ -1208,7 +1208,7 @@
   header.hero{border:0;margin-bottom:22px;overflow:visible}
   header.hero::after{content:'';position:absolute;left:0;right:0;bottom:-22px;height:22px;background:var(--azulejo) 50% 0/22px 22px}
   .hero-inner{padding:80px 24px 26px} .hero h1{font-size:clamp(3rem,13vw,5.4rem);font-weight:600;line-height:.94;letter-spacing:-.025em}
-  .hero .fechas{font:600 .95rem/1.4 var(--letra);letter-spacing:0;text-transform:none;margin:0 0 10px}
+  .hero .fechas{font:300 1.35rem/1.3 var(--letra);letter-spacing:.01em;text-transform:none;margin:12px 0 0}
 
   /* barra */
   nav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -1325,8 +1325,8 @@
 <header class="hero">
   <a class="otras-guias" href="../index.html" style="position:absolute;top:14px;left:14px;z-index:2;background:rgba(0,0,0,.45);color:#fff;text-decoration:none;font:600 .85rem/1 -apple-system,'Segoe UI',sans-serif;padding:11px 14px;border-radius:999px">‹ Todas las guías</a>
   <div class="hero-inner">
-    <div class="fechas">Antonio y Álvaro · 30 dic – 1 ene</div>
-    <h1>Palermo<br>a bocados</h1>
+    <h1>Palermo<br>Nochevieja</h1>
+    <div class="fechas">Antonio y Álvaro</div>
   </div>
 </header>
 
@@ -3448,7 +3448,7 @@ function avisaNueva(reg){
     boton.disabled = true;
     if (!('caches' in window)) { texto.textContent = 'Tu navegador no permite guardarlos'; return; }
     var hechos = 0;
-    caches.open('guias-palermo-v6').then(function(c){
+    caches.open('guias-palermo-v7').then(function(c){
       return rutas.reduce(function(cadena, r){
         return cadena.then(function(){
           return c.add(new Request(r, {cache: 'reload'})).catch(function(){}).then(function(){
