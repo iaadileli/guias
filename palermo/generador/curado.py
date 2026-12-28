@@ -96,3 +96,46 @@ def horario_corto(h):
         d = 'todos los días' if (i, j) == (0, 6) else (DIAS[i] if i == j else '%s%s%s' % (DIAS[i], ' y ' if j == i + 1 else '-', DIAS[j]))
         out.append('%s %s' % (d, ds[i] or 'cerrado')); i = j + 1
     return ' · '.join(out)
+
+# ------------------------------------------------------------------ plan por días
+# Sin fechas: cada día dice cuándo NO hacerlo. [[Nombre exacto]] o [[Nombre exacto|texto]] = enlace a Maps
+# (construir.py se para si el nombre no existe). Horarios comprobados con los de cada ficha (invierno).
+DIAS_PLAN = [
+ {'n': 'Día 1', 'tit': 'Vuestro barrio y los reyes normandos', 'corto': 'Ballarò, la Capilla Palatina y vino siciliano', 'cuando': 'lunes, jueves, viernes o sábado',
+  'foto': 'ballaro', 'pie': 'El mercado de Ballarò, a un paseo de casa', 'partes': [
+  ('Mañana', "Desayunad una porción de <b>sfincione</b> en vuestra misma calle, en [[Forno Storico Pietro Marino|Pietro Marino]]. De ahí, a primera hora, a la [[Palacio Real y Capilla Palatina|Capilla Palatina]]: mosaicos dorados y techo árabe. Al lado está el jardín de [[San Giovanni degli Eremiti]]."),
+  ('Mediodía', "Bajad al [[Mercado de Ballarò|mercado de Ballarò]] cuando está más vivo y comed en [[Trattoria Calessino|Calessino]], de mediodía y sin ceremonia."),
+  ('Tarde', "La [[Iglesia del Gesù (Casa Professa)|Casa Professa]], forrada de mármoles de colores (cierra a las 16:30). Luego, siesta: la casa está al lado."),
+  ('Noche', "Una copa de vino siciliano en [[Scecco Rampante]]. De jueves a sábado, cena en [[Trattoria Bersagliere|Bersagliere]]; el lunes, en [[Moltivolti]].")],
+  'ojo': 'Comprad antes la entrada de la Capilla. Hombros y rodillas cubiertos.'},
+ {'n': 'Día 2', 'tit': 'Tejados, cúpulas rojas y el mercado del Capo', 'corto': 'La Catedral, el Capo y un cannolo en un convento', 'cuando': 'de miércoles a sábado',
+  'foto': 'cupulas', 'pie': 'La Martorana y las cúpulas rojas de San Cataldo', 'partes': [
+  ('Mañana', "Los [[Catedral y sus tejados|tejados de la Catedral]] a las 9:30, recién abiertos. Después, el [[Mercado del Capo|mercado del Capo]]: tiene que ser <b>antes de la una</b>."),
+  ('Mediodía', "Comed de pie en el mercado, o acercaos a [[Panelle e Crocchè – No Zu Totò|No Zu Totò]] a por un pan con <b>panelle y crocchè</b>."),
+  ('Tarde', "Los [[Quattro Canti y Fontana Pretoria|Quattro Canti]], los mosaicos de [[La Martorana]] y las cúpulas rojas de [[San Cataldo]]. Terminad con un <b>cannolo</b> en el claustro de [[I Segreti del Chiostro]], que cierra a las 17:30."),
+  ('Noche', "Cena en [[Trattoria Ai Cascinari|Ai Cascinari]], cocina palermitana de manual. De postre, <b>brioche con helado</b> en [[Cappadonia Gelati|Cappadonia]].")],
+  'ojo': 'Reservad Ai Cascinari: +39 091 651 9804.'},
+ {'n': 'Día 3', 'tit': 'La Kalsa, el puerto viejo y noche de brasas', 'corto': 'Palacios de día, Vucciria de noche', 'cuando': 'de martes a sábado; mejor de jueves a sábado',
+  'foto': 'cala', 'pie': 'La Cala, el puerto viejo', 'partes': [
+  ('Mañana', "El [[Palazzo Abatellis]], pequeño y con dos obras maestras. Luego, los ficus gigantes del [[Jardín Botánico]]."),
+  ('Mediodía', "Pan con panelle en la plaza, en [[Friggitoria Chiluzzo|Chiluzzo]]. Si os atrevéis con el <b>bocadillo de bazo</b>, el bueno es el de [[Pani ca' Meusa Porta Carbone|Porta Carbone]], frente al puerto."),
+  ('Tarde', "[[Palazzo Butera]] una hora larga antes de que caiga el sol, y paseo junto al mar por [[La Cala, Porta Felice y Foro Italico|el Foro Italico y la Cala]]."),
+  ('Noche', "Cena en [[Buatta Cucina Popolana|Buatta]]. Después, la [[La Vucciria|Vucciria]]: <b>stigghiola</b> a la brasa y un vasito en la [[Taverna Azzurra]], antes de las once.")],
+  'ojo': 'En los puestos de brasa, preguntad el precio antes de pedir.'},
+ {'n': 'Día 4', 'tit': 'Mosaicos en Monreale y tarde de mar', 'corto': 'Monreale por la mañana, Mondello por la tarde', 'cuando': 'de martes a viernes',
+  'foto': 'mondello', 'pie': 'La bahía de Mondello', 'partes': [
+  ('Mañana', "Autobús 389 desde Piazza Indipendenza, cerca de casa, hasta [[Monreale: catedral de los mosaicos y claustro|Monreale]]. Id pronto: la catedral cierra de 12:45 a 14:00."),
+  ('Mediodía', "Vuelta al centro y autobús 806 a [[Playa de Mondello|Mondello]]. Pescado en [[L'angolo di Mondello – Trattoria da Franco|Trattoria da Franco]], que da comidas hasta las 15:30."),
+  ('Tarde', "Paseo por la bahía y <b>brioche con helado</b> en el [[Bar Galatea]]."),
+  ('Noche', "Copa en la [[Enoteca Picone]] y cena de pescado en [[Osteria Mercede]].")],
+  'ojo': 'El 389 ha cambiado varias veces este año: comprobadlo el mismo día. Mercede se reserva por teléfono: +39 091 332243.'},
+ {'n': 'Día 5', 'tit': 'Cefalù, en tren', 'corto': 'Un pueblo con playa, catedral y un peñón encima', 'cuando': 'cualquier día; el domingo hay menos trenes',
+  'foto': 'cefalu', 'pie': 'Cefalù, a unos 50 minutos en tren', 'partes': [
+  ('Mañana', "Tren directo a [[Cefalù]] y subida a la <b>Rocca</b> antes de que apriete el sol. En invierno la última entrada es a las 15."),
+  ('Mediodía', "Comida en el pueblo, y la catedral."),
+  ('Tarde', "Playa o paseo por el puerto viejo, y tren de vuelta."),
+  ('Noche', "Para despediros, [[Aja Mola]]: pescado en versión moderna, junto a la Cala.")],
+  'ojo': 'Aja Mola se reserva por la web.'},
+]
+LLUVIA = "Plan de interior: la [[Palacio Real y Capilla Palatina|Capilla Palatina]], la [[Galería de Arte Moderno]] (abre todos los días) y, de martes a sábado, el [[Museo de las Marionetas y función de pupi|Museo de las Marionetas]] con la función de las 17."
+FOTO_PODIO = ['pane-meusa', 'anelletti', 'pasta-ricci', 'cannolo', 'cassata', 'granita', 'marsala']

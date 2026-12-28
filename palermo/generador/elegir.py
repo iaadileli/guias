@@ -18,6 +18,7 @@ ELEGIDAS = {   # dic-2026, tras mirar las hojas de contacto
  'politeama':    ('fotos1.json', 'politeama', 2, 1600),
  'mondello':     ('fotos1.json', 'mondello', 12, 1600),
  'cefalu':       ('fotos1.json', 'cefalu', 1, 1600),
+ 'cupulas':      ('fotos1.json', 'cataldo', 0, 1600),
  'comer':        ('fotos1.json', 'callejera', 10, 1600),
 }
 

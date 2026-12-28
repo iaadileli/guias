@@ -1,33 +1,36 @@
 
-<section id="probar" class="etapa-sec">
+<section id="probar" class="etapa-sec" data-v="probar">
   <div class="kicker">La lista</div>
   <h2>Qué hay que probar</h2>
-  <p class="intro">Tachad lo que vaya cayendo; se guarda en el móvil. El botón <b>«El más cercano»</b> os dice con el GPS
-  dónde probar eso mismo, y si está abierto.</p>
+  <p class="intro">Tocad una foto para saber qué es y dónde comerlo. Con el <b>＋</b> la tacháis.</p>
   <div class="probar-cuenta sans" id="probarCuenta" aria-live="polite"><span></span><div class="probar-barra"><i></i></div></div>
 {{PROBAR}}
 </section>
 
-<section id="comer" class="etapa-sec">
+<section id="comer" class="etapa-sec" data-v="comer" data-t="⭐ Los mejores">
   <div class="kicker">Si solo vais a tres de cada cosa</div>
   <h2>Los mejores</h2>
-  <div class="banner">
-    <img loading="lazy" decoding="async" src="img/comer.jpg" alt="Mostrador de comida callejera en Palermo, con fuentes de fritos y verduras" onerror="this.classList.add('fallo');this.parentElement.classList.add('sinfoto')">
-    <div class="pie">Comida callejera en Palermo</div>
-  </div>
 {{PODIO}}
-  <p class="presu-nota"><b>€</b> menos de 15 € por persona · <b>€€</b> de 15 a 35 · <b>€€€</b> más de 35. La nota sale de cruzar guías italianas y reseñas recientes.</p>
-{{LEYENDA}}
-  <h3 class="sub-h">Todos los sitios, por zonas</h3>
-  <div class="ir-etapas">
-    <a class="ir-etapa" href="#ballaro"><b>Ballarò</b><span>sitios</span></a>
-    <a class="ir-etapa" href="#capo"><b>Capo y Catedral</b><span>sitios</span></a>
-    <a class="ir-etapa" href="#kalsa"><b>Kalsa y Vucciria</b><span>sitios</span></a>
-    <a class="ir-etapa" href="#politeama"><b>Politeama</b><span>sitios</span></a>
-    <a class="ir-etapa" href="#mondello"><b>Mondello</b><span>sitios</span></a>
-  </div>
+  <a class="ir-comer sans" href="#sitios">Ver todos los sitios <span>por tipo y barrio ›</span></a>
+</section>
 
-  <h3 class="sub-h" id="abre">Qué restaurantes abren cada día</h3>
-  <p class="intro">Los de dos y tres estrellas. <b>sí</b>: mediodía y noche · <b>—</b>: cerrado. Los horarios cambian: confirmad por teléfono o en Maps.</p>
+<section id="sitios" class="etapa-sec" data-v="comer" data-t="Todos los sitios">
+  <div class="kicker">Elegid tipo y barrio</div>
+  <h2>Todos los sitios</h2>
+  <div class="chips sans" id="chipsTipo">
+    <button class="activo" data-t="">Todo</button><button data-t="calle">🥙 De pie</button><button data-t="comer">🍝 Mesa</button><button data-t="dulce">🍨 Dulce y café</button><button data-t="bar">🍷 Copas</button><button data-t="tienda">🛍️ Para llevar</button>
+  </div>
+  <label class="sel-zona sans">Barrio <select id="selZona"><option value="">Todos</option><option value="ballaro">Ballarò, vuestro barrio</option><option value="capo">Capo, Catedral y Massimo</option><option value="kalsa">Kalsa y Vucciria</option><option value="politeama">Politeama y la Zisa</option><option value="mondello">Mondello</option><option value="excursiones">Fuera de Palermo</option></select></label>
+  <p class="cuantos sans" id="cuantos" aria-live="polite"></p>
+{{SITIOS}}
+  <button class="ver-mas sans" id="verMas" type="button">Ver más</button>
+  <p class="presu-nota">★★★ imprescindible · ★★ muy bueno · ★ plan B. <b>€</b> menos de 15 € por persona · <b>€€</b> de 15 a 35 · <b>€€€</b> más de 35. La foto pequeña es del plato, no del local.</p>
+</section>
+
+<section id="abre" class="etapa-sec" data-v="comer" data-t="Qué abre cada día">
+  <div class="kicker">Para no comerse un cierre</div>
+  <h2>Qué restaurantes abren cada día</h2>
+  <p class="intro"><b>sí</b>: mediodía y noche · <b>—</b>: cerrado. Los horarios cambian: confirmad por teléfono o en Maps.</p>
+  <div class="chips sans" id="chipsSem"><button data-n="1">Lun</button><button data-n="2">Mar</button><button data-n="3">Mié</button><button data-n="4">Jue</button><button data-n="5">Vie</button><button data-n="6">Sáb</button><button data-n="7">Dom</button></div>
 {{ABRE}}
 </section>

@@ -12,20 +12,21 @@ lee = lambda f: open(P + f).read() if os.path.exists(P + f) else ''
 
 def zona(z):
     s = lee('zonas/%s.html' % z)
-    for hueco, f in (('{{VER}}', '-ver'), ('{{COMER}}', '-comer'), ('{{TIENDAS}}', '-tiendas')):
+    for hueco, f in (('{{VER}}', '-ver'), ('{{COMER}}', '-comer')):
         assert hueco in s, 'falta %s en %s' % (hueco, z)
         s = s.replace(hueco, lee('zonas/%s%s.html' % (z, f)))
     return s
 
 comer = lee('d3-comer.html')
-for hueco, pieza in (('{{LEYENDA}}', 'comer/leyenda.html'), ('{{ABRE}}', 'e-abre.html'),
+for hueco, pieza in (('{{SITIOS}}', 'e-sitios.html'), ('{{ABRE}}', 'e-abre.html'),
                      ('{{PROBAR}}', 'e-probar.html'), ('{{PODIO}}', 'e-podio.html')):
     assert hueco in comer, 'falta ' + hueco
     comer = comer.replace(hueco, lee(pieza))
-partes = [lee(f) for f in ('head-nuevo.html', 'css-base.html', 'css-pmo.html', 'c1-cabecera.html')]
+cab = lee('c1-cabecera.html').replace('{{LINEA}}', lee('e-linea.html')).replace('{{LINEA2}}', '').replace('{{DIAS}}', lee('e-dias.html'))
+partes = [lee(f) for f in ('head-nuevo.html', 'css-base.html', 'css-pmo.html', 'css-secciones.html')] + [cab]
 partes += [comer, lee('d2-callejera.html'), lee('c3-mapa.html')] + [zona(z) for z in ZONAS]
-partes += [lee(f) for f in ('d4-frases.html', 'd0-tiempo.html', 'd5-transporte.html', 'd6-practico.html', 'd7-offline.html',
-                            'd8-footer.html', 'js-tiempo.html', '3-scripts.html')]
+partes += [lee(f) for f in ('d5-transporte.html', 'd6-practico.html', 'd4-frases.html', 'd0-tiempo.html', 'd7-offline.html',
+                            'd8-footer.html', 'js-tiempo.html', 'js-secciones.html', '3-scripts.html')]
 html = ''.join(partes)
 assert '{{' not in html, 'queda un hueco sin rellenar: ' + html[html.index('{{'):html.index('{{') + 30]
 
@@ -46,4 +47,4 @@ html = html.replace('</style>\n<body>', '</style>\n</head>\n<body>', 1)
 if not html.rstrip().endswith('</html>'):
     html = html.rstrip() + '\n</html>\n'
 open('index.html', 'w').write(html)
-print('index.html montado: %d KB · %d fichas · %d planes · créditos de %d fotos' % (len(html) // 1024, html.count('<li><span class="nombre">'), html.count('plan-card"'), len(c)))
+print('index.html montado: %d KB · %d fichas · %d planes · créditos de %d fotos' % (len(html) // 1024, html.count('class="s-plega"'), html.count('plan-card'), len(c)))

@@ -1,21 +1,4 @@
 <script>
-  function toggleMenuInfo(e){
-    e.stopPropagation();
-    var p=document.getElementById('menuInfo'), b=document.getElementById('menuBtn');
-    var abierto=p.classList.toggle('abierto');
-    b.setAttribute('aria-expanded', abierto ? 'true' : 'false');
-  }
-  function cerrarMenuInfo(){
-    var p=document.getElementById('menuInfo'), b=document.getElementById('menuBtn');
-    p.classList.remove('abierto');
-    b.setAttribute('aria-expanded','false');
-  }
-  // cerrar al hacer clic fuera del panel o al pulsar Escape
-  document.addEventListener('click', function(e){
-    var p=document.getElementById('menuInfo'), b=document.getElementById('menuBtn');
-    if(p.classList.contains('abierto') && !p.contains(e.target) && !b.contains(e.target)) cerrarMenuInfo();
-  });
-  document.addEventListener('keydown', function(e){ if(e.key==='Escape') cerrarMenuInfo(); });
 
   // ---- Guardar la web para verla sin conexión ----
   var elEstado = document.getElementById('estadoOffline');
@@ -288,7 +271,7 @@ function avisaNueva(reg){
     boton.disabled = true;
     if (!('caches' in window)) { texto.textContent = 'Tu navegador no permite guardarlos'; return; }
     var hechos = 0;
-    caches.open('palermo-v1').then(function(c){
+    caches.open('palermo-v2').then(function(c){
       return rutas.reduce(function(cadena, r){
         return cadena.then(function(){
           return c.add(new Request(r, {cache: 'reload'})).catch(function(){}).then(function(){
@@ -389,14 +372,14 @@ function avisaNueva(reg){
     var comer = sec ? document.querySelector('#' + sec.id + ' .comer') : null;
     // Por si alguna sección se queda sin lista propia: se busca una hermana
     // con el mismo nombre base y se usa la suya.
-    if (sec && (!comer || !comer.querySelector('.sitios li'))) {
+    if (sec && (!comer || !comer.querySelector('.sitios > li'))) {
       var raiz = sec.id.replace(/\d+$/, '');
       var hermana = [].slice.call(document.querySelectorAll('section.etapa-sec')).filter(function(x){
-        return x.id !== sec.id && x.id.replace(/\d+$/, '') === raiz && x.querySelector('.comer .sitios li');
+        return x.id !== sec.id && x.id.replace(/\d+$/, '') === raiz && x.querySelector('.comer .sitios > li');
       })[0];
       if (hermana) comer = hermana.querySelector('.comer');
     }
-    var sitios = comer ? [].slice.call(comer.querySelectorAll('.sitios li')).slice(0,3) : [];
+    var sitios = comer ? [].slice.call(comer.querySelectorAll('.sitios > li')).slice(0,3) : [];
 
     var h = '<div class="hoy-caja' + (esHoy ? '' : ' hoy-caja') + '">';
     h += '<div class="hoy-cab"><span class="hoy-eti">' + (esHoy ? '● Hoy' : 'Día del viaje') + '</span>';
@@ -421,7 +404,7 @@ function avisaNueva(reg){
       });
       var secComer = comer ? comer.closest('section') : sec;
       h += '</ul><a href="#' + (secComer ? secComer.id : '') + '" style="font-size:.84rem">ver los ' +
-           (comer ? comer.querySelectorAll('.sitios li').length : 0) + ' sitios →</a></div>';
+           (comer ? comer.querySelectorAll('.sitios > li').length : 0) + ' sitios →</a></div>';
     }
     h += '</div>';
 
@@ -491,19 +474,19 @@ function avisaNueva(reg){
   }
   document.querySelectorAll('section.etapa-sec').forEach(function(sec){
     var h2 = sec.querySelector('h2');
-    anota(sec, h2 ? h2.textContent : sec.id, 'etapa', '#' + sec.id);
+    anota(sec, h2 ? h2.textContent : sec.id, 'sección', '#' + sec.id);
     sec.querySelectorAll('[data-dia] h4').forEach(function(h4){
       var c = h4.cloneNode(true), f = c.querySelector('.fecha'); if (f) f.remove();
       anota(h4, c.textContent, (h2?h2.textContent.split('—')[0].trim():''), '#' + sec.id);
     });
     sec.querySelectorAll('.sitios .nombre').forEach(function(n){
-      anota(n, n.textContent, 'comer en ' + (h2?h2.textContent.split('—')[0].trim():''), '#' + sec.id);
+      var p = n.parentNode.querySelector('small'); anota(n, n.textContent, p ? p.textContent : 'sitio', '#' + sec.id);
     });
     sec.querySelectorAll('.plato').forEach(function(p){
       anota(p, p.textContent, 'plato de ' + (h2?h2.textContent.split('—')[0].trim():''), '#' + sec.id);
     });
   });
-  document.querySelectorAll('.pr-t h4').forEach(function(h){ anota(h, h.textContent, 'qué probar', '#probar'); });
+  document.querySelectorAll('.probar-item h4').forEach(function(h){ anota(h, h.textContent, 'qué probar', '#probar'); });
   document.querySelectorAll('.plan-card h4').forEach(function(h){ var c = h.cloneNode(true), f = c.querySelector('.fecha'); if (f) f.remove(); anota(h, c.textContent, 'qué ver', '#mapa'); });
   document.querySelectorAll('.hotel').forEach(function(a){ anota(a, a.textContent, 'hotel', '#hoteles'); });
   document.querySelectorAll('#practico h4, #comer h3, .bcard h4').forEach(function(h){
@@ -543,8 +526,7 @@ function avisaNueva(reg){
             if (b) { b.scrollIntoView({block:'center'}); b.click(); }
           } else if (x.el) {
             e.preventDefault();
-            for (var de = x.el.closest('details'); de; de = de.parentElement.closest('details')) de.open = true;
-            x.el.scrollIntoView({block:'center', behavior:'smooth'});
+            window.mostrar(x.el);
             x.el.style.transition = 'background .3s';
             var previo = x.el.style.background;
             x.el.style.background = '#ffe9b0';
@@ -598,7 +580,7 @@ function avisaNueva(reg){
     return n ? n.textContent.trim().toLowerCase().replace(/\s+/g,'-') : null;
   }
 
-  document.querySelectorAll('.sitios li').forEach(function(li){
+  document.querySelectorAll('.sitios > li').forEach(function(li){
     var k = id(li); if (!k) return;
     var b = document.createElement('button');
     b.className = 'marcar';
@@ -614,15 +596,15 @@ function avisaNueva(reg){
       if (hechos[k]) delete hechos[k]; else hechos[k] = 1;
       guarda(); pinta(); cuenta();
     };
-    li.appendChild(b);
+    (li.querySelector('.s-bot') || li).appendChild(b);
     pinta();
   });
 
   // contador por etapa
   function cuenta(){
     document.querySelectorAll('.comer').forEach(function(c){
-      var lis = c.querySelectorAll('.sitios li');
-      var ok = c.querySelectorAll('.sitios li.hecho').length;
+      var lis = c.querySelectorAll('.sitios > li');
+      var ok = c.querySelectorAll('.sitios > li.hecho').length;
       var e = c.querySelector('.contador-probados');
       if (!e) {
         e = document.createElement('div');
@@ -682,89 +664,6 @@ function avisaNueva(reg){
 })();
 </script>
 <script>
-/* ---------- ETAPAS: desplegable en móvil en vez de scroll lateral ---------- */
-(function(){
-  var wrap = document.querySelector('nav .wrap');
-  if (!wrap) return;
-  var enlaces = [].slice.call(wrap.querySelectorAll('a'));
-  if (!enlaces.length) return;
-
-  var sel = document.createElement('select');
-  sel.className = 'etapas-sel sans';
-  sel.setAttribute('aria-label', 'Ir a una zona de la guía');
-  sel.innerHTML = '<option value="">Ir a una zona…</option>' +
-    enlaces.map(function(a){
-      return '<option value="' + a.getAttribute('href') + '">' + a.textContent.trim() + '</option>';
-    }).join('');
-  sel.onchange = function(){
-    if (!sel.value) return;
-    var d = document.querySelector(sel.value);
-    if (d) d.scrollIntoView({behavior:'smooth', block:'start'});
-    sel.selectedIndex = 0;
-  };
-  wrap.parentNode.insertBefore(sel, wrap);
-})();
-/* ---------- ACCESO RÁPIDO: un solo botón en vez de tres ---------- */
-(function(){
-  // fuera los flotantes antiguos, que competían por la misma esquina
-  ['arriba','irhoy'].forEach(function(id){
-    var v = document.getElementById(id); if (v) v.remove();
-  });
-
-  var ACCESOS = [
-    {ic:'📍', t:'Cerca',    a:'cerca'},
-    {ic:'🍽️', t:'Comer',    a:'#comer'},
-    {ic:'🍋', t:'Qué probar', a:'#probar'},
-    {ic:'🗣️', t:'Frases',  a:'#frases'},
-    {ic:'↑',  t:'Arriba',   a:'top'}
-  ];
-
-  var caja = document.createElement('div');
-  caja.id = 'rapido';
-  caja.innerHTML =
-    '<div class="rap-lista">' +
-      ACCESOS.map(function(x){
-        return '<button class="rap-item" data-a="' + x.a + '">' +
-               '<span class="rap-t">' + x.t + '</span>' +
-               '<span class="rap-ic">' + x.ic + '</span></button>';
-      }).join('') +
-    '</div>' +
-    '<button class="rap-btn" aria-label="Accesos rápidos" aria-expanded="false">⚡</button>';
-  document.body.appendChild(caja);
-
-  var btn = caja.querySelector('.rap-btn');
-  function abre(v){
-    caja.classList.toggle('abierto', v);
-    btn.setAttribute('aria-expanded', v ? 'true' : 'false');
-    btn.textContent = v ? '✕' : '⚡';
-  }
-  btn.onclick = function(e){ e.stopPropagation(); abre(!caja.classList.contains('abierto')); };
-  document.addEventListener('click', function(){ abre(false); });
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') abre(false); });
-
-  caja.querySelectorAll('.rap-item').forEach(function(b){
-    b.onclick = function(e){
-      e.stopPropagation();
-      abre(false);
-      if (b.dataset.a === 'cerca') return window.abrirCerca && window.abrirCerca();
-      if (b.dataset.a === 'top') return window.scrollTo({top:0, behavior:'smooth'});
-      var destino = document.querySelector(b.dataset.a);
-      if (destino) destino.scrollIntoView({behavior:'smooth', block:'start'});
-    };
-  });
-
-  // aparece al bajar; en lo alto de la página estorba
-  var previo = 0;
-  window.addEventListener('scroll', function(){
-    var y = window.scrollY;
-    if ((y > 500) !== (previo > 500)) {
-      caja.classList.toggle('visible', y > 500);
-      if (y <= 500) abre(false);
-    }
-    previo = y;
-  }, {passive:true});
-})();
-
 /* ---------- FILTRO DE PLATOS ---------- */
 (function(){
   var botones = document.querySelectorAll('.fp');
@@ -918,7 +817,7 @@ function avisaNueva(reg){
       var si = !!ok[it.dataset.clave]; if (si) n++;
       it.classList.toggle('hecho', si);
       var b = it.querySelector('.pr-ok');
-      b.textContent = si ? '✓ Probado' : '＋ Probado'; b.setAttribute('aria-pressed', si);
+      b.textContent = si ? '✓' : '＋'; b.setAttribute('aria-pressed', si); b.setAttribute('aria-label', (si ? 'Quitar de probados: ' : 'Marcar como probado: ') + it.querySelector('h4').textContent);
     });
     var c = document.getElementById('probarCuenta');
     if (c) { c.querySelector('span').textContent = n ? 'Lleváis ' + n + ' de ' + items.length : items.length + ' cosas que probar: marcad las que caigan';
@@ -936,11 +835,11 @@ function avisaNueva(reg){
   document.querySelectorAll('.ir-etapa').forEach(function(a){
     var sec = document.querySelector(a.getAttribute('href'));
     if (!sec) return;
-    var n = sec.querySelectorAll('.sitios li').length;
+    var n = sec.querySelectorAll('.sitios > li').length;
     var etq = a.querySelector('span');
     if (etq) etq.textContent = n + (n === 1 ? ' sitio' : ' sitios');
   });
-  var total = document.querySelectorAll('.sitios li').length;
+  var total = document.querySelectorAll('.sitios > li').length;
   document.querySelectorAll('[data-total-sitios]').forEach(function(e){ e.textContent = total; });
 })();
 </script>

@@ -1,0 +1,88 @@
+<script>
+/* ---------- SECCIONES: solo se ve una a la vez ---------- */
+(function(){
+  var secs = [].slice.call(document.querySelectorAll('main section[data-v]')), tabs = [].slice.call(document.querySelectorAll('.tabs a')),
+      sub = document.getElementById('subnav'), hero = document.querySelector('.hero'), actual = null;
+  function pinta(sec){
+    var v = sec.dataset.v, hermanas = secs.filter(function(s){ return s.dataset.v === v; });
+    secs.forEach(function(s){ s.classList.toggle('activa', s === sec); });
+    tabs.forEach(function(a){ var si = a.dataset.v === v; a.classList.toggle('activa', si); if (si) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    hero.hidden = v !== 'inicio';
+    document.body.dataset.vista = v;
+    sub.hidden = hermanas.length < 2;
+    sub.innerHTML = hermanas.length < 2 ? '' : hermanas.map(function(s){ return '<a href="#' + s.id + '"' + (s === sec ? ' class="activo"' : '') + '>' + s.dataset.t + '</a>'; }).join('');
+    var act = sub.querySelector('.activo'); if (act) sub.scrollLeft = act.offsetLeft - (sub.clientWidth - act.offsetWidth) / 2;
+    actual = sec;
+    var mw = sec.querySelector('.mapa-wrap'); if (mw) mw.scrollLeft = (mw.scrollWidth - mw.clientWidth) * .55;
+  }
+  // enseña un elemento esté donde esté: cambia de sección, abre lo plegado y baja hasta él
+  window.mostrar = function(el){
+    var sec = el.closest('section[data-v]'); if (!sec) return;
+    if (sec !== actual) pinta(sec);
+    var li = el.closest('#listaSitios > li'); if (li) window.filtraSitios('', '', true);
+    var pi = el.closest('.probar-item'); if (pi && pi.classList.contains('oculto')) window.filtraProbar(pi.dataset.g.split(' ')[0]);
+    if (li || pi || el.closest('.plan-card')) { var caja = (li || pi || el.closest('.plan-card')), d = caja.matches('details') ? caja : caja.querySelector('details'); if (d) d.open = true; }
+    var dp = el.closest('.dia-plan'); if (dp) { window.enseñaDia(dp.id); el = sec; }
+    if (el === sec) window.scrollTo(0, sec.dataset.v === 'inicio' ? 0 : Math.min(window.scrollY, 0));
+    else el.scrollIntoView({block: el.matches('article') ? 'start' : 'center'});
+  };
+  function segunHash(){
+    var el = null, h = decodeURIComponent(location.hash.slice(1));
+    if (h) el = document.getElementById(h);
+    if (!el || !el.closest('section[data-v]')) el = document.getElementById('inicio');
+    window.mostrar(el);
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]'); if (!a || e.defaultPrevented) return;
+    var el = document.getElementById(a.getAttribute('href').slice(1)); if (!el) return;
+    e.preventDefault();
+    if (a.dataset.zona !== undefined) window.filtraSitios('', a.dataset.zona);
+    if (location.hash === a.getAttribute('href')) window.mostrar(el); else location.hash = el.id;
+  });
+  window.addEventListener('hashchange', segunHash);
+
+  /* --- plan por días: un día cada vez --- */
+  var chD = document.querySelectorAll('#chipsDia button'), arts = document.querySelectorAll('.dia-plan');
+  window.enseñaDia = function(id){
+    arts.forEach(function(a){ a.classList.toggle('oculto', a.id !== id); });
+    chD.forEach(function(b){ b.classList.toggle('activo', b.dataset.d === id); b.setAttribute('aria-pressed', b.dataset.d === id); });
+  };
+  chD.forEach(function(b){ b.onclick = function(){ window.enseñaDia(b.dataset.d); }; });
+  window.enseñaDia('dia1');
+
+  /* --- qué abre cada día: en el móvil, un día cada vez, empezando por hoy --- */
+  var abre = document.getElementById('abre'), chS = document.querySelectorAll('#chipsSem button');
+  function semana(n){ abre.dataset.n = n; chS.forEach(function(b){ b.classList.toggle('activo', b.dataset.n == n); b.setAttribute('aria-pressed', b.dataset.n == n); }); }
+  chS.forEach(function(b){ b.onclick = function(){ semana(b.dataset.n); }; });
+  semana(new Date().getDay() || 7);
+
+  /* --- todos los sitios: tipo y barrio --- */
+  var lis = [].slice.call(document.querySelectorAll('#listaSitios > li')), T = '', Z = '', tope = 8,
+      sel = document.getElementById('selZona'), mas = document.getElementById('verMas'), chT = document.querySelectorAll('#chipsTipo button');
+  function lista(){
+    var n = 0;
+    lis.forEach(function(li){ var va = (!T || li.dataset.t === T) && (!Z || li.dataset.z === Z); if (va) n++; li.hidden = !va || n > tope; });
+    document.getElementById('cuantos').textContent = n ? n + (n === 1 ? ' sitio' : ' sitios') + ', los mejores primero' : 'Aquí no hay ninguno de ese tipo: probad con otro barrio.';
+    mas.hidden = n <= tope; mas.textContent = 'Ver más (' + (n - tope) + ')';
+    chT.forEach(function(b){ b.classList.toggle('activo', b.dataset.t === T); b.setAttribute('aria-pressed', b.dataset.t === T); });
+    sel.value = Z;
+  }
+  window.filtraSitios = function(t, z, todo){ T = t; Z = z; tope = todo ? 999 : 8; lista(); };
+  chT.forEach(function(b){ b.onclick = function(){ T = b.dataset.t; tope = 8; lista(); }; });
+  sel.onchange = function(){ Z = sel.value; tope = 8; lista(); };
+  mas.onclick = function(){ tope += 12; lista(); };
+  lista();
+
+  /* --- qué probar: por grupos --- */
+  var chP = document.querySelectorAll('#chipsProbar button'), its = document.querySelectorAll('.probar-item');
+  window.filtraProbar = function(g){
+    its.forEach(function(i){ i.classList.toggle('oculto', i.dataset.g.split(' ').indexOf(g) < 0); });
+    chP.forEach(function(b){ b.classList.toggle('activo', b.dataset.g === g); b.setAttribute('aria-pressed', b.dataset.g === g); });
+  };
+  chP.forEach(function(b){ b.onclick = function(){ window.filtraProbar(b.dataset.g); }; });
+  window.filtraProbar('impr');
+
+  document.documentElement.classList.add('con-secciones');
+  segunHash();
+})();
+</script>

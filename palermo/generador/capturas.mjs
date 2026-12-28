@@ -17,37 +17,17 @@ mkdirSync(salida, { recursive: true });
 // en el Mac a veces no baja el «headless shell» (la CDN corta a los 30 s): se usa el
 // Chromium completo en modo sin ventana, que es el mismo motor
 const nav = await chromium.launch().catch(() => chromium.launch({ channel: 'chromium' }));
-// --- escritorio
-const p = await nav.newPage({ viewport: { width: 1280, height: 900 } });
-await p.goto(URL, { waitUntil: 'networkidle' });
-await p.screenshot({ path: `${salida}/1-portada.png` });
-for (const [nombre, sel] of [['2-probar','#probar'], ['3-comer','.podio'], ['4-callejera','#callejera'], ['5-mapa','#mapa'], ['6-ballaro','#ballaro'],
-                             ['7-kalsa-comer','#kalsa .comer'], ['8-excursiones','#excursiones'], ['9-frases','#frases'], ['13-transporte','#transporte'], ['14-practico','#practico'], ['15-tiempo','#tiempo'], ['16-abre','#abre']]) {
-  const el = await p.$(sel);
-  if (el) { await el.scrollIntoViewIfNeeded(); await p.waitForTimeout(350);
-            await p.screenshot({ path: `${salida}/${nombre}.png` }); }
-}
-// --- modo oscuro
-await p.evaluate(() => document.querySelector('#tema')?.click());
-await p.evaluate(() => document.querySelector('#ballaro')?.scrollIntoView());
-await p.waitForTimeout(350);
-await p.screenshot({ path: `${salida}/10-oscuro.png` });
-await p.evaluate(() => document.querySelector('.podio')?.scrollIntoView());
-await p.waitForTimeout(350);
-await p.screenshot({ path: `${salida}/10b-oscuro-mejores.png` });
-// --- móvil
-const m = await nav.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
-await m.goto(URL, { waitUntil: 'networkidle' });
-await m.screenshot({ path: `${salida}/11-movil-portada.png` });
-await m.evaluate(() => document.querySelector('#ballaro')?.scrollIntoView());
-await m.waitForTimeout(300);
-await m.screenshot({ path: `${salida}/12-movil-este.png` });
-await m.evaluate(() => document.querySelector('.probar')?.scrollIntoView());
-await m.waitForTimeout(300);
-await m.screenshot({ path: `${salida}/14-movil-probar.png` });
-for (const id of ['comer','callejera','ballaro','excursiones','transporte','practico','frases','tiempo','mapa','abre']) {
-  await m.evaluate(i => document.getElementById(i).scrollIntoView(), id); await m.waitForTimeout(350);
-  await m.screenshot({ path: `${salida}/m-${id}.png` });
+const V = ['inicio','dias','comer','sitios','probar','mapa','ballaro','capo','callejera','transporte','frases','abre'];
+for (const [pre, vp, esc] of [['m', { width: 390, height: 844 }, 2], ['d', { width: 1280, height: 850 }, 1]]) {
+  const p = await nav.newPage({ viewport: vp, deviceScaleFactor: esc });
+  await p.goto(URL, { waitUntil: 'networkidle' });
+  for (const v of V) {
+    await p.evaluate(v => { location.hash = v; }, v); await p.waitForTimeout(350);
+    await p.screenshot({ path: `${salida}/${pre}-${v}.png` });
+    if (v === 'dias' || v === 'inicio' || v === 'comer') { await p.evaluate(() => scrollTo(0, 720)); await p.waitForTimeout(300); await p.screenshot({ path: `${salida}/${pre}-${v}2.png` }); }
+  }
+  await p.evaluate(() => { location.hash = 'sitios'; }); await p.waitForTimeout(200); await p.click('#listaSitios > li summary'); await p.waitForTimeout(300); await p.screenshot({ path: `${salida}/${pre}-ficha.png` });
+  await p.evaluate(() => { location.hash = 'probar'; document.documentElement.setAttribute('data-tema','oscuro'); }); await p.waitForTimeout(200); await p.click('.probar-item summary'); await p.waitForTimeout(300); await p.screenshot({ path: `${salida}/${pre}-plato.png` });
 }
 await nav.close(); srv.kill();
 console.log('capturas en', salida);

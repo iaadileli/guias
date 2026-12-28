@@ -105,6 +105,10 @@ def sellos_de(x):
     if (x.get('precio') or '').strip() == '€': s.append('barato')
     return s
 
+FOT = 'generador/datos-fuente/creditos-platos.json'
+fotos = json.load(open(FOT)) if os.path.exists(FOT) else {}
+EMO = {'calle': '🥙', 'comer': '🍝', 'dulce': '🍨', 'bar': '🍷', 'tienda': '🛍️'}
+TIPO = {'calle': 'De pie', 'comer': 'Mesa', 'dulce': 'Dulce y café', 'bar': 'Copas', 'tienda': 'Para llevar'}
 def li_sitio(x):
     datos = []
     if x.get('horario'): datos.append('🕐 ' + esc(C.horario_corto(x['horario'])))
@@ -116,16 +120,21 @@ def li_sitio(x):
     if casa: datos.append('🏠 ' + casa)
     if not x.get('verificado', True) and not x.get('_aviso'): x['_aviso'] = 'sin confirmar del todo: miradlo en Maps antes de ir'
     if x.get('_aviso'): datos.append('<b>⚠ %s</b>' % esc(x['_aviso']))
-    h = ['      <li><span class="nombre">%s</span>%s%s — <span class="dir">%s</span> · %s' % (
-        esc(x['nombre']), estrellas(x.get('nota')) if x['_tipo'] != 'tienda' else '', ''.join(sello(k) for k in sellos_de(x)),
-        esc((x.get('direccion') or '').replace(', Palermo', '')), esc(' '.join(t for t in [x.get('que_es'), x.get('por_que')] if t)))]
+    k = next((k for k in x.get('prueba') or [] if k in fotos), None)
+    mini = '<img class="s-mini" src="img/platos/%s.jpg" alt="" loading="lazy" width="64" height="64">' % k if k else '<span class="s-mini s-emo" aria-hidden="true">%s</span>' % EMO[x['_tipo']]
+    linea = [TIPO[x['_tipo']], C.ZONAS[x['_zona']]['corto'][:1].upper() + C.ZONAS[x['_zona']]['corto'][1:]]
+    if casa: linea.append(casa.replace('a unos ', '').replace(' andando de casa', ' a pie'))
+    h = ['      <li data-t="%s" data-z="%s"><details class="s-plega"><summary>%s<span class="s-cab"><span class="nombre">%s</span>%s<small>%s</small></span></summary><div class="s-cuerpo">' % (
+         x['_tipo'], x['_zona'], mini, esc(x['nombre']), estrellas(x.get('nota')) if x['_tipo'] != 'tienda' else '', esc(' · '.join(linea))),
+         '        <p>%s</p>' % esc(' '.join(t for t in [x.get('que_es'), x.get('por_que')] if t))]
     if x.get('que_pedir'):
         h.append('        <span class="pedir"><b>%s</b> %s</span>' % ('Buscad' if x['_tipo'] == 'tienda' else 'Pedid', esc(x['que_pedir'])))
-    h.append('        <span class="datos">%s</span>' % ' · '.join(datos))
-    enl = ['<a href="%s" target="_blank" rel="noopener">📍 Maps</a>' % maps(x)]
+    datos.insert(0, '📌 ' + esc((x.get('direccion') or '').replace(', Palermo', '')))
+    h.append('        <ul class="s-datos">%s</ul>' % ''.join('<li>%s</li>' % d for d in datos))
+    enl = ['<a href="%s" target="_blank" rel="noopener">📍 Abrir en Maps</a>' % maps(x)]
     web = (x.get('web') or '').split(' ')[0]
     if web.startswith('http'): enl.append('<a href="%s" target="_blank" rel="noopener">🌐 Web</a>' % esc(web))
-    h.append('        ' + ' · '.join(enl) + '</li>')
+    h.append('        <div class="s-bot">' + ''.join(enl) + '</div></div></details></li>')
     return '\n'.join(h)
 ORDEN = lambda x: (-(x.get('nota') or 0), x['nombre'])
 def bloque(titulo, items, clase='comer'):
@@ -136,34 +145,51 @@ def bloque(titulo, items, clase='comer'):
         h += ['    <details class="mas-sitios"><summary>Ver %d más</summary>' % len(items[corte:]), '    <ul class="sitios">'] + [li_sitio(x) for x in items[corte:]] + ['    </ul></details>']
     return '\n'.join(h + ['  </div>']) + '\n'
 
-def plan_html(x):
+def plan_html(x, plegado):
     tit = esc(x['nombre'])
-    if x.get('nombre_local') and x['nombre_local'].lower() not in x['nombre'].lower(): tit += ' <i class="local">%s</i>' % esc(x['nombre_local'])
-    chip = [t for t in [x.get('precio_eur'), x.get('duracion')] if t]
-    h = ['    <div class="dia plan-card"><h4>%s <span class="fecha">%s</span></h4>' % (tit, esc(' · '.join(chip))),
-         '      <p>%s</p>' % esc(' '.join(t for t in [x.get('que_es'), x.get('por_que')] if t))]
-    if x.get('horario'): h.append('      <p class="plan-hor sans">🕐 %s</p>' % esc(C.horario_corto(x['horario'])))
-    if desde_casa(x): h.append('      <p class="plan-hor sans">🏠 %s</p>' % desde_casa(x))
+    sub = ' · '.join(t for t in [x.get('precio_eur'), x.get('duracion')] if t)
+    h = ['      <p>%s</p>' % esc(' '.join(t for t in [x.get('que_es'), x.get('por_que')] if t))]
+    datos = []
+    if x.get('horario'): datos.append('🕐 ' + esc(C.horario_corto(x['horario'])))
+    if sub: datos.append('🎟️ ' + esc(sub))
+    if desde_casa(x): datos.append('🏠 ' + desde_casa(x))
+    h.append('      <ul class="s-datos">%s</ul>' % ''.join('<li>%s</li>' % d for d in datos))
     if x.get('truco'): h.append('      <div class="tip">%s</div>' % esc(x['truco']))
-    enl = ['<a href="%s" target="_blank" rel="noopener">📍 Maps</a>' % maps(x)]
+    enl = ['<a href="%s" target="_blank" rel="noopener">📍 Abrir en Maps</a>' % maps(x)]
     web = (x.get('web') or '').split(' ')[0]
     if web.startswith('http'): enl.append('<a href="%s" target="_blank" rel="noopener">🌐 Web</a>' % esc(web))
-    h.append('      <p class="plan-enl sans">%s</p></div>' % ' · '.join(enl))
-    return '\n'.join(h)
+    h.append('      <div class="s-bot">%s</div>' % ''.join(enl))
+    if plegado:
+        return '    <details class="plan-card plan-mas"><summary><h4>%s</h4><small>%s</small></summary>\n%s\n    </details>' % (tit, esc(x.get('duracion') or ''), '\n'.join(h))
+    return '    <div class="dia plan-card"><h4>%s</h4>\n%s\n    </div>' % (tit, '\n'.join(h))
 
 for z, d in C.ZONAS.items():
-    de = lambda L: sorted([x for x in L if x['_zona'] == z], key=ORDEN)
     planes = sorted([x for x in PLANES if x['_zona'] == z], key=lambda x: C.ORDEN_PLAN.get(x['nombre'], 50))
-    ver = ''
-    if planes: ver = '  <h3 class="sub-h">Qué ver y qué hacer</h3>\n  <div class="dias planes">\n%s\n  </div>\n' % '\n'.join(map(plan_html, planes))
+    ver = '  <h3 class="sub-h">No os lo perdáis</h3>\n  <div class="dias planes">\n%s\n  </div>\n' % '\n'.join(plan_html(x, False) for x in planes[:3])
+    if planes[3:]: ver += '  <h3 class="sub-h">Si os sobra tiempo</h3>\n  <div class="planes-mas">\n%s\n  </div>\n' % '\n'.join(plan_html(x, True) for x in planes[3:])
     open(P + 'zonas/%s-ver.html' % z, 'w').write(ver)
-    com = (bloque('De pie y en la calle, en ' + d['corto'], de(CALLE), 'comer calle-bloque') +
-           bloque('Sentarse a comer en ' + d['corto'], de(REST)) +
-           bloque('Dulces, helados y café en ' + d['corto'], de(DULCE), 'comer pan-bloque') +
-           bloque('Vino y copas en ' + d['corto'], de(BARES), 'comer bar-bloque'))
-    open(P + 'zonas/%s-comer.html' % z, 'w').write(com)
-    open(P + 'zonas/%s-tiendas.html' % z, 'w').write(bloque('Para llevarse a casa, en ' + d['corto'], de(TIENDAS), 'comer tiendas-bloque'))
-    print('%-12s' % z, *('%s %d' % (n, len(de(L))) for n, L in [('calle', CALLE), ('comer', REST), ('dulce', DULCE), ('bares', BARES), ('tiendas', TIENDAS), ('planes', PLANES)]))
+    n = sum(1 for x in CALLE + REST + DULCE + BARES if x['_zona'] == z)
+    open(P + 'zonas/%s-comer.html' % z, 'w').write('  <a class="ir-comer sans" href="#sitios" data-zona="%s">🍽️ Dónde comer aquí <span>%d sitios ›</span></a>\n' % (z, n))
+lejos = lambda x: km(C.CASA, x['_c']) if x['_c'] else 99
+todos = sorted(CALLE + REST + DULCE + BARES + TIENDAS, key=lambda x: (-(x.get('nota') or 0), lejos(x)))
+open(P + 'e-sitios.html', 'w').write('    <ul class="sitios" id="listaSitios">\n' + '\n'.join(map(li_sitio, todos)) + '\n    </ul>\n')
+print('e-sitios.html · %d fichas' % len(todos))
+
+# ------------------------------------------------------------------- plan por días
+POR_NOMBRE = {x['nombre']: x for x in PLANES + CALLE + REST + DULCE + BARES}
+def enlaza(t):
+    def f(m):
+        n, _, txt = m.group(1).partition('|')
+        return '<a class="mapa" href="%s" target="_blank" rel="noopener">%s</a>' % (maps(POR_NOMBRE[n]), txt or n)
+    return re.sub(r'\[\[(.+?)\]\]', f, t)
+linea, dias = ['  <ol class="linea-dias">'], []
+for i, d in enumerate(C.DIAS_PLAN, 1):
+    linea.append('    <li><a href="#dia%d"><b>%s · %s</b><span>%s</span></a></li>' % (i, d['n'], d['tit'], d['corto']))
+    dias.append('  <article class="dia-plan" id="dia%d">\n    <div class="banner"><img loading="lazy" decoding="async" src="img/%s.jpg" alt="%s"><div class="pie">%s</div></div>\n    <h3>%s · %s</h3>\n    <p class="fechas-chip">Id %s</p>\n%s\n    <div class="tip">%s</div>\n  </article>' % (
+        i, d['foto'], html.escape(d['pie']), d['pie'], d['n'], d['tit'], d['cuando'],
+        '\n'.join('    <div class="momento"><b>%s</b><p>%s</p></div>' % (m, enlaza(t)) for m, t in d['partes']), d['ojo']))
+open(P + 'e-linea.html', 'w').write('\n'.join(linea + ['  </ol>']) + '\n')
+open(P + 'e-dias.html', 'w').write('\n'.join(dias) + '\n  <div class="tip"><b>Si llueve.</b> %s</div>\n' % enlaza(C.LLUVIA))
 
 open(P + 'comer/leyenda.html', 'w').write('  <div class="leyenda-sellos">' + ''.join(
     '<span><i style="background:%s">%s</i>%s</span>' % (COLOR[k], cuerpo_sello(k), TITULO[k]) for k in SVG) +
@@ -199,8 +225,8 @@ print('e-abre.html · %d filas' % len(filas))
 # ---------------------------------------------------------------------- podio
 TODOS = {x['nombre']: x for x in CALLE + REST + DULCE + BARES}
 h = ['  <div class="podio">']
-for tit, tres in C.PODIO:
-    h.append('    <div class="podio-col"><div class="podio-cab">%s</div><ol>' % tit)
+for (tit, tres), fk in zip(C.PODIO, C.FOTO_PODIO):
+    h.append('    <div class="podio-col"><img src="img/platos/%s.jpg" alt="%s" loading="lazy" width="800" height="600"><div class="podio-cab">%s</div><ol>' % (fk, html.escape(fotos[fk]['alt']), tit))
     for n, t in tres:
         x = TODOS[n]
         h.append('      <li><a href="%s" target="_blank" rel="noopener"><b>%s</b></a> <small>%s · %s</small></li>' % (maps(x), esc(n.split(' (')[0]), t, C.ZONAS[x['_zona']]['corto']))
@@ -215,27 +241,21 @@ GRUPOS = [('calle', 'En la calle', 'De pie, con las manos y por muy poco dinero.
           ('bebida', 'Para beber', 'Con la comida, antes o después.')]
 FOT = 'generador/datos-fuente/creditos-platos.json'
 fotos = json.load(open(FOT)) if os.path.exists(FOT) else {}
-h = []
 orden_impr = {k: i for i, k in enumerate(C.IMPRESCINDIBLES)}
-bloques = [('Los %d imprescindibles' % len(C.IMPRESCINDIBLES), 'Si vais pocos días, empezad por estos.', sorted([p for p in PLATOS if p['clave'] in orden_impr], key=lambda p: orden_impr[p['clave']]), False)]
-bloques += [(tit, sub, [p for p in PLATOS if p['grupo'] == g and p['clave'] not in orden_impr], True) for g, tit, sub in GRUPOS]
-for tit, sub, lista, plegado in bloques:
-    if plegado: h.append('  <details class="mas-platos"><summary><b>%s</b> <span>%d más</span></summary>' % (tit, len(lista)))
-    else: h.append('  <h3 class="probar-grupo">%s <span>%s</span></h3>' % (tit, sub))
-    h.append('  <div class="probar">')
-    for p in lista:
-        k = p['clave']
-        en = sorted([x for x in CALLE + REST + DULCE + BARES if k in (x.get('prueba') or [])], key=ORDEN)[:3]
-        img = '<img src="img/platos/%s.jpg" alt="%s" loading="lazy" width="800" height="600">' % (k, html.escape(fotos[k]['alt'])) if k in fotos else ''
-        nom = esc(p['nombre'])
-        if p.get('nombre_es') and p['nombre_es'].lower() != p['nombre'].lower(): nom += ' <i>(%s)</i>' % esc(p['nombre_es'])
-        t = '<h4>%s%s</h4><p>%s</p>' % (nom, ' <span class="valiente">para valientes</span>' if p.get('picante_o_raro') == 2 else '', esc(p['que_es']))
-        if p.get('ojo'): t += '<p class="ojo">⚠ %s</p>' % esc(p['ojo'])
-        if en: t += '<p class="donde"><b>Dónde:</b> %s</p>' % ' · '.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (maps(x), esc(x['nombre'])) for x in en)
-        gps = '<button type="button" class="pr-gps" data-plato="%s">📍 El más cercano</button>' % k if any(k in j['p'] for j in js) else ''
-        h.append('    <div class="probar-item%s" data-clave="%s">%s<div class="pr-t">%s</div><div class="pr-b sans">%s<button type="button" class="pr-ok" aria-pressed="false">＋ Probado</button></div></div>'
-                 % ('' if img else ' sin-foto', k, img, t, gps))
-        if not en: print('  sin sitio donde probarlo:', k)
-    h.append('  </div>' + ('</details>' if plegado else ''))
+CHIP = {'calle': '🥙 En la calle', 'pasta': '🍝 Pasta', 'segundos': '🐟 Platos', 'dulces': '🍰 Dulces', 'bebida': '🍷 Beber'}
+h = ['  <div class="chips sans" id="chipsProbar"><button class="activo" data-g="impr">⭐ Imprescindibles</button>' +
+     ''.join('<button data-g="%s">%s</button>' % kv for kv in CHIP.items()) + '</div>', '  <div class="probar">']
+for p in sorted(PLATOS, key=lambda p: (orden_impr.get(p['clave'], 99), list(CHIP).index(p['grupo']))):
+    k = p['clave']
+    en = sorted([x for x in CALLE + REST + DULCE + BARES if k in (x.get('prueba') or [])], key=ORDEN)[:3]
+    img = ('<img src="img/platos/%s.jpg" alt="%s" loading="lazy" width="800" height="600">' % (k, html.escape(fotos[k]['alt'])) if k in fotos
+           else '<span class="pr-emo" aria-hidden="true">%s</span>' % CHIP[p['grupo']].split(' ')[0])
+    t = '<p>%s</p>' % esc(p['que_es'])
+    if p.get('ojo'): t += '<p class="ojo">⚠ %s</p>' % esc(p['ojo'])
+    if en: t += '<p class="donde"><b>Dónde:</b> %s</p>' % ' · '.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (maps(x), esc(x['nombre'])) for x in en)
+    if any(k in j['p'] for j in js): t += '<button type="button" class="pr-gps sans" data-plato="%s">📍 El más cercano</button>' % k
+    h.append('    <div class="probar-item" data-clave="%s" data-g="%s%s"><details><summary>%s<h4>%s</h4><small>%s%s</small></summary><div class="pr-t">%s</div></details><button type="button" class="pr-ok" aria-pressed="false">＋</button></div>'
+             % (k, 'impr ' if k in orden_impr else '', p['grupo'], img, esc(p['nombre']), esc(p.get('nombre_es') or ''), ' · para valientes' if p.get('picante_o_raro') == 2 else '', t))
+h.append('  </div>')
 open(P + 'e-probar.html', 'w').write('\n'.join(h) + '\n')
 print('e-probar.html · %d platos, %d con foto' % (len(PLATOS), sum(1 for p in PLATOS if p['clave'] in fotos)))

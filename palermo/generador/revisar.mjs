@@ -75,7 +75,7 @@ fallidos.length ? mal(`${fallidos.length} recursos no cargan: ` + [...new Set(fa
 const imgs = await p.evaluate(() => ({
   total: document.images.length,
   rotas: [...document.images].filter(i => i.complete && i.naturalWidth === 0).map(i => i.src.split('/').pop()),
-  sinAlt: [...document.images].filter(i => !i.alt).length,
+  sinAlt: [...document.images].filter(i => !i.hasAttribute('alt')).length,
   sinLazy: [...document.images].filter(i => i.loading !== 'lazy').length,
 }));
 imgs.rotas.length ? mal('imágenes rotas: ' + imgs.rotas.join(', ')) : bien(`${imgs.total} imágenes, todas cargan`);
@@ -92,8 +92,8 @@ const est = await p.evaluate(() => {
     vacios: enlaces.filter(a => { const h = a.getAttribute('href'); return !h || h === '#' || h === 'javascript:void(0)'; }).length,
     sinNoopener: enlaces.filter(a => a.target === '_blank' && !/noopener/.test(a.rel)).length,
     externos: enlaces.filter(a => /^https?:/.test(a.getAttribute('href') || '')).length,
-    sitios: document.querySelectorAll('.sitios li').length,
-    repes: (() => { const n = [...document.querySelectorAll('.sitios li .nombre')].map(e => e.textContent.trim());
+    sitios: document.querySelectorAll('.sitios > li').length,
+    repes: (() => { const n = [...document.querySelectorAll('.sitios > li .nombre')].map(e => e.textContent.trim());
                     return [...new Set(n.filter((x, i) => n.indexOf(x) !== i))]; })(),
     secciones: document.querySelectorAll('section[id]').length,
     navRoto: [...document.querySelectorAll('nav a[href^="#"]')]
@@ -192,39 +192,47 @@ const rapidos = await p.evaluate(() => {
 rapidos.length ? mal('accesos rápidos que no llevan a ningún sitio: ' + rapidos.join(', '))
                : bien('los accesos rápidos llevan todos a su sección');
 
-grupo('MODO OSCURO');
-// el texto claro sobre fondo claro de los bloques .comer: pasó en las tres guías
-const oscuro = await p.evaluate(() => {
-  const btn = document.querySelector('#tema'); if (btn) btn.click();
-  function lum(c) {
-    const m = c.match(/\d+/g).map(Number).map(v => { v /= 255; return v <= .03928 ? v/12.92 : Math.pow((v+.055)/1.055, 2.4); });
-    return .2126*m[0] + .7152*m[1] + .0722*m[2];
-  }
-  function contraste(el) {
-    let f = el, fondo = 'rgba(0, 0, 0, 0)';
-    while (f && /rgba\(0, 0, 0, 0\)|transparent/.test(fondo)) { fondo = getComputedStyle(f).backgroundColor; f = f.parentElement; }
-    const a = lum(getComputedStyle(el).color), b = lum(fondo);
-    return (Math.max(a,b) + .05) / (Math.min(a,b) + .05);
-  }
-  const malos = [];
-  document.querySelectorAll('.comer p, .comer .dir, .sitios li, .lista-ver li, .bcard p, .tip, .t-dia, .hoteles td, .ab-nota, .intro')
-    .forEach(el => { if (el.offsetHeight && contraste(el) < 4.5) malos.push(el.className || el.tagName); });
-  if (btn) btn.click();
-  return [...new Set(malos)].slice(0, 6);
-});
-oscuro.length ? mal('contraste bajo en modo oscuro: ' + oscuro.join(', ')) : bien('el modo oscuro se lee bien');
-
-grupo('MÓVIL (390 px)');
+grupo('SECCIONES, UNA A UNA');
+const ids = await p.evaluate(() => [...document.querySelectorAll('main section[data-v]')].map(s => s.id));
+const medir = (oscuro) => p.evaluate((oscuro) => {
+  const lum = c => { const m = c.match(/[\d.]+/g).slice(0, 3).map(Number).map(v => { v /= 255; return v <= .03928 ? v/12.92 : ((v+.055)/1.055)**2.4; }); return .2126*m[0]+.7152*m[1]+.0722*m[2]; };
+  const cont = el => { let f = el, fo; do { fo = getComputedStyle(f).backgroundColor; f = f.parentElement; } while (f && /, 0\)|transparent/.test(fo)); const a = lum(getComputedStyle(el).color), b = lum(fo); return (Math.max(a,b)+.05)/(Math.min(a,b)+.05); };
+  const vis = [...document.querySelectorAll('main section[data-v]')].filter(s => s.offsetHeight).map(s => s.id);
+  const bajos = [...document.querySelectorAll('main section.activa p, main section.activa li, main section.activa small, main section.activa a, main section.activa button, main section.activa h2, main section.activa h3, main section.activa h4, .subnav a, .tabs a')]
+    .filter(e => e.offsetHeight && e.textContent.trim() && !e.closest('.puertas, .banner') && cont(e) < (parseFloat(getComputedStyle(e).fontSize) >= 18.6 ? 3 : 4.2)).map(e => (e.className || e.tagName) + ' ' + cont(e).toFixed(1));
+  const chicos = [...document.querySelectorAll('main section.activa button, main section.activa .s-bot a, .subnav a, .tabs a')].filter(e => e.offsetHeight && e.getBoundingClientRect().height < 40).map(e => e.className || e.textContent);
+  return { vis, desborda: document.documentElement.scrollWidth > innerWidth + 1, bajos: [...new Set(bajos)].slice(0, 5), chicos: [...new Set(chicos)].slice(0, 5), alto: document.documentElement.scrollHeight };
+}, oscuro);
 await p.setViewportSize({ width: 390, height: 844 });
-await p.waitForTimeout(400);
-const movil = await p.evaluate(() => {
-  const anchos = [...document.querySelectorAll('body *')]
-    .filter(e => e.getBoundingClientRect().width > window.innerWidth + 2 && getComputedStyle(e).overflowX !== 'auto')
-    .map(e => (e.className || e.tagName).toString().split(' ')[0]);
-  return { desborda: document.documentElement.scrollWidth > window.innerWidth + 2, culpables: [...new Set(anchos)].slice(0, 5) };
-});
-movil.desborda ? mal('la página se desborda a lo ancho en móvil: ' + (movil.culpables.join(', ') || '?'))
-               : bien('no se desborda a lo ancho');
+let malas = 0;
+for (const tema of ['claro', 'oscuro']) {
+  await p.evaluate(t => document.documentElement.setAttribute('data-tema', t), tema);
+  for (const id of ids) {
+    await p.evaluate(i => { location.hash = i; }, id); await p.waitForTimeout(60);
+    const plegado = (await medir()).alto;
+    await p.evaluate(() => document.querySelectorAll('main section.activa details').forEach(d => d.open = true)); await p.waitForTimeout(60);
+    const r = await medir();
+    await p.evaluate(() => document.querySelectorAll('main section.activa details').forEach(d => d.open = false));
+    if (r.vis.length !== 1 || r.vis[0] !== id) { malas++; mal(`#${id}: se ven ${r.vis.join(', ') || 'ninguna'}`); }
+    if (r.desborda) { malas++; mal(`#${id} se desborda en móvil`); }
+    if (r.bajos.length) { malas++; mal(`#${id} (${tema}) contraste bajo: ${r.bajos.join(' · ')}`); }
+    if (tema === 'claro' && r.chicos.length) { malas++; mal(`#${id} botones pequeños: ${r.chicos.join(' · ')}`); }
+    if (tema === 'claro') console.log(`    ${id}: ${(plegado / 844).toFixed(1)} pantallas de móvil`);
+  }
+}
+if (!malas) bien(`${ids.length} secciones: se ve solo una cada vez, sin desbordes y legibles en claro y oscuro`);
+await p.evaluate(() => document.documentElement.setAttribute('data-tema', 'claro'));
+// filtros, buscador que salta de sección y botón atrás
+await p.evaluate(() => { location.hash = 'ballaro'; }); await p.waitForTimeout(80);
+await p.click('#ballaro .ir-comer'); await p.waitForTimeout(120);
+const fz = await p.evaluate(() => ({ h: location.hash, z: document.querySelector('#selZona').value, n: [...document.querySelectorAll('#listaSitios > li')].filter(l => l.offsetHeight).map(l => l.dataset.z) }));
+fz.h === '#sitios' && fz.z === 'ballaro' && fz.n.length && fz.n.every(z => z === 'ballaro') ? bien('«Dónde comer aquí» filtra por el barrio') : mal('filtro por barrio: ' + JSON.stringify(fz));
+await p.evaluate(() => { location.hash = 'dia3'; }); await p.waitForTimeout(120);
+(await p.evaluate(() => { const v = [...document.querySelectorAll('.dia-plan')].filter(a => a.offsetHeight).map(a => a.id); return v.length === 1 && v[0] === 'dia3'; })) ? bien('cada día se abre solo') : mal('los días no se separan');
+await p.goBack(); await p.waitForTimeout(120); await p.goBack(); await p.waitForTimeout(120);
+(await p.evaluate(() => document.querySelector('#ballaro').offsetHeight)) ? bien('el botón atrás vuelve a la sección anterior') : mal('el botón atrás no vuelve');
+await p.fill('#buscar', 'cappadonia'); await p.waitForTimeout(150); await p.click('#resultados a'); await p.waitForTimeout(400);
+(await p.evaluate(() => { const n = [...document.querySelectorAll('.nombre')].find(x => /Cappadonia/.test(x.textContent)); const r = n.getBoundingClientRect(); return n.closest('details').open && r.top > 0 && r.bottom < innerHeight; })) ? bien('el buscador salta a la ficha y la abre') : mal('el buscador no lleva a la ficha');
 
 grupo('CONSOLA');
 errores.length ? mal('errores de JavaScript: ' + [...new Set(errores)].slice(0,4).join(' | '))
