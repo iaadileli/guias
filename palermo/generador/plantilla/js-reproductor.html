@@ -69,7 +69,7 @@
   /* --- guardar los cuatro para el avión --- */
   var bb = document.createElement('button'), mb = AUDIOS.reduce(function(a, p){ return a + p.mb; }, 0), LISTO = '✓ Guardados: suenan en modo avión';
   bb.type = 'button'; bb.className = 'btn-bajar'; bb.textContent = 'Guardar los ' + AUDIOS.length + ' en el móvil (' + Math.round(mb) + ' MB)';
-  function falta(){ return Promise.all(AUDIOS.map(function(p){ var u = 'audio/' + p.id + '.mp3'; return caches.match(u).then(function(r){ return r ? null : u; }); })).then(function(l){ return l.filter(Boolean); }); }
+  function falta(){ return Promise.all(AUDIOS.map(function(p){ var u = 'audio/' + p.id + '.mp3'; return caches.match(u, {ignoreVary: true}).then(function(r){ return r ? null : u; }); })).then(function(l){ return l.filter(Boolean); }); }
   if (window.caches && 'serviceWorker' in navigator && /^http/.test(location.protocol)) {
     $('bajarAudios').appendChild(bb);
     falta().then(function(l){ if (!l.length) { bb.textContent = LISTO; bb.disabled = true; } });

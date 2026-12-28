@@ -1,4 +1,4 @@
-const CACHE = 'guias-palermo-v9';
+const CACHE = 'guias-palermo-v10';
 // los audios van en un cajón aparte: así no se borran al publicar una versión nueva.
 // Si se rehace un audio, cambiar el número aquí y en plantilla/js-reproductor.html
 const AUDIO = 'palermoaudio-1';
@@ -96,8 +96,9 @@ self.addEventListener('activate', e => e.waitUntil(
 // Cache-first para lo nuestro: una vez guardado, funciona sin conexión.
 // Los audios se piden por trozos (cabecera Range). Si están en la caché hay que
 // servirlos troceados a mano, o el navegador no deja avanzar ni retroceder la pista.
+// ignoreVary: GitHub manda «Vary: Accept-Encoding» y el reproductor pide sin comprimir; sin esto, lo guardado no aparece sin conexión.
 async function desdeCache(peticion) {
-  const guardado = await caches.match(peticion, {ignoreSearch: true});
+  const guardado = await caches.match(peticion, {ignoreSearch: true, ignoreVary: true});
   const rango = peticion.headers.get('range');
   if (!guardado || !rango) return guardado;
 
@@ -149,8 +150,8 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       fetch(e.request)
         .then(resp => guarda(e.request, resp))
-        .catch(() => caches.match(e.request, {ignoreSearch: true})
-          .then(hit => hit || caches.match('index.html', {ignoreSearch: true})))
+        .catch(() => caches.match(e.request, {ignoreSearch: true, ignoreVary: true})
+          .then(hit => hit || caches.match('index.html', {ignoreSearch: true, ignoreVary: true})))
     );
     return;
   }
@@ -160,7 +161,7 @@ self.addEventListener('fetch', e => {
     desdeCache(e.request).then(hit =>
       hit || fetch(e.request)
         .then(resp => guarda(e.request, resp))
-        .catch(() => caches.match('index.html', {ignoreSearch: true}))
+        .catch(() => caches.match('index.html', {ignoreSearch: true, ignoreVary: true}))
     )
   );
 });

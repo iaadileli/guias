@@ -34,7 +34,7 @@ if (!URL_BASE) {
     s.listen(0, '127.0.0.1', () => { const p = s.address().port; s.close(() => res(p)); });
   });
   const puerto = await libre();
-  servidor = spawn('python3', ['-m', 'http.server', String(puerto), '-d', RAIZ, '-b', '127.0.0.1'],
+  servidor = spawn('python3', [path.join(import.meta.dirname, 'servidor.py'), String(puerto), RAIZ],
                    { stdio: 'ignore' });
   await new Promise(r => setTimeout(r, 700));
   URL_BASE = `http://127.0.0.1:${puerto}/index.html`;
@@ -300,6 +300,14 @@ grupo('AUDIOS');
   await q.fill('#buscar', 'historia'); await q.waitForTimeout(200); await q.click('#resultados a:has-text("Historia de Palermo")'); await q.waitForTimeout(1200); const bu = await est();
   bu.src.startsWith('1-') && !bu.p && await q.evaluate(() => document.querySelector('#escuchar').offsetHeight > 0) ? bien('el buscador encuentra los audios') : mal('buscador de audios: ' + JSON.stringify(bu));
   await cx.close();
+  // el caso del avión: guardar SIN haberlos escuchado antes, quitar la conexión y darle al play
+  const av = await nav.newContext(), v = await av.newPage(); v.setDefaultTimeout(60000);
+  await v.goto(URL_BASE.replace('127.0.0.1', 'localhost')); await v.waitForFunction(() => navigator.serviceWorker.controller); await v.evaluate(() => { location.hash = 'escuchar'; });
+  await v.click('#bajarAudios button'); await v.waitForFunction(() => /^✓/.test(document.querySelector('#bajarAudios button').textContent));
+  await v.reload(); await v.waitForTimeout(700); await av.setOffline(true); await v.reload(); await v.waitForTimeout(700); let suenan = 0;
+  for (let i = 0; i < 4; i++) { await v.locator('#escuchar .pista').nth(i).click(); await v.waitForTimeout(1500); if (await v.evaluate(() => !plAudio.paused && plAudio.currentTime > .3)) suenan++; }
+  suenan === 4 ? bien('en modo avión, recién guardados, suenan los cuatro') : mal('en modo avión solo suenan ' + suenan);
+  await av.close();
 }
 
 grupo('CONSOLA');
