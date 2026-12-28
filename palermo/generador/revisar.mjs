@@ -269,6 +269,39 @@ for (const [w, h, tema] of [[390, 844, 'claro'], [390, 664, 'oscuro'], [844, 390
   malos.length ? mal(`mini guía ${w}x${h}: ${malos.join(' | ')}`) : bien(`mini guía ${w}x${h}: cinco pasos y se cierra`); await q.close();
 }
 
+grupo('AUDIOS');
+{
+  const cx = await nav.newContext({ viewport: { width: 390, height: 844 } }), q = await cx.newPage(); q.setDefaultTimeout(15000);
+  await q.goto(URL_BASE.replace('127.0.0.1', 'localhost')); await q.waitForFunction(() => navigator.serviceWorker.controller); await q.reload(); await q.waitForTimeout(400);
+  const est = () => q.evaluate(() => { const a = document.getElementById('plAudio'); return { t: a.currentTime, p: a.paused, d: a.duration, son: document.querySelectorAll('#escuchar .sonando').length, src: a.src.split('/').pop() }; });
+  await q.click('#inicio .au-ini'); await q.waitForTimeout(200);
+  const n = await q.evaluate(() => [...document.querySelectorAll('#escuchar .pista')].filter(e => e.offsetHeight).length);
+  n === 4 ? bien('la portada lleva a los cuatro audios') : mal('audios a la vista: ' + n);
+  for (let i = 0; i < 4; i++) { await q.locator('#escuchar .pista').nth(i).click(); await q.waitForTimeout(1500); const e = await est(); const cat = await q.evaluate(i => AUDIOS[i].d, i);
+    !e.p && e.t > .3 && e.son === 1 && Math.abs(e.d - cat) < 2 && cat >= 240 && cat <= 480 ? bien(`suena ${e.src} (${Math.floor(e.d / 60)}:${String(Math.floor(e.d % 60)).padStart(2, '0')})`) : mal('audio ' + i + ': ' + JSON.stringify(e)); }
+  if (process.env.FOTOS) await q.screenshot({ path: process.env.FOTOS + '/audio-390.png' });
+  // guardados primero: el http.server de Python no sirve trozos (Range) y sin ellos no se puede avanzar
+  await q.click('#bajarAudios button'); await q.waitForFunction(() => /^✓/.test(document.querySelector('#bajarAudios button').textContent), null, { timeout: 60000 }).catch(() => mal('no se guardan'));
+  await q.click('#plX'); await q.reload(); await q.waitForTimeout(500); await q.evaluate(() => { location.hash = 'escuchar'; }); await q.locator('#escuchar .pista').nth(3).click(); await q.waitForTimeout(1200);
+  await q.evaluate(() => { const b = document.getElementById('plBarra'); b.value = 500; b.dispatchEvent(new Event('input')); b.dispatchEvent(new Event('change')); }); await q.waitForTimeout(700);
+  const med = await est(); Math.abs(med.t - med.d / 2) < 5 ? bien('la barra salta a la mitad') : mal('barra: ' + JSON.stringify(med));
+  await q.click('#plAtras'); await q.waitForTimeout(400); (await est()).t < med.t - 10 ? bien('«−15 s» retrocede') : mal('no retrocede');
+  await q.click('#plX'); const tapa = await q.evaluate(() => getComputedStyle(document.getElementById('player')).visibility); await q.waitForTimeout(400);
+  (await est()).p ? bien('al cerrar, se calla') : mal('sigue sonando al cerrar');
+  await q.reload(); await q.waitForTimeout(600); await cx.setOffline(true); await q.reload(); await q.waitForTimeout(600);
+  await q.evaluate(() => { location.hash = 'escuchar'; }); await q.waitForTimeout(200);
+  await q.locator('#escuchar .pista').nth(3).click(); await q.waitForTimeout(1500); const off = await est();
+  !off.p && off.t > 60 ? bien('sin conexión suena y sigue por donde iba') : mal('sin conexión: ' + JSON.stringify(off));
+  /^✓/.test(await q.textContent('#bajarAudios button')) ? bien('recuerda que están guardados') : mal('olvida que están guardados');
+  await q.locator('#plX').click(); await cx.setOffline(false);
+  await q.evaluate(() => { location.hash = 'pl-monreale'; }); await q.waitForTimeout(300); await q.locator('#pl-monreale .pista').first().click(); await q.waitForTimeout(1200);
+  (await est()).src.startsWith('3-') ? bien('en el plan de Monreale están los suyos') : mal('plan de Monreale sin audio');
+  if (process.env.FOTOS) await q.screenshot({ path: process.env.FOTOS + '/audio-plan.png' });
+  await q.fill('#buscar', 'historia'); await q.waitForTimeout(200); await q.click('#resultados a:has-text("Historia de Palermo")'); await q.waitForTimeout(1200); const bu = await est();
+  bu.src.startsWith('1-') && !bu.p && await q.evaluate(() => document.querySelector('#escuchar').offsetHeight > 0) ? bien('el buscador encuentra los audios') : mal('buscador de audios: ' + JSON.stringify(bu));
+  await cx.close();
+}
+
 grupo('CONSOLA');
 errores.length ? mal('errores de JavaScript: ' + [...new Set(errores)].slice(0,4).join(' | '))
                : bien('sin errores de JavaScript');

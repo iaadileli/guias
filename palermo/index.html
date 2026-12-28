@@ -1319,6 +1319,27 @@
   .gm-c button{min-height:44px;padding:0 18px;border-radius:10px;border:1.5px solid #1b2333;background:none;color:#1b2333;font:600 1rem var(--letra);cursor:pointer} .gm-c .gm-si{background:#1b2333;color:#fff} .gm-c .gm-x{position:absolute;right:6px;top:6px;width:44px;padding:0;border:0;font-size:1.5rem}
   .gm-c button:focus-visible{outline:3px solid #1f4396;outline-offset:2px}
 </style>
+<style>
+  .au-ini{text-decoration:none;box-sizing:border-box} .gm-abre.au-ini i{background:var(--oro-suave);color:var(--teca)} .au-ini i svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .au-h{margin:26px 0 10px;font-size:1.2rem}
+  .audios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .pista.au{display:flex;align-items:center;gap:14px;min-height:92px;padding:0 14px 0 0;border:1px solid var(--linea);border-radius:14px;overflow:hidden;background:var(--card);color:var(--tinta);font:400 1rem/1.35 var(--letra);text-align:left;transform:none}
+  .au img{flex:none;width:92px;align-self:stretch;height:auto;min-height:92px;object-fit:cover}
+  .au .txt{padding:10px 0} .au b{display:block;font-weight:600;font-size:1.05rem} .au .meta{font-size:.9rem;margin-top:2px}
+  .au .bot{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--oro);color:#fff} .au .bot svg{width:20px;height:20px;fill:currentColor}
+  .au .pau,.au.sonando .rep{display:none} .au.sonando .pau{display:block}
+  .pista.au.sonando{border-color:var(--oro);background:var(--oro-suave)} html[data-tema="oscuro"] .pista.au{background:var(--card)} html[data-tema="oscuro"] .pista.au.sonando{background:var(--oro-suave)}
+  .pl-c .audios{margin:0 0 14px;grid-template-columns:1fr} .pl-c .au{min-height:72px} .pl-c .au img{width:72px;min-height:72px}
+  .pista.au:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+  #bajarAudios .btn-bajar{min-height:48px;margin:0;font:600 1rem var(--letra);border-radius:12px;color:var(--teca);border-color:currentColor} #bajarAudios .btn-bajar:hover:not([disabled]){background:var(--oro-suave)}
+  /* reproductor */
+  #player{visibility:hidden;background:#1b2333;border-top:1px solid rgba(255,255,255,.14);transition:transform .25s,visibility .25s} #player.visible{visibility:visible}
+  #player button{min-width:44px;min-height:44px} .pl-tit{font-size:1rem} .au-t{display:flex;justify-content:space-between;font-size:.86rem;opacity:.9} .pl-play svg{width:20px;height:20px;fill:currentColor}
+  .pl-barra{display:block;width:100%;height:24px;margin:0;background:none;accent-color:#f6c445;cursor:pointer}
+  .pl-x{opacity:.9}
+  body.con-audio{padding-bottom:110px}
+  @media(max-width:760px){#player{z-index:20;bottom:calc(62px + env(safe-area-inset-bottom))} #player .pl-inner{padding-bottom:20px} body.con-audio{padding-bottom:190px} .audios{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -1352,6 +1373,7 @@
 <section class="resumen" id="inicio" data-v="inicio">
   <div class="ahora" id="ahora" aria-live="polite"><small>Tres días, sin agenda</small><b>Elegid lo que os apetezca</b><div><a href="#planes">Ver los planes</a></div></div>
   <button type="button" class="gm-abre" id="gmAbre"><i aria-hidden="true">?</i>Aprended a usar esta web <span>5 pasos</span></button>
+  <a class="gm-abre au-ini" href="#escuchar"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v5H5a1 1 0 0 1-1-1zM20 15h-3v5h2a1 1 0 0 0 1-1z"/></svg></i>Para escuchar en el avión <span>4 audios</span></a>
 
   <h2>¿Qué os apetece?</h2>
   <div class="puertas">
@@ -2712,6 +2734,17 @@
   </div>
 </section>
 
+<section id="escuchar" class="etapa-sec" data-v="info" data-t="Escuchar">
+  <div class="kicker">Con auriculares</div>
+  <h2>Para escuchar</h2>
+  <p class="intro">Dos para el avión y dos para Monreale. Guardadlos antes de salir de casa y suenan sin conexión.</p>
+  <div id="bajarAudios"></div>
+  <h3 class="au-h">En el avión</h3>
+  <div class="audios" data-audios="avion"></div>
+  <h3 class="au-h">En Monreale</h3>
+  <div class="audios" data-audios="monreale"></div>
+</section>
+
 <section id="transporte" class="etapa-sec" data-v="info" data-t="Llegar y moverse">
   <div class="kicker">Llegar y moverse</div>
   <h2>Del aeropuerto a casa</h2>
@@ -2879,6 +2912,8 @@
     <li><a href="https://commons.wikimedia.org/wiki/File%3AFicus_macrophylla_%28Palermo%29.JPG" target="_blank" rel="noopener">Ficus macrophylla (Palermo).JPG</a> · CC BY-SA 4.0 · Giuseppe ME</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3APalermo_-_Teatro_Massimo_Vittorio_Emanuele.jpg" target="_blank" rel="noopener">Palermo - Teatro Massimo Vittorio Emanuele.jpg</a> · CC BY-SA 4.0 · Vinpao</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3ACastello_della_Zisa_-_panoramio.jpg" target="_blank" rel="noopener">Castello della Zisa - panoramio.jpg</a> · CC BY-SA 3.0 · Filippo Piazza</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Christus_Pantokrator_(37685046746).jpg" target="_blank" rel="noopener">Christus Pantokrator (37685046746).jpg</a> · CC BY-SA 2.0 · Rolf Dietrich Brecher</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Ita05058.jpg" target="_blank" rel="noopener">Ita05058.jpg</a> · CC BY-SA 4.0 · Gorup de Besanez</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3AArancina_Norma_Palermo_01.jpg" target="_blank" rel="noopener">Arancina Norma Palermo 01.jpg</a> · CC0 · Mediocrity</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3APanelle.jpg" target="_blank" rel="noopener">Panelle.jpg</a> · CC BY 3.0 · Dedda71</li>
     <li><a href="https://commons.wikimedia.org/wiki/File%3ASfincione_palermitano_3.jpg" target="_blank" rel="noopener">Sfincione palermitano 3.jpg</a> · CC BY 2.0 · Scott Weiner</li>
@@ -3300,172 +3335,92 @@ function avisaNueva(reg){
   };
 }
 </script>
+<div id="player" class="sans" role="region" aria-label="Reproductor">
+  <div class="pl-inner">
+    <button class="pl-play" id="plPlay" aria-label="Pausar"></button>
+    <div class="pl-mid">
+      <div class="pl-tit" id="plTit"></div>
+      <input type="range" class="pl-barra" id="plBarra" min="0" max="1000" value="0" aria-label="Avanzar o retroceder">
+      <div class="au-t"><span id="plAhora">0:00</span><span id="plTotal">0:00</span></div>
+    </div>
+    <button class="pl-vel" id="plAtras" aria-label="Retroceder 15 segundos">−15 s</button>
+    <button class="pl-x" id="plX" aria-label="Cerrar reproductor">✕</button>
+  </div>
+</div>
+<audio id="plAudio" preload="none"></audio>
+<script src="audio/catalogo.js"></script>
 <script>
-/* ---------- AUDIOGUÍA ---------- */
+/* ---------- AUDIOS: tarjetas, reproductor y guardado sin conexión ---------- */
 (function(){
   if (typeof AUDIOS === 'undefined') return;
+  var CAJON = 'palermoaudio-1', KA = 'palermo-audio', $ = function(i){ return document.getElementById(i); };   // CAJON: igual en sw.js
+  var au = $('plAudio'), pl = $('player'), barra = $('plBarra'), actual = null, mueve = false, visto = {};
+  var REP = '<svg class="rep" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z"/></svg>', PAU = '<svg class="pau" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+  try { visto = JSON.parse(localStorage.getItem(KA)) || {}; } catch(e){}
+  function mmss(s){ s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+  function recuerda(){ if (!actual) return; visto[actual.id] = au.ended ? 0 : Math.floor(au.currentTime); try { localStorage.setItem(KA, JSON.stringify(visto)); } catch(e){} }
 
-  var au = document.getElementById('plAudio'), pl = document.getElementById('player');
-  var elTit = document.getElementById('plTit'), elProg = document.getElementById('plProg');
-  var elAhora = document.getElementById('plAhora'), elTotal = document.getElementById('plTotal');
-  var btPlay = document.getElementById('plPlay'), btVel = document.getElementById('plVel');
-  var actual = null, velocidades = [1, 1.25, 1.5, 0.85], iVel = 0;
-
-  function mmss(s){ s = Math.max(0, Math.round(s || 0)); return Math.floor(s/60) + ':' + String(s%60).padStart(2,'0'); }
-
-  /* Iconos: trazo simple, heredan el color del tipo.
-     cápsula = una pastilla · audioguía = libro que suena · historia = ondas que cuentan algo */
-  var SVG = {
-    capsula: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">'
-           + '<rect x="1.7" y="8.2" width="20.6" height="7.6" rx="3.8" transform="rotate(-45 12 12)"/>'
-           + '<line x1="9.2" y1="9.2" x2="14.8" y2="14.8"/></svg>',
-    guia:    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'
-           + '<path d="M4 4.6h6.4a1.6 1.6 0 0 1 1.6 1.6v13a1.6 1.6 0 0 0-1.6-1.6H4z"/>'
-           + '<line x1="6.4" y1="4.6" x2="6.4" y2="17.6"/>'
-           + '<path d="M15.4 9.6a3.6 3.6 0 0 1 0 4.8"/>'
-           + '<path d="M18.4 7.2a7.4 7.4 0 0 1 0 9.6"/></svg>',
-    fondo:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">'
-           + '<circle cx="6.2" cy="12" r="1.7" fill="currentColor" stroke="none"/>'
-           + '<path d="M10.4 8.6a4.8 4.8 0 0 1 0 6.8"/>'
-           + '<path d="M14 6.2a9 9 0 0 1 0 11.6"/>'
-           + '<path d="M17.6 3.8a13.2 13.2 0 0 1 0 16.4"/></svg>',
-    bajar:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'
-           + '<path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 19.5h15"/></svg>'
-  };
-  var TXT = {capsula:'cápsula', guia:'audioguía', fondo:'historia'};
-
-  function sonar(p){
-    if (actual === p.id && !au.paused) { au.pause(); return; }
-    if (actual === p.id) { au.play(); return; }
-    actual = p.id;
-    au.src = 'audio/' + p.id + '.mp3';
-    au.playbackRate = velocidades[iVel];
-    au.play().catch(function(){});
-    elTit.textContent = p.t;
-    elTotal.textContent = mmss(p.d);
-    pl.classList.add('visible');
-    marcar();
+  function tarjeta(p){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'pista au'; b.dataset.id = p.id;
+    b.innerHTML = '<img src="img/' + p.f + '.jpg" alt="" loading="lazy"><span class="txt"><b>' + p.t + '</b><span class="meta">' + p.x + ' · ' + Math.round(p.d / 60) + '\u00a0min</span></span><span class="bot">' + REP + PAU + '</span>';
+    b.onclick = function(){ sonar(p); }; return b;
   }
+  document.querySelectorAll('[data-audios]').forEach(function(c){ AUDIOS.forEach(function(p){ if (p.s === c.dataset.audios) c.appendChild(tarjeta(p)); }); });
+  var plan = document.querySelector('#pl-monreale .pl-c');
+  if (plan) { var c = document.createElement('div'); c.className = 'audios'; AUDIOS.forEach(function(p){ if (p.s === 'monreale') c.appendChild(tarjeta(p)); }); plan.insertBefore(c, plan.children[1]); }
 
   function marcar(){
-    document.querySelectorAll('.pista').forEach(function(b){
-      b.classList.toggle('sonando', b.dataset.id === actual && !au.paused);
-    });
-    btPlay.textContent = au.paused ? '▶' : '⏸';
+    var suena = !au.paused && !au.ended;
+    document.querySelectorAll('.pista').forEach(function(b){ var si = !!actual && b.dataset.id === actual.id && suena; b.classList.toggle('sonando', si); b.setAttribute('aria-pressed', si); });
+    $('plPlay').innerHTML = suena ? PAU : REP; $('plPlay').setAttribute('aria-label', suena ? 'Pausar' : 'Reproducir');
   }
-
+  function toca(){ var r = au.play(); if (r) r.catch(function(e){ if (e.name !== 'AbortError') falla(); }); }
+  function falla(){ if (actual) $('plTit').textContent = navigator.onLine === false ? 'Sin conexión y sin guardar' : 'No se puede reproducir ahora'; marcar(); }
+  function sonar(p){
+    if (actual === p && !au.error) { au.paused ? toca() : au.pause(); return; }
+    recuerda(); actual = p; barra.value = 0;
+    $('plTit').textContent = p.t; $('plAhora').textContent = '0:00'; $('plTotal').textContent = mmss(p.d);
+    au.src = 'audio/' + p.id + '.mp3';
+    var donde = visto[p.id] || 0;
+    if (donde > 10 && donde < p.d - 10) au.addEventListener('loadedmetadata', function(){ au.currentTime = donde; }, {once: true});
+    pl.classList.add('visible'); document.body.classList.add('con-audio'); toca();
+    if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({title: p.t, artist: 'Nochevieja en Palermo', artwork: [{src: new URL('img/' + p.f + '.jpg', location.href).href, type: 'image/jpeg'}]});
+  }
+  function salta(s){ if (au.duration) au.currentTime = Math.min(au.duration, Math.max(0, au.currentTime + s)); }
   au.addEventListener('timeupdate', function(){
     if (!au.duration) return;
-    elProg.style.width = (au.currentTime / au.duration * 100) + '%';
-    elAhora.textContent = mmss(au.currentTime);
-    elTotal.textContent = mmss(au.duration);
+    if (!mueve) barra.value = au.currentTime / au.duration * 1000;
+    barra.setAttribute('aria-valuetext', mmss(au.currentTime) + ' de ' + mmss(au.duration));
+    $('plAhora').textContent = mmss(au.currentTime); $('plTotal').textContent = mmss(au.duration);
+    if (Math.floor(au.currentTime) % 5 === 0) recuerda();
   });
-  au.addEventListener('play', marcar);
-  au.addEventListener('pause', marcar);
-  au.addEventListener('ended', function(){ elProg.style.width = '0'; marcar(); });
+  ['play', 'pause', 'ended'].forEach(function(e){ au.addEventListener(e, function(){ recuerda(); marcar(); }); });
+  au.addEventListener('error', falla);
+  barra.addEventListener('input', function(){ mueve = true; if (au.duration) $('plAhora').textContent = mmss(barra.value / 1000 * au.duration); });
+  barra.addEventListener('change', function(){ if (au.duration) au.currentTime = barra.value / 1000 * au.duration; mueve = false; });
+  $('plPlay').onclick = function(){ if (actual) sonar(actual); };
+  $('plAtras').onclick = function(){ salta(-15); };
+  $('plX').onclick = function(){ au.pause(); pl.classList.remove('visible'); document.body.classList.remove('con-audio'); };
+  if ('mediaSession' in navigator) try { navigator.mediaSession.setActionHandler('seekbackward', function(){ salta(-15); }); navigator.mediaSession.setActionHandler('seekforward', function(){ salta(15); }); } catch(e){}
 
-  btPlay.onclick = function(){ au.paused ? au.play() : au.pause(); };
-  document.getElementById('plX').onclick = function(){ au.pause(); pl.classList.remove('visible'); };
-  btVel.onclick = function(){
-    iVel = (iVel + 1) % velocidades.length;
-    au.playbackRate = velocidades[iVel];
-    btVel.textContent = velocidades[iVel] + '×';
-  };
-  document.getElementById('plBarra').onclick = function(e){
-    if (!au.duration) return;
-    var r = this.getBoundingClientRect();
-    au.currentTime = (e.clientX - r.left) / r.width * au.duration;
-  };
-
-  /* --- lista de pistas --- */
-  var ORDEN = {capsula:0, guia:1, fondo:2};
-  function lista(pistas){
-    var d = document.createElement('div');
-    d.className = 'pistas';
-    pistas.slice().sort(function(a,b){ return (ORDEN[a.k]-ORDEN[b.k]) || a.id.localeCompare(b.id); })
-      .forEach(function(p){
-        var b = document.createElement('button');
-        b.className = 'pista k-' + p.k;
-        b.dataset.id = p.id;
-        b.innerHTML = '<span class="ico">' + SVG[p.k] + '</span><span class="txt">' +
-                      '<span class="nom">' + p.t + '</span>' +
-                      '<span class="meta">' + TXT[p.k] + ' · ' + mmss(p.d) + ' · ' + p.mb.toFixed(1) + ' MB</span>' +
-                      '</span>';
-        b.onclick = function(){ sonar(p); };
-        d.appendChild(b);
-      });
-    return d;
-  }
-
-  function botonBajar(pistas, texto){
-    var b = document.createElement('button');
-    b.className = 'btn-bajar sans';
-    var mb = pistas.reduce(function(a,p){ return a + p.mb; }, 0);
-    b.innerHTML = SVG.bajar + '<span>' + texto.replace('{n}', pistas.length).replace('{mb}', mb.toFixed(0)) + '</span>';
-    b.onclick = function(){ guardar(b, pistas); };
-    return b;
-  }
-
-  /* --- 1) bloque "para el tren", en la sección de la ruta --- */
-  var avion = AUDIOS.filter(function(p){ return p.s === 'tren'; });
-  var host = document.getElementById('ruta');
-  if (avion.length && host) {
-    var caja = document.createElement('div');
-    caja.className = 'audioguia sans';
-    caja.innerHTML = '<div class="cab">🎧 Audioguía · para el tren</div>' +
-      '<div class="expl">Escúchalos antes de llegar: con esto entiendes casi todo lo que vas a ver. ' +
-      'Los demás están repartidos por los días, cada uno donde toca.</div>';
-    caja.appendChild(lista(avion));
-    caja.appendChild(botonBajar(avion, 'Guardar estos {n} audios en el móvil ({mb} MB)'));
-    host.appendChild(caja);
-  }
-
-  /* --- 2) las demás pistas, dentro de la pastilla de su día --- */
-  document.querySelectorAll('[data-dia]').forEach(function(dia){
-    var pistas = AUDIOS.filter(function(p){ return p.s === dia.dataset.dia; });
-    if (!pistas.length) return;
-    var caja = document.createElement('div');
-    caja.className = 'audios-dia sans';
-    caja.innerHTML = '<div class="tit">' + SVG.guia + 'Para escuchar este día</div>';
-    caja.appendChild(lista(pistas));
-    dia.appendChild(caja);
-  });
-
-  /* --- 3) al final de cada etapa, guardar todos sus audios de una vez --- */
-  document.querySelectorAll('section.etapa-sec').forEach(function(sec){
-    var suyas = AUDIOS.filter(function(p){ return p.s.indexOf(sec.id + '-') === 0; });
-    if (!suyas.length) return;
-    var b = botonBajar(suyas, 'Guardar los {n} audios de esta etapa en el móvil ({mb} MB)');
-    b.classList.add('bajar-etapa');
-    var ultimo = sec.querySelector('.dias') || sec;
-    ultimo.appendChild(b);
-  });
-
-  /* --- descarga mediante el service worker --- */
-  function guardar(boton, pistas){
-    var rutas = pistas.map(function(p){ return 'audio/' + p.id + '.mp3'; });
-    var texto = boton.querySelector('span:last-child');
-    boton.disabled = true;
-    if (!('caches' in window)) { texto.textContent = 'Tu navegador no permite guardarlos'; return; }
-    var hechos = 0;
-    caches.open('guias-palermo-v8').then(function(c){
-      return rutas.reduce(function(cadena, r){
-        return cadena.then(function(){
-          return c.add(new Request(r, {cache: 'reload'})).catch(function(){}).then(function(){
-            hechos++;
-            texto.textContent = 'Guardando… ' + hechos + ' de ' + rutas.length;
-          });
-        });
-      }, Promise.resolve());
-    }).then(function(){
-      texto.textContent = '✓ Guardados · funcionan sin conexión';
-    }).catch(function(){
-      texto.textContent = 'No se han podido guardar. Inténtalo con wifi.';
-      boton.disabled = false;
-    });
+  /* --- guardar los cuatro para el avión --- */
+  var bb = document.createElement('button'), mb = AUDIOS.reduce(function(a, p){ return a + p.mb; }, 0), LISTO = '✓ Guardados: suenan en modo avión';
+  bb.type = 'button'; bb.className = 'btn-bajar'; bb.textContent = 'Guardar los ' + AUDIOS.length + ' en el móvil (' + Math.round(mb) + ' MB)';
+  function falta(){ return Promise.all(AUDIOS.map(function(p){ var u = 'audio/' + p.id + '.mp3'; return caches.match(u).then(function(r){ return r ? null : u; }); })).then(function(l){ return l.filter(Boolean); }); }
+  if (window.caches && 'serviceWorker' in navigator && /^http/.test(location.protocol)) {
+    $('bajarAudios').appendChild(bb);
+    falta().then(function(l){ if (!l.length) { bb.textContent = LISTO; bb.disabled = true; } });
+    bb.onclick = function(){
+      bb.disabled = true; bb.textContent = 'Guardando…';
+      falta().then(function(l){ var n = AUDIOS.length - l.length;
+        return caches.open(CAJON).then(function(c){ return l.reduce(function(q, u){ return q.then(function(){ return c.add(new Request(u, {cache: 'reload'})); }).then(function(){ bb.textContent = 'Guardando… ' + (++n) + ' de ' + AUDIOS.length; }); }, Promise.resolve()); });
+      }).then(function(){ bb.textContent = LISTO; })
+        .catch(function(){ bb.textContent = 'No se han guardado todos. Tocad para seguir, mejor con wifi'; bb.disabled = false; });
+    };
   }
 })();
 </script>
+
 <script>
 /* ---------- BUSCADOR, VOLVER ARRIBA Y TEMA ---------- */
 (function(){
@@ -3497,7 +3452,7 @@ function avisaNueva(reg){
     anota(h, h.textContent, 'guía práctica', '#' + (s ? s.id : ''));
   });
   if (typeof AUDIOS !== 'undefined')
-    AUDIOS.forEach(function(p){ indice.push({t: p.t, c: 'audio', a: '#' + p.s, audio: p.id}); });
+    AUDIOS.forEach(function(p){ indice.push({t: p.t, c: 'audio', a: '#escuchar', audio: p.id}); });
 
   function normaliza(s){
     return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -3525,8 +3480,8 @@ function avisaNueva(reg){
           lista.classList.remove('abierto'); caja.value = '';
           if (x.audio) {
             e.preventDefault();
-            var b = document.querySelector('.pista[data-id="' + x.audio + '"]');
-            if (b) { b.scrollIntoView({block:'center'}); b.click(); }
+            var b = document.querySelector('#escuchar .pista[data-id="' + x.audio + '"]');
+            if (b) { window.mostrar(b); b.click(); }
           } else if (x.el) {
             e.preventDefault();
             window.mostrar(x.el);

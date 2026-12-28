@@ -1,0 +1,85 @@
+<div id="player" class="sans" role="region" aria-label="Reproductor">
+  <div class="pl-inner">
+    <button class="pl-play" id="plPlay" aria-label="Pausar"></button>
+    <div class="pl-mid">
+      <div class="pl-tit" id="plTit"></div>
+      <input type="range" class="pl-barra" id="plBarra" min="0" max="1000" value="0" aria-label="Avanzar o retroceder">
+      <div class="au-t"><span id="plAhora">0:00</span><span id="plTotal">0:00</span></div>
+    </div>
+    <button class="pl-vel" id="plAtras" aria-label="Retroceder 15 segundos">−15 s</button>
+    <button class="pl-x" id="plX" aria-label="Cerrar reproductor">✕</button>
+  </div>
+</div>
+<audio id="plAudio" preload="none"></audio>
+<script src="audio/catalogo.js"></script>
+<script>
+/* ---------- AUDIOS: tarjetas, reproductor y guardado sin conexión ---------- */
+(function(){
+  if (typeof AUDIOS === 'undefined') return;
+  var CAJON = 'palermoaudio-1', KA = 'palermo-audio', $ = function(i){ return document.getElementById(i); };   // CAJON: igual en sw.js
+  var au = $('plAudio'), pl = $('player'), barra = $('plBarra'), actual = null, mueve = false, visto = {};
+  var REP = '<svg class="rep" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z"/></svg>', PAU = '<svg class="pau" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+  try { visto = JSON.parse(localStorage.getItem(KA)) || {}; } catch(e){}
+  function mmss(s){ s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+  function recuerda(){ if (!actual) return; visto[actual.id] = au.ended ? 0 : Math.floor(au.currentTime); try { localStorage.setItem(KA, JSON.stringify(visto)); } catch(e){} }
+
+  function tarjeta(p){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'pista au'; b.dataset.id = p.id;
+    b.innerHTML = '<img src="img/' + p.f + '.jpg" alt="" loading="lazy"><span class="txt"><b>' + p.t + '</b><span class="meta">' + p.x + ' · ' + Math.round(p.d / 60) + '\u00a0min</span></span><span class="bot">' + REP + PAU + '</span>';
+    b.onclick = function(){ sonar(p); }; return b;
+  }
+  document.querySelectorAll('[data-audios]').forEach(function(c){ AUDIOS.forEach(function(p){ if (p.s === c.dataset.audios) c.appendChild(tarjeta(p)); }); });
+  var plan = document.querySelector('#pl-monreale .pl-c');
+  if (plan) { var c = document.createElement('div'); c.className = 'audios'; AUDIOS.forEach(function(p){ if (p.s === 'monreale') c.appendChild(tarjeta(p)); }); plan.insertBefore(c, plan.children[1]); }
+
+  function marcar(){
+    var suena = !au.paused && !au.ended;
+    document.querySelectorAll('.pista').forEach(function(b){ var si = !!actual && b.dataset.id === actual.id && suena; b.classList.toggle('sonando', si); b.setAttribute('aria-pressed', si); });
+    $('plPlay').innerHTML = suena ? PAU : REP; $('plPlay').setAttribute('aria-label', suena ? 'Pausar' : 'Reproducir');
+  }
+  function toca(){ var r = au.play(); if (r) r.catch(function(e){ if (e.name !== 'AbortError') falla(); }); }
+  function falla(){ if (actual) $('plTit').textContent = navigator.onLine === false ? 'Sin conexión y sin guardar' : 'No se puede reproducir ahora'; marcar(); }
+  function sonar(p){
+    if (actual === p && !au.error) { au.paused ? toca() : au.pause(); return; }
+    recuerda(); actual = p; barra.value = 0;
+    $('plTit').textContent = p.t; $('plAhora').textContent = '0:00'; $('plTotal').textContent = mmss(p.d);
+    au.src = 'audio/' + p.id + '.mp3';
+    var donde = visto[p.id] || 0;
+    if (donde > 10 && donde < p.d - 10) au.addEventListener('loadedmetadata', function(){ au.currentTime = donde; }, {once: true});
+    pl.classList.add('visible'); document.body.classList.add('con-audio'); toca();
+    if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({title: p.t, artist: 'Nochevieja en Palermo', artwork: [{src: new URL('img/' + p.f + '.jpg', location.href).href, type: 'image/jpeg'}]});
+  }
+  function salta(s){ if (au.duration) au.currentTime = Math.min(au.duration, Math.max(0, au.currentTime + s)); }
+  au.addEventListener('timeupdate', function(){
+    if (!au.duration) return;
+    if (!mueve) barra.value = au.currentTime / au.duration * 1000;
+    barra.setAttribute('aria-valuetext', mmss(au.currentTime) + ' de ' + mmss(au.duration));
+    $('plAhora').textContent = mmss(au.currentTime); $('plTotal').textContent = mmss(au.duration);
+    if (Math.floor(au.currentTime) % 5 === 0) recuerda();
+  });
+  ['play', 'pause', 'ended'].forEach(function(e){ au.addEventListener(e, function(){ recuerda(); marcar(); }); });
+  au.addEventListener('error', falla);
+  barra.addEventListener('input', function(){ mueve = true; if (au.duration) $('plAhora').textContent = mmss(barra.value / 1000 * au.duration); });
+  barra.addEventListener('change', function(){ if (au.duration) au.currentTime = barra.value / 1000 * au.duration; mueve = false; });
+  $('plPlay').onclick = function(){ if (actual) sonar(actual); };
+  $('plAtras').onclick = function(){ salta(-15); };
+  $('plX').onclick = function(){ au.pause(); pl.classList.remove('visible'); document.body.classList.remove('con-audio'); };
+  if ('mediaSession' in navigator) try { navigator.mediaSession.setActionHandler('seekbackward', function(){ salta(-15); }); navigator.mediaSession.setActionHandler('seekforward', function(){ salta(15); }); } catch(e){}
+
+  /* --- guardar los cuatro para el avión --- */
+  var bb = document.createElement('button'), mb = AUDIOS.reduce(function(a, p){ return a + p.mb; }, 0), LISTO = '✓ Guardados: suenan en modo avión';
+  bb.type = 'button'; bb.className = 'btn-bajar'; bb.textContent = 'Guardar los ' + AUDIOS.length + ' en el móvil (' + Math.round(mb) + ' MB)';
+  function falta(){ return Promise.all(AUDIOS.map(function(p){ var u = 'audio/' + p.id + '.mp3'; return caches.match(u).then(function(r){ return r ? null : u; }); })).then(function(l){ return l.filter(Boolean); }); }
+  if (window.caches && 'serviceWorker' in navigator && /^http/.test(location.protocol)) {
+    $('bajarAudios').appendChild(bb);
+    falta().then(function(l){ if (!l.length) { bb.textContent = LISTO; bb.disabled = true; } });
+    bb.onclick = function(){
+      bb.disabled = true; bb.textContent = 'Guardando…';
+      falta().then(function(l){ var n = AUDIOS.length - l.length;
+        return caches.open(CAJON).then(function(c){ return l.reduce(function(q, u){ return q.then(function(){ return c.add(new Request(u, {cache: 'reload'})); }).then(function(){ bb.textContent = 'Guardando… ' + (++n) + ' de ' + AUDIOS.length; }); }, Promise.resolve()); });
+      }).then(function(){ bb.textContent = LISTO; })
+        .catch(function(){ bb.textContent = 'No se han guardado todos. Tocad para seguir, mejor con wifi'; bb.disabled = false; });
+    };
+  }
+})();
+</script>

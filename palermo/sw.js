@@ -1,10 +1,18 @@
-const CACHE = 'guias-palermo-v8';
+const CACHE = 'guias-palermo-v9';
+// los audios van en un cajón aparte: así no se borran al publicar una versión nueva.
+// Si se rehace un audio, cambiar el número aquí y en plantilla/js-reproductor.html
+const AUDIO = 'palermoaudio-1';
 // la lista de ficheros la reescribe generador/recursos-sw.py con lo que hay en img/
 const RECURSOS = [
   './',
   'index.html',
   'manifest.webmanifest',
   'sitios.js',
+  'audio/1-historia-palermo.mp3',
+  'audio/2-historia-comida.mp3',
+  'audio/3-monreale-catedral.mp3',
+  'audio/4-monreale-pueblo.mp3',
+  'audio/catalogo.js',
   'img/abatellis.jpg',
   'img/ballaro.jpg',
   'img/cala.jpg',
@@ -20,6 +28,8 @@ const RECURSOS = [
   'img/mapa-pmo.jpg',
   'img/massimo.jpg',
   'img/mondello.jpg',
+  'img/monreale-abside.jpg',
+  'img/monreale-dentro.jpg',
   'img/monreale.jpg',
   'img/orto.jpg',
   'img/palatina.jpg',
@@ -79,7 +89,7 @@ self.addEventListener('message', e => {
   if (e.data && e.data.tipo === 'ACTIVAR_YA') self.skipWaiting();
 });
 self.addEventListener('activate', e => e.waitUntil(
-  caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('guias-palermo-') && k !== CACHE).map(k => caches.delete(k))))
+  caches.keys().then(ks => Promise.all(ks.filter(k => (k.startsWith('guias-palermo-') && k !== CACHE) || (k.startsWith('palermoaudio-') && k !== AUDIO)).map(k => caches.delete(k))))
     .then(() => self.clients.claim())
 ));
 
@@ -162,7 +172,7 @@ self.addEventListener('message', async e => {
   const cache = await caches.open(CACHE);
   let hechos = 0;
   for (const r of RECURSOS) {
-    try { await cache.add(new Request(r, {cache: 'reload'})); } catch (err) {}
+    try { if (r.endsWith('.mp3')) { if (!await caches.match(r)) await (await caches.open(AUDIO)).add(new Request(r, {cache: 'reload'})); } else await cache.add(new Request(r, {cache: 'reload'})); } catch (err) {}
     hechos++;
     cliente && cliente.postMessage({tipo: 'PROGRESO', hechos, total: RECURSOS.length});
   }
