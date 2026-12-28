@@ -22,7 +22,7 @@ for hueco, pieza in (('{{SITIOS}}', 'e-sitios.html'), ('{{ABRE}}', 'e-abre.html'
                      ('{{PROBAR}}', 'e-probar.html'), ('{{PODIO}}', 'e-podio.html')):
     assert hueco in comer, 'falta ' + hueco
     comer = comer.replace(hueco, lee(pieza))
-cab = lee('c1-cabecera.html').replace('{{TARJETAS}}', lee('e-tarjetas.html')).replace('{{ANTES}}', lee('e-antes.html')).replace('{{DIAS}}', lee('e-dias.html'))
+cab = lee('c1-cabecera.html').replace('{{ANTES}}', lee('e-antes.html')).replace('{{PLANES}}', lee('e-planes.html'))
 partes = [lee(f) for f in ('head-nuevo.html', 'css-base.html', 'css-pmo.html', 'css-secciones.html', 'css-diseno.html', 'css-diseno2.html')] + [cab]
 partes += [comer, lee('d2-callejera.html'), lee('c3-mapa.html')] + [zona(z) for z in ZONAS]
 partes += [lee(f) for f in ('d5-transporte.html', 'd6-practico.html', 'd4-frases.html', 'd0-tiempo.html', 'd7-offline.html',

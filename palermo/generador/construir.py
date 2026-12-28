@@ -180,45 +180,32 @@ todos = sorted(CALLE + REST + DULCE + BARES + TIENDAS, key=lambda x: (-(x.get('n
 open(P + 'e-sitios.html', 'w').write('    <ul class="sitios" id="listaSitios">\n' + '\n'.join(map(li_sitio, todos)) + '\n    </ul>\n')
 print('e-sitios.html · %d fichas' % len(todos))
 
-# ------------------------------------------------------------------- plan por días
+# ------------------------------------------------------------------- planes sueltos
 POR_NOMBRE = {x['nombre']: x for x in PLANES + CALLE + REST + DULCE + BARES}
 def lugar(ref, q=None): return maps(POR_NOMBRE[ref]) if ref else 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(q)
-def ruta(ps):
-    c = ['%.5f,%.5f' % tuple(POR_NOMBRE[p['ref']]['_c'] if p['ref'] else p['c']) for p in ps]
-    return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=%s&waypoints=%s' % (c[-1], urllib.parse.quote('|'.join(c[:-1])))
-def sitio_c(p): return POR_NOMBRE[p['ref']]['_c'] if p['ref'] else p['c']
-def parada(p, dia, j, antes):
-    url = lugar(p['ref'], p.get('q'))
-    m = max(1, round(km(antes, sitio_c(p)) * 1.3 * 1000 / 75))
-    tramo = '      <li class="tramo">%s%d min andando%s</li>\n' % (PIE, m, ' desde casa' if j == 1 else ', o taxi' if m > 25 else '') if m >= 2 else ''
-    foto = '<a class="p-foto" href="%s" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/%s.jpg" alt="" loading="lazy"></a>' % (url, p['f']) if p.get('gr') else ''
-    x = ''
-    if p.get('ojo'): x += '<p class="p-ojo">%s</p>' % p['ojo']
-    if p.get('sello'): x += '<span class="seguro">✓ %s</span>' % p['sello']
-    bot = '<a href="%s" target="_blank" rel="noopener">%s Cómo llegar</a>' % (url, IR)
-    if p.get('tel'): bot += '<a href="tel:%s">%s Llamar</a>' % (p['tel'].replace(' ', ''), TEL)
-    return tramo + ('      <li class="parada p-%s%s" id="p%d-%d" data-h="%s"><span class="p-num">%d</span><div class="p-caja">%s<div class="p-txt"><small>%s</small><h4>%s</h4><p>%s</p>%s<div class="p-bot">%s</div></div></div></li>'
-            % (p['k'], ' grande' if p.get('gr') else '', dia, j, p['h'], j, foto, p['h'], p['t'], p['x'], x, bot))
-def paradas(d, i):
-    out, antes = [], C.CASA
-    for j, p in enumerate(d['paradas'], 1): out.append(parada(p, i, j, antes)); antes = sitio_c(p)
-    return '\n'.join(out)
-import mapadia
-tarj, dias = [], []
-for i, d in enumerate(C.DIAS_PLAN, 1):
-    pp, corte = d['paradas'], next(j for j, p in enumerate(d['paradas']) if int(p['h'].split(':')[0]) >= 14)
-    tarj.append('    <a class="dia-tarj d%d" href="#dia%d" data-fecha="%s"><img src="img/%s.jpg" alt=""><span class="dt-num"><b>%s</b>%s</span><span class="dt-txt"><small>%s</small><b>%s</b><span>%s</span></span></a>'
-                % (i, i, d['fecha'], d['foto'], d['n'], d['mes'], d['sem'], d['tit'], d['corto']))
-    sig = C.DIAS_PLAN[i] if i < len(C.DIAS_PLAN) else None
-    dias.append(('<section id="dia%d" class="etapa-sec dia-sec d%d" data-v="dias" data-t="%s %s" data-dia-fecha="%s">\n  <div class="dia-cab"><img src="img/%s.jpg" alt=""><span class="dt-num"><b>%s</b>%s</span><div><small>%s<span class="clima" data-clima="%s"></span></small><h2>%s</h2></div></div>\n  <div class="dia-cols">\n  <aside>\n  <p class="intro">%s</p>\n%s'
-                 '  <div class="rutas sans"><a href="%s" target="_blank" rel="noopener">%s Ruta de mañana</a><a href="%s" target="_blank" rel="noopener">%s Ruta de tarde</a></div>\n  </aside>\n  <ol class="paradas">\n%s\n  </ol>\n  </div>\n  %s\n  %s\n</section>\n')
-                % (i, i, d['sem'][:3], d['n'], d['fecha'], d['foto'], d['n'], d['mes'], d['sem'], d['fecha'], d['tit'], d['entrada'],
-                   mapadia.svg(i, [sitio_c(p) for p in pp], C.CASA, [p['t'] for p in pp]), ruta(pp[:corte]), PIE, ruta(pp[corte:]), PIE, paradas(d, i), d.get('extra', ''),
-                   '<a class="dia-sig d%d" href="#dia%d"><span>Al día siguiente</span><b>%s</b></a>' % (i + 1, i + 1, sig['tit']) if sig else ''))
-open(P + 'e-tarjetas.html', 'w').write('\n'.join(tarj) + '\n')
-open(P + 'e-dias.html', 'w').write('\n'.join(dias))
-open(P + 'e-antes.html', 'w').write('\n'.join('    <li data-id="%s"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: %s"></button><div><b>%s</b><p>%s</p></div>%s</li>' % (
-    k, t, t, x, ''.join('<a class="an-ir" href="%s"%s>%s</a>' % (u, ' target="_blank" rel="noopener"' if u.startswith('http') else '', e) for e, u in L)) for k, t, x, L in C.ANTES) + '\n')
+DIAS3 = ('Mié 30', 'Jue 31', 'Vie 1')
+EST = {1: ('si', '✓', 'va bien'), 0: ('quiza', '?', 'sin confirmar'), -1: ('no', '✕', 'no se puede')}
+CORAZON = ico('<path d="M12 20S4 15 4 9.300A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.300C20 15 12 20 12 20z"/>')
+pl = []
+for p in C.PLANES_SUELTOS:
+    sit, dist = [], []
+    for s in p['s']:
+        nom, ref, nota, tel, q, c = tuple(s) + ('', None, None)[len(s) - 3:]
+        c = POR_NOMBRE[ref]['_c'] if ref else c
+        if c: dist.append(km(C.CASA, c) * 1.3 * 1000 / 75)
+        sit.append('<li><a href="%s" target="_blank" rel="noopener">%s<span><b>%s</b>%s</span></a>%s</li>' % (lugar(ref, q), IR, esc(nom), esc(nota),
+                   '<a class="pl-tel" href="tel:%s" aria-label="Llamar a %s">%s</a>' % (tel.replace(' ', ''), esc(nom), TEL) if tel else ''))
+    m = max(1, round(min(dist))) if dist else 99
+    sub = p['dur'] + ((' · desde %d min andando' if len(dist) > 1 else ' · a %d min andando') % m if m <= 45 else '')
+    dd = ''.join('<li class="%s"><b>%s</b><i>%s</i><span>%s</span></li>' % (EST[e][0], n, EST[e][1], esc(t or EST[e][2])) for n, (e, t) in zip(DIAS3, p['d']))
+    extra = ('<p class="p-ojo">%s</p>' % esc(p['ojo']) if p.get('ojo') else '')
+    bot = ('<a href="%s" target="_blank" rel="noopener">%s Web</a>' % (p['web'], WEB) if p.get('web') else '') + ('<a href="%s">%s</a>' % p['mas'] if p.get('mas') else '')
+    pl.append('    <div class="plan" id="pl-%s" data-g="%s" data-d="%s"><details><summary><img src="img/%s.jpg" alt="" loading="lazy"><span class="pl-t"><h4>%s</h4><small>%s</small><em>%s</em></span></summary><div class="pl-c"><p>%s</p>%s<ul class="pl-dias">%s</ul><ul class="pl-sitios">%s</ul>%s</div></details><button type="button" class="pl-ok" aria-pressed="false" aria-label="Nos apetece: %s">%s</button></div>'
+              % (p['id'], p['g'], ' '.join(str(e) for e, _ in p['d']), p['f'], esc(p['t']), esc(p['c']), esc(sub), esc(p['x']), extra, dd, ''.join(sit), '<div class="p-bot">%s</div>' % bot if bot else '', esc(p['t']), CORAZON))
+open(P + 'e-planes.html', 'w').write('\n'.join(pl) + '\n')
+print('e-planes.html · %d planes' % len(pl))
+open(P + 'e-antes.html', 'w').write('\n'.join('    <li data-id="%s"><div><b>%s</b><p>%s</p></div>%s</li>' % (
+    k, t, x, ''.join('<a class="an-ir" href="%s"%s>%s</a>' % (u, ' target="_blank" rel="noopener"' if u.startswith('http') else '', e) for e, u in L)) for k, t, x, L in C.ANTES) + '\n')
 def filas_abre(L, dia):
     i = 2 if dia == 31 else 4
     out = []

@@ -21,7 +21,8 @@
     if (sec !== actual) pinta(sec);
     var li = el.closest('#listaSitios > li'); if (li) window.filtraSitios('', '', true);
     var pi = el.closest('.probar-item'); if (pi && pi.classList.contains('oculto')) window.filtraProbar(pi.dataset.g.split(' ')[0]);
-    if (li || pi || el.closest('.plan-card')) { var caja = (li || pi || el.closest('.plan-card')), d = caja.matches('details') ? caja : caja.querySelector('details'); if (d) d.open = true; }
+    var pn = el.closest('.plan'); if (pn && pn.hidden) window.filtraPlanes('');
+    if (li || pi || el.closest('.plan-card') || pn) { var caja = (li || pi || pn || el.closest('.plan-card')), d = caja.matches('details') ? caja : caja.querySelector('details'); if (d) d.open = true; }
     if (el === sec) window.scrollTo(0, 0);
     else el.scrollIntoView({block: el.id ? 'start' : 'center'});
   };
@@ -36,6 +37,7 @@
     var el = document.getElementById(a.getAttribute('href').slice(1)); if (!el) return;
     e.preventDefault();
     if (a.dataset.zona !== undefined) window.filtraSitios('', a.dataset.zona);
+    if (a.dataset.plan !== undefined) window.filtraPlanes(a.dataset.plan, a.dataset.dia);
     if (location.hash === a.getAttribute('href')) window.mostrar(el); else location.hash = el.id;
   });
   window.addEventListener('hashchange', segunHash);
@@ -58,64 +60,45 @@
     return {f: o.year + '-' + o.month + '-' + o.day, m: (+o.hour % 24) * 60 + +o.minute};
   }
 
-  /* --- inicio: lo que toca ahora --- */
-  var caja = document.getElementById('ahora'), tabDias = document.getElementById('tabDias');
-  function minutos(h){ var p = h.split(':'); return p[0] * 60 + +p[1]; }
+  /* --- inicio: según la fecha, sin decir qué hacer --- */
+  var caja = document.getElementById('ahora'), HOY = {'2026-12-30': ['miércoles 30', 0], '2026-12-31': ['jueves 31', 1], '2027-01-01': ['viernes 1', 2]};
   function pintaAhora(){
-    var r = reloj(), sec = document.querySelector('[data-dia-fecha="' + r.f + '"]');
-    document.querySelectorAll('.parada.toca').forEach(function(p){ p.classList.remove('toca'); });
-    if (!sec) {
-      var falta = Math.round((Date.parse('2026-12-30') - Date.parse(r.f)) / 864e5);
-      caja.innerHTML = falta > 0
-        ? antesDe(falta, r)
-        : '<small>De vuelta</small><b>Aquí se queda la guía, por si volvéis</b><a href="#probar">Ver lo que habéis probado</a>';
-      return;
-    }
-    tabDias.setAttribute('href', '#' + sec.id);
-    var ps = [].slice.call(sec.querySelectorAll('.parada')), i = 0;
-    while (i < ps.length - 1 && minutos(ps[i + 1].dataset.h) <= r.m) i++;
-    var p = ps[i], sig = ps[i + 1], ya = minutos(p.dataset.h) <= r.m;
-    p.classList.add('toca');
-    caja.innerHTML = '<small>' + (ya ? 'Ahora toca' : 'Lo primero, a las ' + p.dataset.h) + '</small><b>' + p.querySelector('h4').textContent + '</b>' +
-      (ya && sig ? '<span>Después, a las ' + sig.dataset.h + ': ' + sig.querySelector('h4').textContent + '</span>' : '') +
-      '<div><a href="' + p.querySelector('.p-bot a').href + '" target="_blank" rel="noopener">Llevadme</a><a class="sec" href="#' + sec.id + '">Ver el día</a></div>';
-    caja.className = 'ahora ' + sec.className.match(/\bd\d\b/)[0];
+    var r = reloj(), h = HOY[r.f], falta = Math.round((Date.parse('2026-12-30') - Date.parse(r.f)) / 864e5), rai = document.querySelector('#antes [data-id="rai"]');
+    var plazo = r.f < '2026-12-28' || (r.f === '2026-12-28' && r.m < 1200);
+    if (!plazo && !rai.dataset.fin) { rai.dataset.fin = 1; rai.querySelector('p').textContent = 'La reserva cerró el 28 a las 20:00. Sin entrada, siempre queda cenar sentados.'; rai.querySelector('.an-ir').remove(); }
+    var dias = falta === 1 ? 'Es mañana' : 'Faltan ' + falta + ' días';
+    caja.innerHTML = h
+      ? '<small>Hoy es ' + h[0] + '</small><b>¿Qué os apetece?</b><div><a href="#planes" data-plan="" data-dia="' + h[1] + '">Planes para hoy</a><a class="sec" href="#planes" data-plan="mios">Los que os apetecían</a></div>'
+      : falta < 0 ? '<small>De vuelta</small><b>Aquí se queda la guía, por si volvéis</b><div><a href="#probar">Ver lo que habéis probado</a></div>'
+      : plazo ? '<small>' + dias + '</small><b>¿Nochevieja en la plaza?</b><span>' + rai.querySelector('p').textContent + '</span><div>' + rai.querySelector('.an-ir').outerHTML.replace('class="an-ir"', '') + '<a class="sec" href="#planes">Ver los planes</a></div>'
+      : '<small>' + dias + '</small><b>Elegid lo que os apetezca</b><span>Planes sueltos, sin orden ni horario.</span><div><a href="#planes">Ver los planes</a><a class="sec" href="#antes">Los que se reservan</a></div>';
   }
-  // antes del viaje: lo primero que queda por reservar, con su botón
-  function antesDe(falta, r){
-    var plazo = r.f < '2026-12-28' || (r.f === '2026-12-28' && r.m < 1200), rai = document.querySelector('#antes [data-id="rai"]');
-    if (!plazo) { rai.querySelector('p').innerHTML = 'La reserva cerró el 28 a las 20:00. Si no tenéis entrada, el día 31 lleva un plan B.'; var a = rai.querySelector('.an-ir'); a.href = '#dia2'; a.removeAttribute('target'); a.textContent = 'Plan B'; }
-    var li = [].slice.call(document.querySelectorAll('#antes li')).filter(function(l){ return !l.classList.contains('hecho') && (plazo || l !== rai); })[0];
-    var cab = '<small>' + (falta === 1 ? 'Es mañana' : 'Faltan ' + falta + ' días') + '</small>';
-    if (!li) return cab + '<b>Lo tenéis todo listo</b><div><a href="#dia1">Ver el primer día</a></div>';
-    var b = li.querySelector('.an-ir');
-    return cab + '<b>' + li.querySelector('b').textContent + '</b><span>' + li.querySelector('p').textContent + '</span><div>' + b.outerHTML.replace('class="an-ir"', '') + '<a class="sec" href="#antes">Toda la lista</a></div>';
-  }
-  setInterval(pintaAhora, 60000);
-  abreDia(reloj().f >= '2027-01-01' ? '1' : '31');
+  pintaAhora(); setInterval(pintaAhora, 60000);
 
-  /* --- el tiempo de cada día, sacado de la tabla del tiempo --- */
-  var rej = document.getElementById('tiempoRejilla');
-  function clima(){
-    document.querySelectorAll('[data-clima]').forEach(function(c){
-      var d = rej.querySelector('[data-t="' + c.dataset.clima + '"]'); if (!d) return;
-      var g = d.querySelector('.t-grados b'); if (!g) return;
-      c.textContent = ' · ' + d.querySelector('.t-icono').textContent + ' ' + g.textContent + ' · ' + d.querySelector('.t-lluvia').textContent.trim();
+  /* --- planes: tipo, día y los que apetecen --- */
+  var KP = 'palermo-planes', mios = {}, pls = [].slice.call(document.querySelectorAll('.plan')), G = '', DD = '',
+      chG = document.querySelectorAll('#chipsPlan button'), selD = document.getElementById('selDia'), nada = document.getElementById('plNada');
+  try { mios = JSON.parse(localStorage.getItem(KP)) || {}; } catch(e){}
+  function planes(){
+    var n = 0, m = 0;
+    pls.forEach(function(p){
+      var si = !!mios[p.id], va = (!G || (G === 'mios' ? si : p.dataset.g.split(' ').indexOf(G) >= 0)) && (DD === '' || p.dataset.d.split(' ')[DD] !== '-1');
+      if (si) m++; if (va) n++; p.hidden = !va; p.classList.toggle('mio', si); p.querySelector('.pl-ok').setAttribute('aria-pressed', si);
+      [].forEach.call(p.querySelectorAll('.pl-dias li'), function(l, i){ l.classList.toggle('este', String(i) === DD); });
     });
+    document.getElementById('nMios').textContent = m || '';
+    chG.forEach(function(b){ b.classList.toggle('activo', b.dataset.g === G); b.setAttribute('aria-pressed', b.dataset.g === G); });
+    selD.value = DD; nada.hidden = n > 0;
+    nada.textContent = G === 'mios' && !m ? 'Todavía no habéis guardado ninguno: tocad el corazón de los que os apetezcan.' : 'Ese día no hay ninguno de estos. Probad con otro.';
   }
-  clima(); new MutationObserver(clima).observe(rej, {childList: true, subtree: true});
-
-  /* --- antes de ir: tachar lo reservado --- */
-  var KA = 'palermo-antes', hecho = {}, lisA = document.querySelectorAll('#antes li');
-  try { hecho = JSON.parse(localStorage.getItem(KA)) || {}; } catch(e){}
-  function pintaAntes(){
-    var n = 0;
-    lisA.forEach(function(li){ var si = !!hecho[li.dataset.id]; if (si) n++; li.classList.toggle('hecho', si); li.querySelector('.an-ok').setAttribute('aria-pressed', si); });
-    document.getElementById('antesCuenta').textContent = n + ' de ' + lisA.length;
-    pintaAhora();
-  }
-  lisA.forEach(function(li){ li.querySelector('.an-ok').onclick = function(){ hecho[li.dataset.id] = !hecho[li.dataset.id]; try { localStorage.setItem(KA, JSON.stringify(hecho)); } catch(e){} pintaAntes(); }; });
-  pintaAntes();
+  window.filtraPlanes = function(g, d){ G = g; DD = d === undefined ? '' : String(d); planes(); };
+  chG.forEach(function(b){ b.onclick = function(){ G = b.dataset.g; planes(); }; });
+  selD.onchange = function(){ DD = selD.value; planes(); };
+  pls.forEach(function(p){ p.querySelector('.pl-ok').onclick = function(){ if (mios[p.id]) delete mios[p.id]; else mios[p.id] = 1; try { localStorage.setItem(KP, JSON.stringify(mios)); } catch(e){} planes(); }; });
+  // al abrirse ocupa todo el ancho y cambia de fila: que no se pierda de vista
+  pls.forEach(function(p){ p.querySelector('details').addEventListener('toggle', function(){ var t = p.getBoundingClientRect().top; if (this.open && (t < 125 || t > innerHeight * .55)) p.scrollIntoView({block: 'start'}); }); });
+  planes();
+  abreDia(reloj().f >= '2027-01-01' ? '1' : '31');
 
   /* --- todos los sitios: tipo y barrio --- */
   var lis = [].slice.call(document.querySelectorAll('#listaSitios > li')), T = '', Z = '', tope = 8,

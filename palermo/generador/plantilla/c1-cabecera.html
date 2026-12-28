@@ -9,7 +9,7 @@
 
 <nav class="sans"><div class="nav-inner"><div class="wrap tabs">
   <a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a>
-  <a href="#dia1" data-v="dias" id="tabDias"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span>Días</span></a>
+  <a href="#planes" data-v="planes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9.300A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.300C20 15 12 20 12 20z"/></svg><span>Planes</span></a>
   <button class="tab-cerca" type="button" onclick="abrirCerca()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span>Cerca</span></button>
   <a href="#comer" data-v="comer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v7a2 2 0 0 0 2 2v9M5 3v5M9 3v9M11 3v7a2 2 0 0 1-2 2M17 21v-7h-2V7c0-2.500 1-4 2-4z"/></svg><span>Comer</span></a>
   <a href="#mapa" data-v="ver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9 12 4l8 5zM5 20h14M7 9v8M12 9v8M17 9v8"/></svg><span>Ver</span></a>
@@ -27,28 +27,43 @@
 <div class="subnav chips sans" id="subnav" hidden></div>
 
 <section class="resumen" id="inicio" data-v="inicio">
-  <div class="ahora" id="ahora" aria-live="polite"><small>Vuestro viaje</small><b>Tres días en Palermo, con Nochevieja en medio</b></div>
+  <div class="ahora" id="ahora" aria-live="polite"><small>Tres días, sin agenda</small><b>Elegid lo que os apetezca</b><div><a href="#planes">Ver los planes</a></div></div>
 
-  <h2>El plan</h2>
-  <div class="dias-tarj">
-{{TARJETAS}}  </div>
-
-  <div class="antes" id="antes">
-    <h2>Antes de ir <span id="antesCuenta"></span></h2>
-    <p>Con las fiestas de por medio, esto no se puede dejar para allí.</p>
-    <ul>
-{{ANTES}}    </ul>
+  <h2>¿Qué os apetece?</h2>
+  <div class="puertas">
+    <a href="#planes" data-plan="comer"><img src="img/platos/anelletti.jpg" alt=""><b>Comer</b><span>Mercados, trattorias, dulces</span></a>
+    <a href="#planes" data-plan="ver"><img src="img/palatina.jpg" alt=""><b>Ver algo</b><span>Mosaicos, tejados, momias</span></a>
+    <a href="#planes" data-plan="pasear"><img src="img/cala.jpg" alt=""><b>Pasear</b><span>Sin entrar en ningún sitio</span></a>
+    <a href="#planes" data-plan="noche"><img src="img/vucciria.jpg" alt=""><b>Salir de noche</b><span>Copas y Nochevieja</span></a>
+    <a href="#planes" data-plan="fuera"><img src="img/cefalu.jpg" alt=""><b>Salir de Palermo</b><span>Playa, Monreale, Cefalù</span></a>
+    <a href="#planes" data-plan=""><img src="img/canti.jpg" alt=""><b>Todos los planes</b><span>Para mirarlos con calma</span></a>
   </div>
 
   <h2>A mano</h2>
   <div class="puertas">
     <a href="#probar"><img src="img/platos/arancina.jpg" alt=""><b>Qué probar</b><span>Platos con foto, para ir tachando</span></a>
     <a href="#comer"><img src="img/comer.jpg" alt=""><b>Los mejores</b><span>Tres de cada cosa</span></a>
-    <a href="#abre"><img src="img/vucciria.jpg" alt=""><b>¿Qué abre?</b><span>El 31 y el día 1</span></a>
-    <a href="#callejera"><img src="img/platos/pane-panelle.jpg" alt=""><b>Ruta callejera</b><span>Siete paradas desde casa</span></a>
-    <a href="#mapa"><img src="img/canti.jpg" alt=""><b>Qué ver</b><span>Por barrios, con mapa</span></a>
+    <a href="#abre"><img src="img/politeama.jpg" alt=""><b>¿Qué abre?</b><span>El 31 y el día 1</span></a>
+    <a href="#antes"><img src="img/massimo.jpg" alt=""><b>Con reserva</b><span>Lo que no se improvisa</span></a>
+    <a href="#mapa"><img src="img/catedral.jpg" alt=""><b>Por barrios</b><span>Con mapa</span></a>
     <a href="#frases"><img src="img/ballaro.jpg" alt=""><b>Frases</b><span>Para pedir sin señalar</span></a>
   </div>
 </section>
 
-{{DIAS}}
+<section class="etapa-sec" id="planes" data-v="planes" data-t="Planes">
+  <h2>Planes sueltos</h2>
+  <p class="intro">Sin orden ni horario. Tocad uno para ver qué es, y el corazón para guardar los que os apetezcan.</p>
+  <div class="chips sans" id="chipsPlan"><button data-g="">Todos</button><button data-g="mios">Nos apetece <span id="nMios"></span></button><button data-g="comer">Comer</button><button data-g="ver">Ver</button><button data-g="pasear">Pasear</button><button data-g="noche">De noche</button><button data-g="fuera">Fuera de Palermo</button></div>
+  <label class="pl-dia sans">Que se pueda hacer <select id="selDia"><option value="">cualquier día</option><option value="0">el miércoles 30</option><option value="1">el jueves 31</option><option value="2">el viernes 1</option></select></label>
+  <p class="pl-nada" id="plNada" hidden></p>
+  <div class="planes-rej">
+{{PLANES}}  </div>
+</section>
+
+<section class="etapa-sec" id="antes" data-v="planes" data-t="Con reserva">
+  <h2>Con reserva</h2>
+  <p class="intro">Solo si os apetece el plan. El resto se puede improvisar.</p>
+  <div class="antes"><ul>
+{{ANTES}}  </ul></div>
+</section>
+

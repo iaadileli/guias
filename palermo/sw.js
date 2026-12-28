@@ -1,10 +1,11 @@
-const CACHE = 'guias-palermo-v4';
+const CACHE = 'guias-palermo-v5';
 // la lista de ficheros la reescribe generador/recursos-sw.py con lo que hay en img/
 const RECURSOS = [
   './',
   'index.html',
   'manifest.webmanifest',
   'sitios.js',
+  'img/abatellis.jpg',
   'img/ballaro.jpg',
   'img/cala.jpg',
   'img/canti.jpg',
@@ -12,14 +13,15 @@ const RECURSOS = [
   'img/cefalu.jpg',
   'img/comer.jpg',
   'img/cupulas.jpg',
+  'img/eremiti.jpg',
   'img/fraunces.woff2',
   'img/icono-192.png',
   'img/icono-512.png',
-  'img/mapa-dia1.jpg',
-  'img/mapa-dia2.jpg',
-  'img/mapa-dia3.jpg',
   'img/mapa-pmo.jpg',
+  'img/massimo.jpg',
   'img/mondello.jpg',
+  'img/monreale.jpg',
+  'img/orto.jpg',
   'img/palatina.jpg',
   'img/pescado-capo.jpg',
   'img/platos/anelletti.jpg',
@@ -59,7 +61,9 @@ const RECURSOS = [
   'img/politeama.jpg',
   'img/portada-hero.jpg',
   'img/portada.jpg',
+  'img/pupi.jpg',
   'img/vucciria.jpg',
+  'img/zisa.jpg',
 ];
 
 

@@ -227,23 +227,33 @@ await p.evaluate(() => { location.hash = 'ballaro'; }); await p.waitForTimeout(8
 await p.click('#ballaro .ir-comer'); await p.waitForTimeout(120);
 const fz = await p.evaluate(() => ({ h: location.hash, z: document.querySelector('#selZona').value, n: [...document.querySelectorAll('#listaSitios > li')].filter(l => l.offsetHeight).map(l => l.dataset.z) }));
 fz.h === '#sitios' && fz.z === 'ballaro' && fz.n.length && fz.n.every(z => z === 'ballaro') ? bien('«Dónde comer aquí» filtra por el barrio') : mal('filtro por barrio: ' + JSON.stringify(fz));
-await p.evaluate(() => { location.hash = 'dia3'; }); await p.waitForTimeout(120);
-(await p.evaluate(() => document.querySelectorAll('#dia3 .parada').length > 5 && document.querySelector('#dia3').offsetHeight > 0)) ? bien('el día 3 se abre solo') : mal('el día 3 no se abre');
+await p.evaluate(() => { location.hash = 'planes'; }); await p.waitForTimeout(120);
 await p.goBack(); await p.waitForTimeout(120); await p.goBack(); await p.waitForTimeout(120);
 (await p.evaluate(() => document.querySelector('#ballaro').offsetHeight)) ? bien('el botón atrás vuelve a la sección anterior') : mal('el botón atrás no vuelve');
 await p.fill('#buscar', 'cappadonia'); await p.waitForTimeout(150); await p.click('#resultados a'); await p.waitForTimeout(400);
 (await p.evaluate(() => { const n = [...document.querySelectorAll('.nombre')].find(x => /Cappadonia/.test(x.textContent)); const r = n.getBoundingClientRect(); return n.closest('details').open && r.top > 0 && r.bottom < innerHeight; })) ? bien('el buscador salta a la ficha y la abre') : mal('el buscador no lleva a la ficha');
 
 grupo('EL VIAJE, CON EL RELOJ CAMBIADO');
-for (const [h, espera] of [['2026-12-29T10:00', /Es mañana/], ['2026-12-30T09:00', /Lo primero.*Sfincione/s], ['2026-12-31T13:20', /Ahora toca.*Bisso/s], ['2026-12-31T23:50', /Anno che verr/], ['2027-01-01T13:00', /Ai Cascinari/], ['2027-01-02T10:00', /De vuelta/]]) {
+for (const [h, espera] of [['2026-12-28T13:00', /Nochevieja en la plaza.*Vivaticket/s], ['2026-12-28T21:00', /Elegid lo que/], ['2026-12-30T09:00', /miércoles 30.*Planes para hoy/s], ['2026-12-31T13:20', /jueves 31/], ['2027-01-01T13:00', /viernes 1/], ['2027-01-02T10:00', /De vuelta/]]) {
   const q = await nav.newPage({ viewport: { width: 390, height: 844 } });
   await q.goto(URL_BASE + '?hoy=' + h); await q.waitForTimeout(500);
-  const t = await q.evaluate(() => { const s = SITIOS.find(x => /Cascinari/.test(x.n)), m = SITIOS.find(x => /^Mercado del Capo/.test(x.n)); return [document.querySelector('#ahora').textContent, document.querySelector('#tabDias').getAttribute('href'), (abiertoAhora(s) || {}).t, (abiertoAhora(m) || {}).t]; });
-  espera.test(t[0]) ? bien(h + ' → ' + t.join(' | ')) : mal(h + ' → ' + t.join(' | '));
+  const t = await q.evaluate(() => document.querySelector('#ahora').textContent);
+  espera.test(t) ? bien(h + ' → ' + t) : mal(h + ' → ' + t);
+  if (h.startsWith('2027-01-01')) { await q.click('#ahora a'); await q.waitForTimeout(150);
+    const v = await q.evaluate(() => [...document.querySelectorAll('.plan')].filter(x => x.offsetHeight).map(x => x.dataset.d.split(' ')[2]));
+    v.length > 9 && !v.includes('-1') ? bien('«Planes para hoy» quita los que ese día no se pueden (' + v.length + ')') : mal('planes del día 1: ' + v); }
   await q.close();
 }
-await p.evaluate(() => { location.hash = 'inicio'; }); await p.waitForTimeout(100); await p.click('#antes .an-ok');
-(await p.evaluate(() => document.querySelector('#antesCuenta').textContent)).startsWith('1 de') ? bien('«Antes de ir» se tacha') : mal('«Antes de ir» no se tacha');
+grupo('PLANES');
+await p.evaluate(() => { location.hash = 'inicio'; }); await p.waitForTimeout(100); await p.click('#inicio [data-plan="noche"]'); await p.waitForTimeout(150);
+const pn = await p.evaluate(() => ({ h: location.hash, g: [...document.querySelectorAll('.plan')].filter(x => x.offsetHeight).map(x => x.dataset.g) }));
+pn.h === '#planes' && pn.g.length && pn.g.every(g => g.includes('noche')) ? bien('la portada lleva a los planes de ese tipo (' + pn.g.length + ')') : mal('filtro de planes: ' + JSON.stringify(pn));
+await p.click('#pl-copas .pl-ok'); await p.click('#chipsPlan [data-g="mios"]');
+(await p.evaluate(() => [...document.querySelectorAll('.plan')].filter(x => x.offsetHeight).map(x => x.id).join())) === 'pl-copas' ? bien('«Nos apetece» guarda y enseña solo los elegidos') : mal('«Nos apetece» no filtra');
+await p.click('#chipsPlan [data-g=""]');
+const cort = await p.evaluate(() => [...document.querySelectorAll('.pl-t h4, .pl-t small, .pl-t em')].filter(e => e.scrollWidth > e.clientWidth + 1 || e.getBoundingClientRect().right > e.closest('.plan').getBoundingClientRect().right).map(e => e.textContent));
+cort.length ? mal('textos cortados en los planes: ' + cort.join(' | ')) : bien('ningún título de plan sale cortado');
+const horas = await p.evaluate(() => document.querySelectorAll('.parada, [data-dia-fecha]').length); horas ? mal('quedan restos del plan por días') : bien('no queda nada del plan por días');
 
 grupo('CONSOLA');
 errores.length ? mal('errores de JavaScript: ' + [...new Set(errores)].slice(0,4).join(' | '))

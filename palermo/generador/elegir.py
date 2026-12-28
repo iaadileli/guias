@@ -23,6 +23,13 @@ ELEGIDAS = {   # dic-2026, tras mirar las hojas de contacto
  'canti':        ('File:Quattro canti (Palermo) 03.jpg', 'x', 0, 1600),
  'pescado-capo': ('fotos1.json', 'capo', 11, 1600),
  'vucciria':     ('fotos1.json', 'vucciria', 1, 1600),
+ 'monreale': ('File:Monreale - chiostro di Santa Maria La Nuova in Monreale - 2026-09-14 19-22-55 001.jpg', 'x', 0, 1280),
+ 'eremiti': ('File:Palermo Chiesa di San Giovanni degli Eremiti BW 2025-04-29 09-35-41.jpg', 'x', 0, 1280),
+ 'pupi': ('File:Museo internazionale delle marionette Antonio Pasqualino, Sala dell’opera dei pupi (2).jpg', 'x', 0, 1280),
+ 'abatellis': ('File:Palermo - Palazzo Abatellis 2372.jpg', 'x', 0, 1280),
+ 'orto': ('File:Ficus macrophylla (Palermo).JPG', 'x', 0, 1280),
+ 'massimo': ('File:Palermo - Teatro Massimo Vittorio Emanuele.jpg', 'x', 0, 1280),
+ 'zisa': ('File:Castello della Zisa - panoramio.jpg', 'x', 0, 1280),
  'comer':        ('fotos1.json', 'callejera', 10, 1600),
 }
 
