@@ -1,0 +1,20 @@
+# Palermo — cómo está hecha y qué falta
+
+**Estado (28-dic-2026):** publicada en https://iaadileli.github.io/palermo/
+Para Antonio y Álvaro. Sin fechas de viaje: los horarios van de lunes a domingo.
+
+## Montar
+1. `generador/datos-fuente/investigacion/*.json` — datos con fuentes y `verificado`.
+2. `generador/curado.py` — decisiones: quién sale fuera, avisos, podio, imprescindibles, orden de planes.
+3. `.venv/bin/python generador/construir.py` → `montar.py` → `recursos-sw.py`.
+4. `node generador/revisar.mjs`, `node generador/probar-cerca.mjs`, `node generador/capturas.mjs` (y MIRAR las capturas).
+5. Subir el nombre de la caché en `sw.js` en cada publicación.
+
+## Decisiones
+- En la web pone «Via Albergheria», sin el número: es pública.
+- Lo no confirmado lleva ⚠ en su ficha; heladerías cerradas por temporada, también.
+- Horarios de los planes: los de invierno. En verano muchos se alargan.
+
+## Pendiente
+- Si hay fechas: ajustar horarios de temporada, tiempo y avisos (obras del tren hasta el 17-ene-2027, tarifa AMAT hasta el 10-ene-2027).
+- Sin confirmar por teléfono: los locales con ⚠.

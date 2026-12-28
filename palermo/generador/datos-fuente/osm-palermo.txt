@@ -1,0 +1,1331 @@
+{"n": "'A cala", "tipo": "restaurant", "dir": "", "lat": 38.1199859, "lon": 13.3695055, "horas": "", "web": ""}
+{"n": "2 Hearts Bakery", "tipo": "fast_food", "dir": "Via Mariano Stabile 47", "lat": 38.1246058, "lon": 13.3616298, "horas": "", "web": ""}
+{"n": "232", "tipo": "pub", "dir": "", "lat": 38.1222929, "lon": 13.3450824, "horas": "", "web": ""}
+{"n": "400 gradi", "tipo": "restaurant", "dir": "", "lat": 38.141648, "lon": 13.3371014, "horas": "", "web": ""}
+{"n": "6", "tipo": "restaurant", "dir": "Via Piano di Gallo", "lat": 38.2076385, "lon": 13.3273303, "horas": "We-Mo 13:00-15:30, 19:00-23:30", "web": ""}
+{"n": "70° anniversario della \"Strage del pane\"", "tipo": "memorial", "dir": "", "lat": 38.1129228, "lon": 13.36314, "horas": "", "web": ""}
+{"n": "A Casa Mia - Bistro Ecologica", "tipo": "restaurant", "dir": "Piazza Fonderia 12", "lat": 38.1192778, "lon": 13.3659651, "horas": "", "web": ""}
+{"n": "A Maria Conetta Mazzola", "tipo": "memorial", "dir": "", "lat": 38.1100975, "lon": 13.3598673, "horas": "", "web": ""}
+{"n": "A Pietro Bonnano", "tipo": "memorial", "dir": "", "lat": 38.112904, "lon": 13.3553847, "horas": "", "web": ""}
+{"n": "A facci ri miriusi", "tipo": "restaurant", "dir": "Via Turchia", "lat": 38.131297, "lon": 13.3142913, "horas": "", "web": ""}
+{"n": "A merenda con Rollei", "tipo": "cafe", "dir": "Via Re Federico 15", "lat": 38.1223247, "lon": 13.3467153, "horas": "", "web": ""}
+{"n": "A to Casa", "tipo": "bar", "dir": "", "lat": 38.1152118, "lon": 13.3637661, "horas": "", "web": ""}
+{"n": "A'nica", "tipo": "restaurant", "dir": "Via Alloro 135", "lat": 38.1152411, "lon": 13.3672776, "horas": "12:00-15:30,19:00-23:00", "web": "https://www.anicapalermo.it/"}
+{"n": "A. Lo Piano", "tipo": "restaurant", "dir": "", "lat": 38.1011289, "lon": 13.3391244, "horas": "", "web": ""}
+{"n": "A.S.L. 6", "tipo": "public_building", "dir": "", "lat": 38.1255925, "lon": 13.3472911, "horas": "", "web": ""}
+{"n": "AMI sushi", "tipo": "restaurant", "dir": "", "lat": 38.121465, "lon": 13.35939, "horas": "", "web": ""}
+{"n": "Acanto", "tipo": "restaurant", "dir": "Via Torrearsa 10", "lat": 38.1264627, "lon": 13.3558919, "horas": "", "web": "https://www.ristoranteacanto.it/"}
+{"n": "Accademia del Sole", "tipo": "wine", "dir": "", "lat": 38.1221712, "lon": 13.3512411, "horas": "", "web": ""}
+{"n": "Acquedotto romano", "tipo": "attraction", "dir": "", "lat": 38.1172626, "lon": 13.339735, "horas": "", "web": ""}
+{"n": "Ades Design", "tipo": "gift", "dir": "Via Mariano Stabile 146", "lat": 38.1230316, "lon": 13.3581027, "horas": "Mo-Sa 09:30-13:30,16:00-20:00", "web": "https://ades-novelty-store.business.site"}
+{"n": "Aereo Fiat G59 4B", "tipo": "monument", "dir": "", "lat": 38.1050527, "lon": 13.3491518, "horas": "", "web": ""}
+{"n": "Aereo Lockheed F104-S (Starfighter)", "tipo": "monument", "dir": "", "lat": 38.1047368, "lon": 13.3483291, "horas": "", "web": ""}
+{"n": "Ai Bagnoli", "tipo": "bar", "dir": "Piazza Caracciolo 11", "lat": 38.117359, "lon": 13.3635513, "horas": "We-Mo 17:00-01:30; Tu 16:00-01:30", "web": ""}
+{"n": "Ai Bagnoli", "tipo": "bar", "dir": "Piazza Caracciolo 11", "lat": 38.117362, "lon": 13.3635818, "horas": "", "web": ""}
+{"n": "Ai Cassari", "tipo": "restaurant", "dir": "", "lat": 38.1188169, "lon": 13.3666005, "horas": "Sa,Su 12:00-23:30; Mo,Tu,Th,Fr 17:00-23:30; We off", "web": ""}
+{"n": "Ai Vecchietti di Minchiapititto", "tipo": "restaurant", "dir": "Via Paolo Paternostro 28", "lat": 38.1233334, "lon": 13.353904, "horas": "", "web": "http://www.aivecchiettidiminchiapititto.com/"}
+{"n": "Aibottai", "tipo": "restaurant", "dir": "", "lat": 38.1177732, "lon": 13.3667848, "horas": "Mo-Su 16:00-01:30", "web": ""}
+{"n": "Aigiudici", "tipo": "bar", "dir": "", "lat": 38.1152275, "lon": 13.3635798, "horas": "Th-Su 09:00-02:00; Mo-We off", "web": ""}
+{"n": "Aja Mola", "tipo": "restaurant", "dir": "Via Cassari 39", "lat": 38.1184331, "lon": 13.3660516, "horas": "Mo-Su 12:30-15:00,19:00-23:30", "web": "https://ajamolapalermo.it"}
+{"n": "Al Cancelletto Verde, Cancelletto Verde Tipico Siciliano", "tipo": "restaurant", "dir": "Via Riccardo Wagner 14", "lat": 38.1246924, "lon": 13.3579501, "horas": "", "web": ""}
+{"n": "Al Cerino D'Oro", "tipo": "restaurant", "dir": "Corso Calatafimi 240", "lat": 38.1065118, "lon": 13.3391477, "horas": "Tu-Su 19:00-23:45", "web": ""}
+{"n": "Al Chioschetto", "tipo": "cafe", "dir": "", "lat": 38.2031316, "lon": 13.3258428, "horas": "", "web": ""}
+{"n": "Al Corso - Sicily Food & Drink", "tipo": "bar", "dir": "Via Vittorio Emanuele", "lat": 38.1172709, "lon": 13.3651672, "horas": "", "web": ""}
+{"n": "Al Covo dei Beati Paoli", "tipo": "restaurant", "dir": "Piazza Marina 50", "lat": 38.1171434, "lon": 13.369571, "horas": "", "web": ""}
+{"n": "Al Covo del Garraffello", "tipo": "bar", "dir": "Piazza Garraffello", "lat": 38.1179076, "lon": 13.3650965, "horas": "", "web": ""}
+{"n": "Al Covo storico", "tipo": "fast_food", "dir": "", "lat": 38.1169964, "lon": 13.3645009, "horas": "Mo-Su 16:00-02:00", "web": ""}
+{"n": "Al Fondaco del Conte", "tipo": "restaurant", "dir": "Piazza Conte Federico 24", "lat": 38.1122003, "lon": 13.358629, "horas": "", "web": "https://www.alfondacodelconte.it/en/"}
+{"n": "Al Gabbiano", "tipo": "restaurant", "dir": "", "lat": 38.2079876, "lon": 13.3284171, "horas": "", "web": ""}
+{"n": "Al Gallo alla Brace", "tipo": "fast_food", "dir": "Via Giovanni Aurispa 46", "lat": 38.1266633, "lon": 13.3415535, "horas": "", "web": ""}
+{"n": "Al Gelatone di Peppe Cuti", "tipo": "ice_cream", "dir": "Via Autonomia Siciliana 96/98", "lat": 38.1423483, "lon": 13.3545646, "horas": "Mo-Su 11:00-00:00", "web": "https://algelatone.com/"}
+{"n": "Al Magnum", "tipo": "restaurant", "dir": "", "lat": 38.1261183, "lon": 13.3604326, "horas": "", "web": ""}
+{"n": "Al Negretto", "tipo": "cafe", "dir": "Corso Tukory 35", "lat": 38.1100216, "lon": 13.3640852, "horas": "", "web": ""}
+{"n": "Al Panino Divino", "tipo": "fast_food", "dir": "", "lat": 38.1097016, "lon": 13.3294443, "horas": "", "web": ""}
+{"n": "Al Pezzo", "tipo": "fast_food", "dir": "", "lat": 38.1234569, "lon": 13.3573236, "horas": "", "web": ""}
+{"n": "Al Quadrifoglio", "tipo": "restaurant", "dir": "Via Tommaso Natale 11", "lat": 38.173584, "lon": 13.3025788, "horas": "", "web": ""}
+{"n": "Al Quds", "tipo": "restaurant", "dir": "Via Giuseppe Garibaldi 66", "lat": 38.1135087, "lon": 13.3667925, "horas": "", "web": ""}
+{"n": "Al Teknodrome S.n.c. di Beninati Marco & Nonnato Marco", "tipo": "books", "dir": "Via Generale Giuseppe Arimondi 29", "lat": 38.1366708, "lon": 13.3514499, "horas": "Mo-Sa 10:00-13:00,16:30-19:30", "web": "https://www.mangacomicsmarket.it/"}
+{"n": "Al Tenente Guiseppe Mancino Medaglia D'oro", "tipo": "memorial", "dir": "", "lat": 38.1126449, "lon": 13.3552137, "horas": "", "web": ""}
+{"n": "Al Vecchio Ristoro del Corso", "tipo": "restaurant", "dir": "", "lat": 38.1111076, "lon": 13.3684477, "horas": "", "web": ""}
+{"n": "Al Viale Kitchen and Coffee", "tipo": "cafe", "dir": "Via della Libertà 27", "lat": 38.127073, "lon": 13.3544239, "horas": "", "web": ""}
+{"n": "Al chioschetto", "tipo": "fast_food", "dir": "Corso dei Mille 200", "lat": 38.1090947, "lon": 13.3708037, "horas": "", "web": ""}
+{"n": "Al fresco", "tipo": "restaurant", "dir": "", "lat": 38.1124464, "lon": 13.3574607, "horas": "", "web": ""}
+{"n": "Al pane bello", "tipo": "bakery", "dir": "", "lat": 38.1405154, "lon": 13.3622453, "horas": "", "web": ""}
+{"n": "Al solito Porzio", "tipo": "restaurant", "dir": "Via Pignatelli Aragona 35-49", "lat": 38.1210367, "lon": 13.3549178, "horas": "", "web": ""}
+{"n": "Alba", "tipo": "cafe", "dir": "Piazza Don Bosco 7", "lat": 38.1443368, "lon": 13.3459694, "horas": "Tu-Th,Su 18:00-02:00; Fr,Sa 18:00-03:00", "web": "https://www.baralbadonbosco.it/"}
+{"n": "Alba Beach", "tipo": "cafe", "dir": "", "lat": 38.1963215, "lon": 13.3321216, "horas": "", "web": ""}
+{"n": "Albatros", "tipo": "cafe", "dir": "Via Principe di Pantelleria 14", "lat": 38.1595272, "lon": 13.3244728, "horas": "Mo-Su 07:00-20:00", "web": ""}
+{"n": "Albergo delle povere", "tipo": "yes", "dir": "", "lat": 38.1098694, "lon": 13.3456738, "horas": "", "web": ""}
+{"n": "Albicocco Giuseppe", "tipo": "pastry", "dir": "Via Papa Sergio Primo 24", "lat": 38.1500518, "lon": 13.3706315, "horas": "", "web": ""}
+{"n": "Alcolica", "tipo": "restaurant", "dir": "", "lat": 38.1151281, "lon": 13.366678, "horas": "Mo-Th 09:00-01:00, Fr,Sa 09:00-04:00, Su 09:00-01:00", "web": ""}
+{"n": "Alex Bar", "tipo": "cafe", "dir": "", "lat": 38.124109, "lon": 13.3287422, "horas": "", "web": ""}
+{"n": "Alfea;la Taverna dell'Artista", "tipo": "restaurant", "dir": "", "lat": 38.1254973, "lon": 13.3609075, "horas": "", "web": ""}
+{"n": "Aloysio Tüköry", "tipo": "memorial", "dir": "", "lat": 38.1178757, "lon": 13.3691355, "horas": "", "web": ""}
+{"n": "Altri tempi", "tipo": "restaurant", "dir": "Via Sammartino 65", "lat": 38.1256647, "lon": 13.3496338, "horas": "", "web": ""}
+{"n": "Altrove", "tipo": "bar", "dir": "", "lat": 38.11524, "lon": 13.3633936, "horas": "", "web": ""}
+{"n": "Amari", "tipo": "pastry", "dir": "Via Emerico Amari 28", "lat": 38.1265907, "lon": 13.3615607, "horas": "", "web": ""}
+{"n": "Amaro e Duci", "tipo": "cafe", "dir": "Via Cluverio 25", "lat": 38.1215317, "lon": 13.350377, "horas": "", "web": ""}
+{"n": "Amecasa", "tipo": "restaurant", "dir": "", "lat": 38.1286715, "lon": 13.3538508, "horas": "", "web": ""}
+{"n": "American Diner - Route 66", "tipo": "pub", "dir": "Via Francesco Cilea 107", "lat": 38.1378932, "lon": 13.3367768, "horas": "", "web": ""}
+{"n": "Ami sushi", "tipo": "restaurant", "dir": "", "lat": 38.1213276, "lon": 13.3594836, "horas": "", "web": ""}
+{"n": "Amira Trattoria Pizzeria Couscous", "tipo": "restaurant", "dir": "", "lat": 38.1214364, "lon": 13.3499707, "horas": "", "web": ""}
+{"n": "Ammirata", "tipo": "restaurant", "dir": "", "lat": 38.1203735, "lon": 13.3596153, "horas": "", "web": ""}
+{"n": "Angolo del Pane", "tipo": "bakery", "dir": "Via Giovanni Campisi 101", "lat": 38.0997788, "lon": 13.3705762, "horas": "", "web": ""}
+{"n": "Anita's Bar", "tipo": "cafe", "dir": "Via Paolo Balsamo 28", "lat": 38.1101252, "lon": 13.3684415, "horas": "Mo-Sa 06:00-18:00", "web": ""}
+{"n": "Antica Caffetteria Di Maria", "tipo": "pub", "dir": "", "lat": 38.1119162, "lon": 13.3607796, "horas": "", "web": ""}
+{"n": "Antica Focacceria San Francesco", "tipo": "restaurant", "dir": "Via Alessandro Paternostro 58", "lat": 38.1163329, "lon": 13.3661444, "horas": "Mo-Su 11:00-23:00", "web": "https://anticafocacceria.it"}
+{"n": "Antica Gelateria", "tipo": "ice_cream", "dir": "Corso Finocchiaro Aprile 19", "lat": 38.1190223, "lon": 13.3504452, "horas": "06:30-02:00", "web": ""}
+{"n": "Antica Gelateria Ilardo", "tipo": "ice_cream", "dir": "Foro Italico Umberto I 10/11/12", "lat": 38.1170817, "lon": 13.3729885, "horas": "", "web": ""}
+{"n": "Antica Pasticceria Mazzara", "tipo": "cafe", "dir": "", "lat": 38.1217024, "lon": 13.3566041, "horas": "", "web": ""}
+{"n": "Antica Trattoria Pizzeria Enzo", "tipo": "restaurant", "dir": "Via Francesco Maurolico 17", "lat": 38.1096145, "lon": 13.3658255, "horas": "Mo-Sa 12:00-15:00, 19:00-22:30", "web": ""}
+{"n": "Antica friggitoria chiluzzo", "tipo": "fast_food", "dir": "", "lat": 38.1163042, "lon": 13.373051, "horas": "Mo-Sa 08:00-17:00", "web": ""}
+{"n": "Antica pizzeria da Michele", "tipo": "restaurant", "dir": "Via della Libertà 34", "lat": 38.1283516, "lon": 13.3528619, "horas": "", "web": "https://www.damichelepalermo.com/"}
+{"n": "Antico Caffè Spinnato", "tipo": "cafe", "dir": "Piazza Castelnuovo 16", "lat": 38.1238089, "lon": 13.356732, "horas": "", "web": "https://www.spinnato.it"}
+{"n": "Antico Chiosco", "tipo": "bar", "dir": "Piazza Mondello", "lat": 38.2075692, "lon": 13.3261618, "horas": "Mo-Su 05:00-01:00", "web": ""}
+{"n": "Antico Forno del Viale", "tipo": "bakery", "dir": "Viale Maria Santissima Mediatrice 55", "lat": 38.1007437, "lon": 13.3327824, "horas": "24/7", "web": ""}
+{"n": "Antico Vinaio (Bada come la fuma)", "tipo": "fast_food", "dir": "", "lat": 38.1217205, "lon": 13.3566349, "horas": "", "web": ""}
+{"n": "Antico caffè Biondo", "tipo": "cafe", "dir": "Via Roma 252/254", "lat": 38.1173899, "lon": 13.363081, "horas": "", "web": ""}
+{"n": "Antifa Caffetteria Corona", "tipo": "cafe", "dir": "", "lat": 38.1190768, "lon": 13.3649668, "horas": "", "web": ""}
+{"n": "Apud Jatum Panormus", "tipo": "restaurant", "dir": "Via Umberto Giordano 61", "lat": 38.1356487, "lon": 13.3391843, "horas": "", "web": ""}
+{"n": "Arashi", "tipo": "restaurant", "dir": "", "lat": 38.1248385, "lon": 13.3545819, "horas": "", "web": ""}
+{"n": "Archivio Storico Comunale", "tipo": "museum", "dir": "Via Maqueda 157", "lat": 38.113725, "lon": 13.3635427, "horas": "", "web": ""}
+{"n": "Arco Antico", "tipo": "wine", "dir": "Corso Calatafimi 771", "lat": 38.1021685, "lon": 13.3276146, "horas": "", "web": "https://arcoantico.wixsite.com/arcoantico"}
+{"n": "Armonia", "tipo": "restaurant", "dir": "", "lat": 38.1017692, "lon": 13.3983165, "horas": "", "web": ""}
+{"n": "Aromà", "tipo": "pastry", "dir": "Corso Calatafimi 54", "lat": 38.1103635, "lon": 13.3486028, "horas": "", "web": "https://panificio-aroma-palermo.business.site/"}
+{"n": "Arsenale della Real Marina", "tipo": "museum", "dir": "Via dell'Arsenale 142", "lat": 38.1366598, "lon": 13.3672465, "horas": "", "web": "http://www.museodelmarepalermo.it/"}
+{"n": "Arte e Tradizione", "tipo": "restaurant", "dir": "Via Santa Teresa 2", "lat": 38.1155494, "lon": 13.3726859, "horas": "19:00-23:00", "web": "https://www.arteetradizione.it"}
+{"n": "Artebianca", "tipo": "bakery", "dir": "Via Saline 50/52", "lat": 38.1940838, "lon": 13.3272385, "horas": "Mo-Sa 08:00-14:00, 17:00-20:00; Su 08:00-14:00", "web": ""}
+{"n": "Artetika", "tipo": "gallery", "dir": "", "lat": 38.1289709, "lon": 13.3485095, "horas": "", "web": ""}
+{"n": "Asa Macè", "tipo": "bar", "dir": "Piazza Sant'Oliva 9", "lat": 38.1232323, "lon": 13.3538841, "horas": "", "web": ""}
+{"n": "Asia", "tipo": "restaurant", "dir": "", "lat": 38.127346, "lon": 13.3300121, "horas": "", "web": ""}
+{"n": "Assud a Santanaria", "tipo": "restaurant", "dir": "Via del Celso 5", "lat": 38.1167686, "lon": 13.3603059, "horas": "", "web": "https://www.assud.eu/pizzeria-siciliana/"}
+{"n": "A‘ Cuncuma", "tipo": "restaurant", "dir": "Via Judica 23", "lat": 38.1168045, "lon": 13.3561223, "horas": "", "web": ""}
+{"n": "BAKERY CAFE", "tipo": "cafe", "dir": "", "lat": 38.1250147, "lon": 13.3621357, "horas": "", "web": ""}
+{"n": "BD Pasticceria Gelateria Wine Bar", "tipo": "pastry", "dir": "", "lat": 38.145676, "lon": 13.337887, "horas": "", "web": ""}
+{"n": "BIGA Genio e Farina", "tipo": "restaurant", "dir": "Via Maqueda 284-286", "lat": 38.1181079, "lon": 13.3597899, "horas": "Th-Su 11:00-24:00", "web": ""}
+{"n": "Baby Luna", "tipo": "bar", "dir": "", "lat": 38.0899867, "lon": 13.3433361, "horas": "", "web": ""}
+{"n": "Bacio Nero", "tipo": "cafe", "dir": "Piazza Sant'Antonino", "lat": 38.1099677, "lon": 13.3657643, "horas": "24/7", "web": "https://www.bacionero.it"}
+{"n": "Badalamenti Cucina E Bottega", "tipo": "restaurant", "dir": "", "lat": 38.1985938, "lon": 13.3186745, "horas": "", "web": ""}
+{"n": "Bagliori", "tipo": "ice_cream", "dir": "", "lat": 38.1254918, "lon": 13.3562185, "horas": "Mo-Su 12:00-22:00", "web": ""}
+{"n": "Bakery Good", "tipo": "bakery", "dir": "Via Principe di Villafranca 28", "lat": 38.1251846, "lon": 13.3533977, "horas": "", "web": ""}
+{"n": "Ballarak", "tipo": "pub", "dir": "Via Saladino", "lat": 38.1132756, "lon": 13.358999, "horas": "", "web": ""}
+{"n": "Ballarak", "tipo": "pub", "dir": "Via Castrofilippo 20", "lat": 38.1143731, "lon": 13.3688082, "horas": "", "web": ""}
+{"n": "Ballarak", "tipo": "pub", "dir": "", "lat": 38.1176035, "lon": 13.3601452, "horas": "", "web": ""}
+{"n": "Ballarò", "tipo": "marketplace", "dir": "", "lat": 38.1113556, "lon": 13.3615778, "horas": "08:30-12:30,15:30-20:00", "web": ""}
+{"n": "Ballotta", "tipo": "bakery", "dir": "Via Carmelo Onorato", "lat": 38.1079006, "lon": 13.3462842, "horas": "", "web": ""}
+{"n": "Bangla Fast Food", "tipo": "fast_food", "dir": "", "lat": 38.1138819, "lon": 13.3625175, "horas": "", "web": ""}
+{"n": "Bar - Ristorante", "tipo": "cafe", "dir": "Via Perpignano 88", "lat": 38.119199, "lon": 13.337736, "horas": "", "web": ""}
+{"n": "Bar Abbruscato", "tipo": "cafe", "dir": "", "lat": 38.1108561, "lon": 13.3418244, "horas": "", "web": ""}
+{"n": "Bar Accardi", "tipo": "bar", "dir": "Via Gaetano Amoroso 1,3,5", "lat": 38.102859, "lon": 13.350722, "horas": "Tu-Su 06:00-22:00", "web": "https://www.accardipasticceria.com/"}
+{"n": "Bar Al Mosqyto", "tipo": "cafe", "dir": "", "lat": 38.1079669, "lon": 13.3368611, "horas": "", "web": ""}
+{"n": "Bar Albatros", "tipo": "cafe", "dir": "", "lat": 38.1594632, "lon": 13.324572, "horas": "", "web": ""}
+{"n": "Bar Black Silver", "tipo": "cafe", "dir": "", "lat": 38.1228738, "lon": 13.3506067, "horas": "", "web": ""}
+{"n": "Bar Bosco", "tipo": "cafe", "dir": "", "lat": 38.1324209, "lon": 13.3369928, "horas": "", "web": ""}
+{"n": "Bar Bruno", "tipo": "bar", "dir": "", "lat": 38.117147, "lon": 13.3723101, "horas": "", "web": ""}
+{"n": "Bar Bruno", "tipo": "cafe", "dir": "Via San Vincenzo de' Paoli 34", "lat": 38.1525531, "lon": 13.3743599, "horas": "", "web": ""}
+{"n": "Bar Chèri", "tipo": "cafe", "dir": "Via Ignazio Mormino 5", "lat": 38.1755204, "lon": 13.3128875, "horas": "", "web": ""}
+{"n": "Bar Corten", "tipo": "bar", "dir": "", "lat": 38.1435927, "lon": 13.3589201, "horas": "", "web": ""}
+{"n": "Bar Costa", "tipo": "pastry", "dir": "", "lat": 38.13829, "lon": 13.3448955, "horas": "", "web": ""}
+{"n": "Bar D'Alba", "tipo": "cafe", "dir": "", "lat": 38.1146741, "lon": 13.3405574, "horas": "", "web": ""}
+{"n": "Bar Dal Cata", "tipo": "cafe", "dir": "", "lat": 38.125564, "lon": 13.3067775, "horas": "", "web": ""}
+{"n": "Bar Della Bocceria", "tipo": "bar", "dir": "Piazza Caracciolo", "lat": 38.1174015, "lon": 13.3635293, "horas": "", "web": ""}
+{"n": "Bar Dolcemente", "tipo": "cafe", "dir": "", "lat": 38.1249196, "lon": 13.3120416, "horas": "", "web": ""}
+{"n": "Bar Don Bosco", "tipo": "cafe", "dir": "", "lat": 38.1451844, "lon": 13.3468882, "horas": "", "web": ""}
+{"n": "Bar Duomo", "tipo": "cafe", "dir": "Via Simone di Bologna 9", "lat": 38.1141282, "lon": 13.3570083, "horas": "", "web": ""}
+{"n": "Bar Excelsior", "tipo": "cafe", "dir": "Corso Calatafimi", "lat": 38.1072852, "lon": 13.3404053, "horas": "", "web": ""}
+{"n": "Bar Exquisite", "tipo": "cafe", "dir": "Via Gaetano La Loggia 188", "lat": 38.1069106, "lon": 13.3327583, "horas": "", "web": ""}
+{"n": "Bar Galatea", "tipo": "bar", "dir": "Viale Galatea 57", "lat": 38.1985039, "lon": 13.318618, "horas": "", "web": ""}
+{"n": "Bar Golosìta", "tipo": "cafe", "dir": "Via Gino Marinuzzi", "lat": 38.1035754, "lon": 13.3356365, "horas": "", "web": ""}
+{"n": "Bar Igea Lea", "tipo": "cafe", "dir": "Via Belmonte 2g", "lat": 38.1447788, "lon": 13.367886, "horas": "", "web": ""}
+{"n": "Bar Italico", "tipo": "cafe", "dir": "", "lat": 38.1127161, "lon": 13.3778928, "horas": "", "web": ""}
+{"n": "Bar Jasmine", "tipo": "bar", "dir": "Piazza Rivoluzione 12", "lat": 38.1142906, "lon": 13.3664511, "horas": "", "web": ""}
+{"n": "Bar Jeunesse", "tipo": "cafe", "dir": "", "lat": 38.0955201, "lon": 13.3113479, "horas": "", "web": ""}
+{"n": "Bar Liberty", "tipo": "cafe", "dir": "Piazza Bologni", "lat": 38.115091, "lon": 13.3601842, "horas": "", "web": ""}
+{"n": "Bar Lucy (pizzette rustiche)", "tipo": "bar", "dir": "Via Francesco Crispi 256", "lat": 38.1295184, "lon": 13.3606866, "horas": "Mo-Sa 06:00-21:30", "web": ""}
+{"n": "Bar Lux", "tipo": "bar", "dir": "Via Francesco Paolo di Blasi 25", "lat": 38.1396297, "lon": 13.3443923, "horas": "", "web": ""}
+{"n": "Bar Marino", "tipo": "restaurant", "dir": "", "lat": 38.126786, "lon": 13.3613865, "horas": "", "web": ""}
+{"n": "Bar Mario", "tipo": "bar", "dir": "Via Mariano D'Amelio", "lat": 38.1450655, "lon": 13.3525667, "horas": "", "web": ""}
+{"n": "Bar Marocco", "tipo": "bar", "dir": "Via Vittorio Emanuele 494", "lat": 38.1134211, "lon": 13.3560586, "horas": "", "web": ""}
+{"n": "Bar Martorana Giuseppe", "tipo": "cafe", "dir": "Via Principe di Paternò 122", "lat": 38.138072, "lon": 13.3371398, "horas": "Mo-Fr 07:00-19:45; Sa 07:00-20:00", "web": ""}
+{"n": "Bar Massaro", "tipo": "bar", "dir": "Via Roma 182", "lat": 38.1157965, "lon": 13.3638532, "horas": "", "web": ""}
+{"n": "Bar Miragliotti", "tipo": "cafe", "dir": "", "lat": 38.108996, "lon": 13.3402727, "horas": "", "web": ""}
+{"n": "Bar New Crystal", "tipo": "cafe", "dir": "Via Giuseppe Sciuti 160", "lat": 38.1388081, "lon": 13.3390524, "horas": "", "web": ""}
+{"n": "Bar Palazzotto M.", "tipo": "cafe", "dir": "", "lat": 38.1021834, "lon": 13.3277998, "horas": "", "web": ""}
+{"n": "Bar Rialto", "tipo": "restaurant", "dir": "Via Giuseppe Alessi 5", "lat": 38.1400935, "lon": 13.3501616, "horas": "", "web": ""}
+{"n": "Bar Rocca", "tipo": "cafe", "dir": "", "lat": 38.0943566, "lon": 13.3092107, "horas": "", "web": ""}
+{"n": "Bar Romeo", "tipo": "cafe", "dir": "", "lat": 38.1227841, "lon": 13.3094638, "horas": "Mo-Sa 07:00-18:30; Su 07:30-14:00", "web": ""}
+{"n": "Bar Rosanero", "tipo": "cafe", "dir": "", "lat": 38.1257374, "lon": 13.3530141, "horas": "Mo-Su 07:30-20:00", "web": ""}
+{"n": "Bar S. Antonio", "tipo": "cafe", "dir": "Via Oreto", "lat": 38.1097558, "lon": 13.3654459, "horas": "", "web": ""}
+{"n": "Bar Salvador", "tipo": "cafe", "dir": "", "lat": 38.126338, "lon": 13.3425453, "horas": "", "web": ""}
+{"n": "Bar Santa Rosalia", "tipo": "cafe", "dir": "", "lat": 38.1021532, "lon": 13.3520825, "horas": "Mo 14:00-20:30; Tu-Su 08:00-20:30", "web": ""}
+{"n": "Bar Scozzari", "tipo": "cafe", "dir": "", "lat": 38.1283094, "lon": 13.3459531, "horas": "", "web": ""}
+{"n": "Bar Sonia", "tipo": "cafe", "dir": "", "lat": 38.1227764, "lon": 13.3471155, "horas": "", "web": ""}
+{"n": "Bar Splendori", "tipo": "cafe", "dir": "", "lat": 38.1107894, "lon": 13.3395879, "horas": "", "web": ""}
+{"n": "Bar Tabacchi", "tipo": "cafe", "dir": "", "lat": 38.1105527, "lon": 13.3355582, "horas": "", "web": ""}
+{"n": "Bar Tabacchi", "tipo": "cafe", "dir": "", "lat": 38.1291919, "lon": 13.3393934, "horas": "", "web": ""}
+{"n": "Bar Timi", "tipo": "bar", "dir": "Piazza Rivoluzione 27", "lat": 38.1138717, "lon": 13.3663724, "horas": "Mo-We, Fr-Su 09:30-22:00", "web": "http://bartimi.com/"}
+{"n": "Bar Touring", "tipo": "fast_food", "dir": "", "lat": 38.1144907, "lon": 13.3744391, "horas": "Mo-Su,PH 04:00-24:00", "web": ""}
+{"n": "Bar Touring", "tipo": "cafe", "dir": "Via Alcide De Gasperi 237", "lat": 38.1487773, "lon": 13.3317004, "horas": "Mo-Tu 05:00-21:30; We 00:00-24:00; Th-Su 06:00-23:00", "web": ""}
+{"n": "Bar Turistico", "tipo": "bar", "dir": "", "lat": 38.1431506, "lon": 13.3671224, "horas": "", "web": ""}
+{"n": "Bar Vabres", "tipo": "cafe", "dir": "Via Michele Cipolla 83", "lat": 38.1100239, "lon": 13.3713716, "horas": "Mo-Sa 06:30-20:30; Su 07:00-20:30", "web": ""}
+{"n": "Bar Villa Sofia", "tipo": "bar", "dir": "", "lat": 38.1543391, "lon": 13.3378993, "horas": "", "web": ""}
+{"n": "Bar Zodiaco", "tipo": "bar", "dir": "Viale Duca degli Abruzzi 17", "lat": 38.172063, "lon": 13.3273551, "horas": "", "web": ""}
+{"n": "Bar del Corso", "tipo": "cafe", "dir": "Corso Calatafimi", "lat": 38.1068621, "lon": 13.3400005, "horas": "", "web": ""}
+{"n": "Bar del Corso", "tipo": "cafe", "dir": "Via Vittorio Emanuele 199", "lat": 38.1179286, "lon": 13.3668347, "horas": "", "web": ""}
+{"n": "Bar dell` Università", "tipo": "cafe", "dir": "", "lat": 38.1143931, "lon": 13.3619113, "horas": "", "web": ""}
+{"n": "Bar e Caffé Laurana", "tipo": "cafe", "dir": "", "lat": 38.1365709, "lon": 13.3545322, "horas": "", "web": ""}
+{"n": "Bar2Palme Food & Drink", "tipo": "cafe", "dir": "Piazza Due Palme 7", "lat": 38.1190121, "lon": 13.3621625, "horas": "", "web": ""}
+{"n": "Barconi", "tipo": "bar", "dir": "", "lat": 38.1123181, "lon": 13.3594964, "horas": "", "web": ""}
+{"n": "Baretto", "tipo": "cafe", "dir": "Via Costantino Lascaris", "lat": 38.1165648, "lon": 13.3468061, "horas": "", "web": ""}
+{"n": "Barresi Macelleria & Fast-food", "tipo": "fast_food", "dir": "Via Papireto 64", "lat": 38.1169693, "lon": 13.3515071, "horas": "Mo-Sa 09:00-15:30,17:30-23:30; Su 11:30-15:00,18:00-23:30", "web": "https://barresisteakhouse.it/"}
+{"n": "Basile Trattoria-Focacceria del Massimo", "tipo": "restaurant", "dir": "Via Bara All'Olivella 76", "lat": 38.120561, "lon": 13.3586455, "horas": "", "web": ""}
+{"n": "Basquiat Cafè", "tipo": "restaurant", "dir": "Via Sant'Oliva 20", "lat": 38.1219698, "lon": 13.3531969, "horas": "Mo-Fr 13:00-15:00, 18:00-00:00; Su 18:00-00:00", "web": ""}
+{"n": "Be human Experience", "tipo": "museum", "dir": "Via Ludovico Ariosto 2D", "lat": 38.133137, "lon": 13.3422738, "horas": "", "web": ""}
+{"n": "Bebop", "tipo": "restaurant", "dir": "Via Riccardo Wagner 3", "lat": 38.1240364, "lon": 13.3585707, "horas": "Tu-Su 19:00-23:00", "web": "https://bebop-ristorante.business.site/"}
+{"n": "Beckers", "tipo": "pub", "dir": "Via Empedocle Restivo 63", "lat": 38.1472397, "lon": 13.3342911, "horas": "", "web": ""}
+{"n": "Bedda Sicilia", "tipo": "restaurant", "dir": "", "lat": 38.1143701, "lon": 13.3584463, "horas": "", "web": ""}
+{"n": "Belli Freschi - Granite Gelati", "tipo": "restaurant", "dir": "", "lat": 38.1136941, "lon": 13.3619725, "horas": "", "web": ""}
+{"n": "Bernardo Michele", "tipo": "bakery", "dir": "Corso Finocchiaro Aprile 66", "lat": 38.1187103, "lon": 13.3493195, "horas": "", "web": ""}
+{"n": "Bicchierino", "tipo": "pub", "dir": "", "lat": 38.1289528, "lon": 13.3550109, "horas": "", "web": ""}
+{"n": "Biga", "tipo": "fast_food", "dir": "", "lat": 38.1253866, "lon": 13.3579769, "horas": "", "web": ""}
+{"n": "Bigfoot", "tipo": "cafe", "dir": "", "lat": 38.1355932, "lon": 13.3302609, "horas": "", "web": ""}
+{"n": "Bisso bistrot", "tipo": "cafe", "dir": "Via Maqueda 172a", "lat": 38.1157909, "lon": 13.3613145, "horas": "Mo-Th 09:00-22:30; Fr-Su 09:00-23:30", "web": "https://m.facebook.com/Bisso-Bistrot-993350527361506/"}
+{"n": "Bistrot 107", "tipo": "cafe", "dir": "", "lat": 38.1221207, "lon": 13.3609024, "horas": "We-Mo 11:00-23:00", "web": ""}
+{"n": "Bistrot Albicocco", "tipo": "cafe", "dir": "Via Giuseppe Arcoleo 35", "lat": 38.1053426, "lon": 13.333897, "horas": "", "web": ""}
+{"n": "Bistrot Leonardo", "tipo": "cafe", "dir": "Piazza Generale Euclide Turba 72,73", "lat": 38.1005096, "lon": 13.338877, "horas": "", "web": ""}
+{"n": "Bocum", "tipo": "restaurant", "dir": "Via Cassari 6", "lat": 38.1183792, "lon": 13.3663033, "horas": "Tu-Su 09:00-18:00", "web": "https://bocum.it/"}
+{"n": "Bodega Colletti", "tipo": "bar", "dir": "Via Alessandro Paternostro 77", "lat": 38.1166523, "lon": 13.3661101, "horas": "", "web": ""}
+{"n": "Bollicine", "tipo": "restaurant", "dir": "", "lat": 38.1140441, "lon": 13.3666843, "horas": "Tu-Su 17:00-03:00", "web": ""}
+{"n": "Bollicine", "tipo": "restaurant", "dir": "", "lat": 38.1141702, "lon": 13.3663902, "horas": "", "web": ""}
+{"n": "Bonida", "tipo": "bar", "dir": "", "lat": 38.1834677, "lon": 13.3081465, "horas": "", "web": ""}
+{"n": "Bonocore", "tipo": "cafe", "dir": "Piazza Pretoria 2", "lat": 38.1157442, "lon": 13.3621772, "horas": "", "web": ""}
+{"n": "Borgo San Lorenzo", "tipo": "bakery", "dir": "", "lat": 38.161686, "lon": 13.3249755, "horas": "", "web": ""}
+{"n": "Borracho Drink", "tipo": "bar", "dir": "", "lat": 38.1177741, "lon": 13.3649514, "horas": "", "web": ""}
+{"n": "Box Sushi Poke Burger", "tipo": "restaurant", "dir": "", "lat": 38.1042891, "lon": 13.3330013, "horas": "", "web": ""}
+{"n": "Braceria f.lli Adamo", "tipo": "restaurant", "dir": "Via Papa Sergio Primo 53", "lat": 38.1529903, "lon": 13.3707121, "horas": "", "web": ""}
+{"n": "Brama", "tipo": "bar", "dir": "", "lat": 38.1191145, "lon": 13.3646042, "horas": "", "web": ""}
+{"n": "Break", "tipo": "bar", "dir": "", "lat": 38.1158068, "lon": 13.3589018, "horas": "", "web": ""}
+{"n": "Brillo", "tipo": "wine", "dir": "Via Camillo Benso Conte di Cavour 103", "lat": 38.1220323, "lon": 13.3606112, "horas": "Tu-Sa 11:30-24:00; Su 17:00-24:00", "web": "https://www.enotecabrillo.it/"}
+{"n": "Briosa", "tipo": "ice_cream", "dir": "Via Roma 429", "lat": 38.122457, "lon": 13.3606503, "horas": "", "web": ""}
+{"n": "Bruno Ribadi Club", "tipo": "pub", "dir": "", "lat": 38.1234518, "lon": 13.369674, "horas": "", "web": ""}
+{"n": "Buatta Cucina Popolana", "tipo": "restaurant", "dir": "Via Vittorio Emanuele 176", "lat": 38.117103, "lon": 13.365181, "horas": "Tu-Su 12:00-17:00,18:30-23:30", "web": "https://www.buattapalermo.it"}
+{"n": "Bubble & Fruit", "tipo": "cafe", "dir": "", "lat": 38.1366341, "lon": 13.351357, "horas": "", "web": ""}
+{"n": "Buca della salvezza", "tipo": "memorial", "dir": "", "lat": 38.1166269, "lon": 13.3707406, "horas": "", "web": ""}
+{"n": "Burger King", "tipo": "fast_food", "dir": "", "lat": 38.1494963, "lon": 13.3244667, "horas": "", "web": ""}
+{"n": "Burger King", "tipo": "fast_food", "dir": "Via Roma 314", "lat": 38.1196918, "lon": 13.3619247, "horas": "Su-Th 11:30-01:00, Fr 11:30-02:00, Sa 11:30-03:30", "web": ""}
+{"n": "Caddia Condivisione Culinarie", "tipo": "restaurant", "dir": "Via del Monte 5/7", "lat": 38.1168567, "lon": 13.3572776, "horas": "", "web": ""}
+{"n": "Caetano Bucceri", "tipo": "artwork", "dir": "", "lat": 38.1122794, "lon": 13.3550391, "horas": "", "web": ""}
+{"n": "Cafe 88", "tipo": "cafe", "dir": "", "lat": 38.124029, "lon": 13.3579149, "horas": "", "web": ""}
+{"n": "Cafe ristoro nobel", "tipo": "cafe", "dir": "Via Montepellegrino", "lat": 38.140175, "lon": 13.3577455, "horas": "", "web": ""}
+{"n": "Caffe Ganci e Figli", "tipo": "cafe", "dir": "", "lat": 38.1051341, "lon": 13.3318265, "horas": "", "web": ""}
+{"n": "Caffeteria Valdesi", "tipo": "cafe", "dir": "", "lat": 38.1979102, "lon": 13.3303208, "horas": "", "web": ""}
+{"n": "Caffeteria al castello", "tipo": "cafe", "dir": "", "lat": 38.1166658, "lon": 13.3448783, "horas": "", "web": ""}
+{"n": "Caffeteria del Corso", "tipo": "cafe", "dir": "", "lat": 38.1148052, "lon": 13.3594648, "horas": "", "web": ""}
+{"n": "Caffeteria del Corso", "tipo": "bar", "dir": "", "lat": 38.1161609, "lon": 13.3508535, "horas": "", "web": ""}
+{"n": "Caffetteria", "tipo": "cafe", "dir": "Via Palmerino 32", "lat": 38.099641, "lon": 13.3369151, "horas": "", "web": ""}
+{"n": "Caffetteria Bronzo", "tipo": "cafe", "dir": "", "lat": 38.1283966, "lon": 13.3498277, "horas": "", "web": ""}
+{"n": "Caffetteria Ganci - Night & Day", "tipo": "cafe", "dir": "Via Filippo Brunelleschi 66", "lat": 38.1386413, "lon": 13.3135442, "horas": "24/7", "web": "https://gancisicilianfood.it"}
+{"n": "Caffetteria Perlongo", "tipo": "cafe", "dir": "", "lat": 38.1209289, "lon": 13.3484853, "horas": "", "web": ""}
+{"n": "Caffetteria Rizzuto", "tipo": "cafe", "dir": "Via Giovanni Meli 82", "lat": 38.118587, "lon": 13.3633578, "horas": "", "web": ""}
+{"n": "Caffetteria Rosticceria", "tipo": "cafe", "dir": "", "lat": 38.0965295, "lon": 13.3145592, "horas": "", "web": ""}
+{"n": "Caffè 48", "tipo": "cafe", "dir": "Via Roma 48", "lat": 38.1123365, "lon": 13.3655046, "horas": "", "web": ""}
+{"n": "Caffè Borsa", "tipo": "cafe", "dir": "Piazza Borsa 15", "lat": 38.1159023, "lon": 13.3646664, "horas": "", "web": ""}
+{"n": "Caffè Brodway", "tipo": "restaurant", "dir": "Via Isidoro La Lumia 48", "lat": 38.1278483, "lon": 13.3554266, "horas": "", "web": ""}
+{"n": "Caffè centro storico", "tipo": "cafe", "dir": "Via Vittorio Emanuele 134", "lat": 38.1175185, "lon": 13.3661749, "horas": "Mo-Su 06:30-18:00", "web": ""}
+{"n": "Caffè del Kassaro", "tipo": "restaurant", "dir": "Via Vittorio Emanuele 390", "lat": 38.1145516, "lon": 13.3588711, "horas": "Mo-Fr 07:30-15:30; Sa 10:00-15:30", "web": ""}
+{"n": "Caffè del Kàssaro", "tipo": "cafe", "dir": "", "lat": 38.1146108, "lon": 13.358996, "horas": "", "web": ""}
+{"n": "Caffè drink 67", "tipo": "bar", "dir": "", "lat": 38.1283946, "lon": 13.3587354, "horas": "", "web": ""}
+{"n": "Cafè & Cucina Touché", "tipo": "cafe", "dir": "Piazza Castelforte 5", "lat": 38.1890647, "lon": 13.3228127, "horas": "Mo-Sa 06:00-20:00; Su 07:00-15:30", "web": "https://caffetteria-touche.business.site/"}
+{"n": "Cafè Catarí", "tipo": "cafe", "dir": "", "lat": 38.1169221, "lon": 13.3654813, "horas": "", "web": ""}
+{"n": "Cafè Latino", "tipo": "cafe", "dir": "Via Vittorio Emanuele", "lat": 38.1160212, "lon": 13.3624596, "horas": "Mo-Su 07:00-21:00", "web": ""}
+{"n": "Cafè Lucà", "tipo": "cafe", "dir": "Piazza Marina", "lat": 38.1181953, "lon": 13.3678933, "horas": "Mo-Su 06:30-24:00", "web": ""}
+{"n": "Cafè Luxury", "tipo": "cafe", "dir": "Viale Regione Siciliana Nord Ovest", "lat": 38.1316265, "lon": 13.3296615, "horas": "", "web": ""}
+{"n": "Cafè Plaza", "tipo": "cafe", "dir": "", "lat": 38.1222155, "lon": 13.3511581, "horas": "", "web": ""}
+{"n": "Cafè Prestige", "tipo": "cafe", "dir": "Viale Maria Santissima Mediatrice 42", "lat": 38.1007193, "lon": 13.3338086, "horas": "", "web": ""}
+{"n": "Cafè Roma - Bar 71", "tipo": "cafe", "dir": "Via Roma 80", "lat": 38.112967, "lon": 13.365216, "horas": "", "web": ""}
+{"n": "Café Ateneo", "tipo": "cafe", "dir": "Via Dell' Università 2", "lat": 38.1144202, "lon": 13.3621384, "horas": "", "web": ""}
+{"n": "Cagliostro", "tipo": "restaurant", "dir": "Via Vittorio Emanuele 150", "lat": 38.1173898, "lon": 13.3658733, "horas": "Su 12:00-15:00,19:00-23:00; Mo,Tu,Th-Sa 19:00-23:00; We off", "web": "http://www.ledeliziedicagliostro.it"}
+{"n": "Cagliostro", "tipo": "cafe", "dir": "", "lat": 38.1172709, "lon": 13.3655663, "horas": "Su-Fr 07:30-24:00, Sa 08:30-13:00", "web": ""}
+{"n": "Cala Pollo & Co.", "tipo": "restaurant", "dir": "Via della Cala 126", "lat": 38.1200295, "lon": 13.3663519, "horas": "Mo-Su 18:45-01:00", "web": ""}
+{"n": "Calamida", "tipo": "restaurant", "dir": "Via della Cala", "lat": 38.1204509, "lon": 13.3670716, "horas": "", "web": "https://www.calamida.it/"}
+{"n": "Calazione da Tiffany", "tipo": "cafe", "dir": "", "lat": 38.1216012, "lon": 13.356431, "horas": "", "web": ""}
+{"n": "Cald'Ova Carni", "tipo": "butcher", "dir": "Via Ludovico Ariosto 57", "lat": 38.1330351, "lon": 13.3420703, "horas": "", "web": ""}
+{"n": "Caldo e Cotto", "tipo": "fast_food", "dir": "Via Gaetano La Loggia 138a", "lat": 38.107527, "lon": 13.3353317, "horas": "", "web": ""}
+{"n": "Calogero", "tipo": "restaurant", "dir": "", "lat": 38.2070556, "lon": 13.3259568, "horas": "", "web": ""}
+{"n": "Camera dello scirocco", "tipo": "attraction", "dir": "Fondo Micciulla", "lat": 38.1081928, "lon": 13.3246799, "horas": "", "web": ""}
+{"n": "Cannoli & Co.", "tipo": "pastry", "dir": "Via Maqueda 266", "lat": 38.1176559, "lon": 13.3601055, "horas": "", "web": ""}
+{"n": "Canopia", "tipo": "restaurant", "dir": "Via Vittorio Emanuele 198", "lat": 38.116824, "lon": 13.3644628, "horas": "Mo-Su 12:00-24:00", "web": "https://www.canopiapalermo.it/"}
+{"n": "Capatoast", "tipo": "fast_food", "dir": "Via Maqueda 421", "lat": 38.1199512, "lon": 13.3587798, "horas": "", "web": ""}
+{"n": "Capocollo", "tipo": "restaurant", "dir": "Via Maqueda 200", "lat": 38.1163127, "lon": 13.3609454, "horas": "", "web": ""}
+{"n": "Cappadonia", "tipo": "ice_cream", "dir": "", "lat": 38.1228221, "lon": 13.3696597, "horas": "", "web": ""}
+{"n": "Cappadonia Gelati", "tipo": "ice_cream", "dir": "", "lat": 38.1147465, "lon": 13.3589598, "horas": "Su-Th 10:00-23:00, Fr 10:00-24:00, Sa 10:00-24:00", "web": ""}
+{"n": "Cappella Palatina", "tipo": "place_of_worship", "dir": "", "lat": 38.1108745, "lon": 13.3535122, "horas": "", "web": "https://www.cappellapalatinapalermo.it/"}
+{"n": "Cappello Pasticceria", "tipo": "cafe", "dir": "Via Niccolò Garzilli 19", "lat": 38.1247433, "lon": 13.3532772, "horas": "", "web": "https://www.pasticceriacappello.it"}
+{"n": "Capricci e Delizie", "tipo": "bakery", "dir": "Piazza Barbarino Costanzo 28", "lat": 38.1002057, "lon": 13.3353869, "horas": "", "web": ""}
+{"n": "Carlo Cottone", "tipo": "memorial", "dir": "", "lat": 38.1245573, "lon": 13.3552431, "horas": "", "web": ""}
+{"n": "Carlo V", "tipo": "restaurant", "dir": "Piazza Bologni 22", "lat": 38.1148129, "lon": 13.3599466, "horas": "", "web": ""}
+{"n": "Carnezzeria Marchesano", "tipo": "butcher", "dir": "", "lat": 38.122523, "lon": 13.3460253, "horas": "", "web": ""}
+{"n": "Carni - Centro Polli", "tipo": "butcher", "dir": "", "lat": 38.0999695, "lon": 13.3372391, "horas": "", "web": ""}
+{"n": "Carni Doc", "tipo": "butcher", "dir": "Viale Maria Santissima Mediatrice 126/128", "lat": 38.1003094, "lon": 13.3326493, "horas": "Mo-Su 09:00-21:00", "web": ""}
+{"n": "Casa Florio - Palazzina dei Quattro Pizzi", "tipo": "attraction", "dir": "Discesa Tonnara 4/b", "lat": 38.1511135, "lon": 13.3744215, "horas": "", "web": "https://casa-florio.business.site"}
+{"n": "Casa Morra", "tipo": "restaurant", "dir": "Via Ausonia 106", "lat": 38.1500546, "lon": 13.3341049, "horas": "", "web": "https://casamorra.it/"}
+{"n": "Casa Nostra", "tipo": "restaurant", "dir": "", "lat": 38.1192767, "lon": 13.3418113, "horas": "", "web": ""}
+{"n": "Casa Obatala", "tipo": "restaurant", "dir": "Via Alloro 16", "lat": 38.1162666, "lon": 13.369858, "horas": "", "web": ""}
+{"n": "Casa al Reccio", "tipo": "restaurant", "dir": "", "lat": 38.1181141, "lon": 13.3631601, "horas": "", "web": ""}
+{"n": "Casa del Carrettino", "tipo": "gift", "dir": "Via Vittorio Emanuele 358", "lat": 38.1149007, "lon": 13.3597274, "horas": "", "web": ""}
+{"n": "Casa del brodo", "tipo": "restaurant", "dir": "Via Vittorio Emanuele 175", "lat": 38.1171936, "lon": 13.3649853, "horas": "Mo-Sa 12:30-15:00,19:30-22:45; Su off", "web": "https://www.casadelbrodo.it/"}
+{"n": "Casa stagnita", "tipo": "restaurant", "dir": "", "lat": 38.115219, "lon": 13.3630753, "horas": "", "web": ""}
+{"n": "Casanova", "tipo": "restaurant", "dir": "", "lat": 38.1160064, "lon": 13.3558098, "horas": "", "web": ""}
+{"n": "Castagnetta", "tipo": "ice_cream", "dir": "Viale Maria Santissima Mediatrice 58", "lat": 38.1004833, "lon": 13.3337071, "horas": "", "web": ""}
+{"n": "Castello a Mare", "tipo": "castle", "dir": "", "lat": 38.122045, "lon": 13.3669724, "horas": "", "web": ""}
+{"n": "Castello a Mare", "tipo": "archaeological_site", "dir": "", "lat": 38.1224389, "lon": 13.3675464, "horas": "", "web": ""}
+{"n": "Castello della Cuba (Cuba sottana)", "tipo": "castle", "dir": "", "lat": 38.1075792, "lon": 13.3426138, "horas": "", "web": ""}
+{"n": "Castello della Zisa", "tipo": "castle", "dir": "Piazza Zisa", "lat": 38.1167741, "lon": 13.3410551, "horas": "Mo-Sa 09:00-18:30; Su 09:00-13:00", "web": ""}
+{"n": "Castelluzzo", "tipo": "bakery", "dir": "", "lat": 38.0938737, "lon": 13.3191003, "horas": "", "web": ""}
+{"n": "Castigamatti", "tipo": "bar", "dir": "Piazza Aragona 5,6", "lat": 38.1151423, "lon": 13.3662175, "horas": "Tu-Th 09:00-01:00; Fr 09:00-02:00; Sa 11:00-02:00; Su 11:00-01:00", "web": ""}
+{"n": "Castiglione", "tipo": "cafe", "dir": "", "lat": 38.1096273, "lon": 13.3640058, "horas": "", "web": ""}
+{"n": "Catacombe dei Cappuccini", "tipo": "attraction", "dir": "", "lat": 38.1118283, "lon": 13.3392446, "horas": "Mo-Su 09:00-16:30", "web": "https://www.catacombefraticappuccini.com"}
+{"n": "Catacombe di Porta d'Ossuna", "tipo": "archaeological_site", "dir": "Corso Alberto Amedeo 110", "lat": 38.1160773, "lon": 13.3509232, "horas": "Su 10:00-13:00,15:00-18:00", "web": "http://www.archeofficina.com/la-catacomba-di-porta-dossuna-a-palermo/"}
+{"n": "Caterina", "tipo": "restaurant", "dir": "", "lat": 38.1176801, "lon": 13.3674591, "horas": "", "web": ""}
+{"n": "Cattedrale di Palermo", "tipo": "place_of_worship", "dir": "Via Vittorio Emanuele", "lat": 38.1143158, "lon": 13.356033, "horas": "Mo-Su 09:00-17:30", "web": "https://www.cattedrale.palermo.it/"}
+{"n": "Cavallaro Arte", "tipo": "craft", "dir": "Via Gregorio Ugdulena 26", "lat": 38.1404566, "lon": 13.3466719, "horas": "Mo-Fr 08:30-13:00,16:00-19:30; Sa 09:00-13:00", "web": ""}
+{"n": "Cave di tufo e resti di costruzione", "tipo": "archaeological_site", "dir": "", "lat": 38.1060423, "lon": 13.3472274, "horas": "", "web": ""}
+{"n": "Cavour", "tipo": "cafe", "dir": "", "lat": 38.1213472, "lon": 13.3588973, "horas": "", "web": ""}
+{"n": "Central Bar", "tipo": "bar", "dir": "Via Giuseppe Pitrè 102", "lat": 38.1104072, "lon": 13.328952, "horas": "", "web": ""}
+{"n": "Central5", "tipo": "restaurant", "dir": "", "lat": 38.1090792, "lon": 13.3666987, "horas": "", "web": ""}
+{"n": "Centro Carne (dal 1949)", "tipo": "butcher", "dir": "Viale Strasburgo 50", "lat": 38.1505208, "lon": 13.331853, "horas": "", "web": ""}
+{"n": "Centro Ippico Chirone", "tipo": "restaurant", "dir": "Via Chirone", "lat": 38.1912859, "lon": 13.3114228, "horas": "", "web": "https://www.google.it/maps/@38.190992,13.311432,3a,75y,120.83h,91.47t/data=!3m5!1e1!3m3!1s1qcRrykGcRgAAAQfCQu5hw!2e0!3e2"}
+{"n": "Ceramiche artistiche pacon di Alessandro Consiglio", "tipo": "pottery", "dir": "Via Vittorio Emanuele 498", "lat": 38.1133942, "lon": 13.3559913, "horas": "", "web": ""}
+{"n": "Cha", "tipo": "bar", "dir": "Via Velasquez 28,30", "lat": 38.1222833, "lon": 13.3541156, "horas": "Tu-Th 17:00-01:30; Fr 17:00-03:00; Sa 16:00-03:00; Su 16:00-01:30", "web": ""}
+{"n": "Chantilly", "tipo": "pastry", "dir": "", "lat": 38.1492586, "lon": 13.3326397, "horas": "", "web": ""}
+{"n": "Che Vucciria", "tipo": "fast_food", "dir": "", "lat": 38.1168228, "lon": 13.3640612, "horas": "Mo-Th 07:30-00:30, Fr 07:30-03:00, Sa,Su 08:00-00:30", "web": ""}
+{"n": "Chiasso Bar", "tipo": "bar", "dir": "", "lat": 38.1154235, "lon": 13.3646754, "horas": "", "web": ""}
+{"n": "Chick 'n'rock", "tipo": "fast_food", "dir": "Piazza Mondello", "lat": 38.2078583, "lon": 13.3265006, "horas": "24/7", "web": ""}
+{"n": "Chiesa di San Cataldo", "tipo": "place_of_worship", "dir": "", "lat": 38.1147522, "lon": 13.3624703, "horas": "", "web": ""}
+{"n": "Chiesa di San Giovanni degli Eremiti", "tipo": "place_of_worship", "dir": "", "lat": 38.1095736, "lon": 13.3546904, "horas": "", "web": ""}
+{"n": "Chiosco", "tipo": "restaurant", "dir": "Via della Libertà 36", "lat": 38.1287677, "lon": 13.3525638, "horas": "", "web": ""}
+{"n": "Chipsweet", "tipo": "fast_food", "dir": "", "lat": 38.1181346, "lon": 13.3599634, "horas": "", "web": ""}
+{"n": "Choko", "tipo": "bar", "dir": "", "lat": 38.1170688, "lon": 13.3602231, "horas": "", "web": ""}
+{"n": "Chupitos", "tipo": "bar", "dir": "Via Candelai 96", "lat": 38.1165028, "lon": 13.3582333, "horas": "Tu-Su 20:00-03:00", "web": ""}
+{"n": "CiCala", "tipo": "restaurant", "dir": "Via Sant'Alessandro 29", "lat": 38.1208979, "lon": 13.3645598, "horas": "Mo-Th 19:00-01:00; Fr,Sa 19:00-02:00; Su 12:30-01:00", "web": ""}
+{"n": "Ciccio Passami l'Olio", "tipo": "restaurant", "dir": "Via Castrofilippo 4", "lat": 38.1141735, "lon": 13.3689709, "horas": "", "web": "https://www.cicciopassamilolio.it/"}
+{"n": "Ciccio a Vacca", "tipo": "bakery", "dir": "", "lat": 38.1135404, "lon": 13.3435727, "horas": "", "web": ""}
+{"n": "Ciccio in pentola", "tipo": "restaurant", "dir": "", "lat": 38.1145919, "lon": 13.3711344, "horas": "", "web": ""}
+{"n": "Ciccio's", "tipo": "fast_food", "dir": "", "lat": 38.1892676, "lon": 13.3178177, "horas": "", "web": ""}
+{"n": "Ciccio's Burger", "tipo": "fast_food", "dir": "Viale del Fante 50", "lat": 38.1480231, "lon": 13.3431495, "horas": "Mo-Su 11:30-23:00", "web": "https://cicciosburger.it"}
+{"n": "Ciccio's Burger", "tipo": "fast_food", "dir": "Via Isidoro La Lumia 73", "lat": 38.1290323, "lon": 13.3549862, "horas": "Mo-Su 11:30-15:00,18:30-23:00", "web": "https://cicciosburger.it"}
+{"n": "Ciccio's Burger", "tipo": "fast_food", "dir": "Via Giorgio Boris Giuliano 4", "lat": 38.1402664, "lon": 13.3416875, "horas": "Tu-Su 11:30-15:00,18:30-23:00", "web": "https://cicciosburger.it"}
+{"n": "Cin Cin Bar", "tipo": "cafe", "dir": "Via Montepellegrino 57a", "lat": 38.1370167, "lon": 13.3587076, "horas": "Mo-Sa 09:00-20:00", "web": ""}
+{"n": "Cioccolateria Lorenzo", "tipo": "cafe", "dir": "", "lat": 38.116734, "lon": 13.3702553, "horas": "", "web": ""}
+{"n": "Cippo intenerario", "tipo": "monument", "dir": "", "lat": 38.1113428, "lon": 13.3512987, "horas": "", "web": ""}
+{"n": "Ciros", "tipo": "cafe", "dir": "", "lat": 38.1327273, "lon": 13.345175, "horas": "", "web": ""}
+{"n": "Citysea", "tipo": "restaurant", "dir": "", "lat": 38.124173, "lon": 13.369249, "horas": "", "web": ""}
+{"n": "Ciurma", "tipo": "restaurant", "dir": "", "lat": 38.123086, "lon": 13.370198, "horas": "", "web": ""}
+{"n": "Ciwara", "tipo": "restaurant", "dir": "Piazza Caracciolo 12,13", "lat": 38.1172968, "lon": 13.3635773, "horas": "Mo-Su 09:00-22:00", "web": ""}
+{"n": "Claudio", "tipo": "seafood", "dir": "", "lat": 38.111091, "lon": 13.3685004, "horas": "", "web": ""}
+{"n": "Cobra", "tipo": "bar", "dir": "Viale Regione Siciliana Nord Ovest", "lat": 38.1201219, "lon": 13.3291888, "horas": "", "web": ""}
+{"n": "Coco Bar", "tipo": "cafe", "dir": "", "lat": 38.1097754, "lon": 13.3294354, "horas": "", "web": ""}
+{"n": "Cofea", "tipo": "cafe", "dir": "", "lat": 38.1226159, "lon": 13.3558931, "horas": "", "web": ""}
+{"n": "Coffee & Chocolate", "tipo": "cafe", "dir": "", "lat": 38.1235907, "lon": 13.3568313, "horas": "", "web": ""}
+{"n": "Coffee Time", "tipo": "cafe", "dir": "", "lat": 38.1232441, "lon": 13.3499251, "horas": "", "web": ""}
+{"n": "Coffiamo", "tipo": "cafe", "dir": "Piazza delle Stigmate 7", "lat": 38.1184048, "lon": 13.3569354, "horas": "", "web": ""}
+{"n": "Colletti", "tipo": "bar", "dir": "", "lat": 38.1166657, "lon": 13.3659523, "horas": "", "web": ""}
+{"n": "Collezione di strumenti storici di Chimica", "tipo": "museum", "dir": "viale delle Scienze", "lat": 38.09914, "lon": 13.3438639, "horas": "\"su appuntamento\"", "web": "http://musei.unipa.it/chimica.html"}
+{"n": "Collezione pupi Giacomo Cuticchio Senior - Palazzo Branciforte, Palermo", "tipo": "gallery", "dir": "", "lat": 38.1213065, "lon": 13.3623494, "horas": "", "web": "https://www.palazzobranciforte.it/percorso-espositivo/"}
+{"n": "Compro Fumetti Shop", "tipo": "books", "dir": "Corso Tukory 25", "lat": 38.1077623, "lon": 13.3557139, "horas": "Tu-Sa 16:30-19:30; Mo,Su,PH closed", "web": "https://www.facebook.com/comprofumetti.it/"}
+{"n": "Conara di Monaco", "tipo": "bar", "dir": "", "lat": 38.1210187, "lon": 13.3582839, "horas": "", "web": ""}
+{"n": "Conara di Monaco", "tipo": "cafe", "dir": "", "lat": 38.1212095, "lon": 13.3559313, "horas": "", "web": ""}
+{"n": "Concetta", "tipo": "cafe", "dir": "Via Vittorio Emanuele 446", "lat": 38.1140026, "lon": 13.3575007, "horas": "Mo-Sa 07:00-16:30", "web": ""}
+{"n": "Convivio - Restaurant & Cocktail Bar", "tipo": "restaurant", "dir": "Via Giuseppe La Farina 19A", "lat": 38.1282047, "lon": 13.3475875, "horas": "Mo off; Tu-Th 18:00-24:00; Fr-Su 18:00-01:00", "web": "https://conviviopalermo.it/"}
+{"n": "Coquette", "tipo": "restaurant", "dir": "Via Alloro 20-22", "lat": 38.1162064, "lon": 13.3697145, "horas": "Su 11:30-01:30, Mo,We,Th 17:00-01:00, Fr,Sa 17:00-02:00; Tu off", "web": ""}
+{"n": "Cornetto & Caffè", "tipo": "cafe", "dir": "Viale dell'Olimpo 24", "lat": 38.1883728, "lon": 13.3156045, "horas": "", "web": ""}
+{"n": "Corona Trattoria", "tipo": "restaurant", "dir": "Via Guglielmo Marconi 9", "lat": 38.1257185, "lon": 13.3501616, "horas": "", "web": "https://www.coronatrattoria.com"}
+{"n": "Corten Bistrot", "tipo": "bar", "dir": "Via Vincenzo Cantavespri 9/11/13", "lat": 38.1142496, "lon": 13.3660429, "horas": "", "web": ""}
+{"n": "Costa", "tipo": "cafe", "dir": "Via Maqueda 174", "lat": 38.1158462, "lon": 13.3612672, "horas": "Mo-Sa 10:00-24:00", "web": "https://pasticceriacosta.com/"}
+{"n": "Costa", "tipo": "cafe", "dir": "Via Gabriele D'Annunzio 15", "lat": 38.1383229, "lon": 13.3449793, "horas": "", "web": "https://pasticceriacosta.com/"}
+{"n": "Costa", "tipo": "pastry", "dir": "", "lat": 38.1235384, "lon": 13.3696154, "horas": "", "web": ""}
+{"n": "Cotto a Legna", "tipo": "restaurant", "dir": "Via Giuseppe Sciuti 104", "lat": 38.1362188, "lon": 13.3406427, "horas": "", "web": ""}
+{"n": "Cotto e Bollito", "tipo": "restaurant", "dir": "Via Giovanni Grasso 3/5", "lat": 38.1108901, "lon": 13.3620216, "horas": "", "web": ""}
+{"n": "Crash Drink", "tipo": "bar", "dir": "Piazza Teatro Santa Cecilia 3", "lat": 38.1144581, "lon": 13.3651003, "horas": "", "web": ""}
+{"n": "Crash Eat", "tipo": "restaurant", "dir": "Piazza Teatro Santa Cecilia 5", "lat": 38.1144302, "lon": 13.3651548, "horas": "Mo, We-Su 16:00-03:00", "web": ""}
+{"n": "Crazy Kebab", "tipo": "fast_food", "dir": "", "lat": 38.14427, "lon": 13.3460004, "horas": "", "web": ""}
+{"n": "Cremoso", "tipo": "bar", "dir": "", "lat": 38.1360251, "lon": 13.3514283, "horas": "", "web": ""}
+{"n": "Crystal and...", "tipo": "gift", "dir": "", "lat": 38.1231318, "lon": 13.3601877, "horas": "", "web": ""}
+{"n": "CuFu", "tipo": "bar", "dir": "", "lat": 38.1172868, "lon": 13.3678331, "horas": "", "web": ""}
+{"n": "Cubana Café", "tipo": "cafe", "dir": "Viale Strasburgo 274", "lat": 38.1548657, "lon": 13.3280043, "horas": "", "web": ""}
+{"n": "Cuccutiunci Officina Della Birra", "tipo": "pub", "dir": "", "lat": 38.1165065, "lon": 13.364304, "horas": "", "web": ""}
+{"n": "Cucineria", "tipo": "fast_food", "dir": "Via Venti Settembre", "lat": 38.1258977, "lon": 13.3532257, "horas": "", "web": ""}
+{"n": "Cucini", "tipo": "cafe", "dir": "Via Emanuele Notarbartolo 7b", "lat": 38.1334469, "lon": 13.3481185, "horas": "", "web": ""}
+{"n": "Curtigghiu", "tipo": "restaurant", "dir": "", "lat": 38.1185299, "lon": 13.3597019, "horas": "", "web": ""}
+{"n": "D'Orleans", "tipo": "restaurant", "dir": "", "lat": 38.11001, "lon": 13.3535888, "horas": "", "web": ""}
+{"n": "D'Orleans", "tipo": "ice_cream", "dir": "", "lat": 38.1100021, "lon": 13.3536002, "horas": "", "web": ""}
+{"n": "D2 Daniels", "tipo": "restaurant", "dir": "Piazza Mondello 18", "lat": 38.2078168, "lon": 13.3263764, "horas": "Mo-Su 10:00-23:00", "web": "https://d2daniels.it/"}
+{"n": "Da Arianna", "tipo": "fast_food", "dir": "Via Porta Carini", "lat": 38.1185428, "lon": 13.3542022, "horas": "", "web": ""}
+{"n": "Da Carlo", "tipo": "ice_cream", "dir": "Corso dei Mille 72", "lat": 38.111045, "lon": 13.3689618, "horas": "", "web": "https://www.gelateriadacarlo.it/"}
+{"n": "Da Davide Friggitoria", "tipo": "fast_food", "dir": "", "lat": 38.1537865, "lon": 13.3371762, "horas": "", "web": ""}
+{"n": "Da Diego", "tipo": "restaurant", "dir": "Via Enrico Albanese 104a", "lat": 38.1295534, "lon": 13.3539725, "horas": "", "web": ""}
+{"n": "Da Giorgio", "tipo": "restaurant", "dir": "Via Volturno 46", "lat": 38.1194996, "lon": 13.3546137, "horas": "", "web": ""}
+{"n": "Da Mimi", "tipo": "fast_food", "dir": "", "lat": 38.1162082, "lon": 13.35261, "horas": "", "web": ""}
+{"n": "Dadalia Pizzeria", "tipo": "restaurant", "dir": "Discesa Maccheronai 20", "lat": 38.1179514, "lon": 13.3630787, "horas": "", "web": ""}
+{"n": "Dal Patione", "tipo": "restaurant", "dir": "Piazza Tonnara 8", "lat": 38.1514015, "lon": 13.3737682, "horas": "", "web": ""}
+{"n": "Dal Penellaro Matto", "tipo": "fast_food", "dir": "Via Pannieri", "lat": 38.1172051, "lon": 13.363803, "horas": "", "web": ""}
+{"n": "Dal pompiere restorante", "tipo": "cafe", "dir": "Via Bara All'Olivella 107", "lat": 38.1206236, "lon": 13.3589461, "horas": "", "web": ""}
+{"n": "Dami", "tipo": "cafe", "dir": "", "lat": 38.1201732, "lon": 13.358625, "horas": "", "web": ""}
+{"n": "Dammusi", "tipo": "yes", "dir": "", "lat": 38.1167346, "lon": 13.3416249, "horas": "", "web": ""}
+{"n": "Danna", "tipo": "pub", "dir": "Via Generale Vincenzo Streva 18", "lat": 38.1382569, "lon": 13.3507921, "horas": "Mo-Sa 07:00-23:00; Su 08:00-23:00", "web": ""}
+{"n": "Dante cafè", "tipo": "cafe", "dir": "Via Dante 41", "lat": 38.1241938, "lon": 13.3521457, "horas": "", "web": ""}
+{"n": "De Caro Torrefazione", "tipo": "cafe", "dir": "", "lat": 38.1421883, "lon": 13.3473731, "horas": "", "web": ""}
+{"n": "De Luca", "tipo": "cafe", "dir": "", "lat": 38.0944758, "lon": 13.3087104, "horas": "", "web": ""}
+{"n": "Dejavu", "tipo": "pub", "dir": "", "lat": 38.1502193, "lon": 13.3320477, "horas": "", "web": ""}
+{"n": "Delizie del grano", "tipo": "bakery", "dir": "Via Gaetano La Loggia 196", "lat": 38.1068675, "lon": 13.3325342, "horas": "", "web": ""}
+{"n": "Delizie del pane", "tipo": "bakery", "dir": "Via Palmerino 16", "lat": 38.1001761, "lon": 13.3374317, "horas": "", "web": ""}
+{"n": "Di Maio", "tipo": "bakery", "dir": "", "lat": 38.1222228, "lon": 13.3331881, "horas": "", "web": ""}
+{"n": "Di Martino", "tipo": "cafe", "dir": "", "lat": 38.1272151, "lon": 13.3547878, "horas": "", "web": ""}
+{"n": "Di bella", "tipo": "bakery", "dir": "Via I. Silvestri", "lat": 38.1267251, "lon": 13.3211413, "horas": "", "web": ""}
+{"n": "Dimas", "tipo": "restaurant", "dir": "Via Emerico Amari", "lat": 38.1254583, "lon": 13.3587113, "horas": "", "web": ""}
+{"n": "Dimore patrizie di età romana", "tipo": "ruins", "dir": "", "lat": 38.1122679, "lon": 13.3556043, "horas": "", "web": ""}
+{"n": "Dolce & Salato", "tipo": "cafe", "dir": "Via Luigi Vanvitelli 99", "lat": 38.1444109, "lon": 13.3154317, "horas": "", "web": ""}
+{"n": "Dolce & Tabacco", "tipo": "bar", "dir": "Via Dante 180", "lat": 38.1226391, "lon": 13.3465585, "horas": "", "web": ""}
+{"n": "Dolce Capo", "tipo": "ice_cream", "dir": "", "lat": 38.1166268, "lon": 13.3582508, "horas": "", "web": ""}
+{"n": "Dolce in ...", "tipo": "cafe", "dir": "", "lat": 38.1239975, "lon": 13.3486157, "horas": "", "web": ""}
+{"n": "Dolci Tentazioni", "tipo": "bakery", "dir": "Via Giovanni Argento 49", "lat": 38.1055534, "lon": 13.3547231, "horas": "", "web": ""}
+{"n": "Dolci da Forno", "tipo": "bakery", "dir": "", "lat": 38.1466168, "lon": 13.3381086, "horas": "", "web": ""}
+{"n": "Dolci sapori", "tipo": "bakery", "dir": "Viale Emilia 76", "lat": 38.1474179, "lon": 13.3401287, "horas": "Mo-Fr 07:00-20:30; Sa 07:00-13:30, 16:00-20:30", "web": ""}
+{"n": "Dolcissimo", "tipo": "bar", "dir": "Via Giuseppe Pitrè 138", "lat": 38.1104352, "lon": 13.3272574, "horas": "", "web": ""}
+{"n": "Dominga's Bakery", "tipo": "bakery", "dir": "Via Conte Federico 198B", "lat": 38.0907785, "lon": 13.3927524, "horas": "Mo-Su 07:00-23:00", "web": ""}
+{"n": "Domìa Ristorante", "tipo": "restaurant", "dir": "Viale Vulcano 4", "lat": 38.1973886, "lon": 13.3250429, "horas": "Mo-Fr 08:00-10:30, 19:00-22:30; Sa 08:00-10:00, 12:30-14:30, 19:00-22:30; Su 08:00-10:30, 12:30-15:00", "web": "http://domiahotel.it"}
+{"n": "Don Chisciotte", "tipo": "bar", "dir": "", "lat": 38.1167707, "lon": 13.3594333, "horas": "", "web": ""}
+{"n": "Don Ciccio", "tipo": "ice_cream", "dir": "Via San Vincenzo de' Paoli 20", "lat": 38.1525359, "lon": 13.3740257, "horas": "", "web": ""}
+{"n": "Don Gelato", "tipo": "ice_cream", "dir": "Via Maqueda 298", "lat": 38.118514, "lon": 13.359473, "horas": "", "web": ""}
+{"n": "Don Gelato", "tipo": "ice_cream", "dir": "", "lat": 38.1141419, "lon": 13.3578652, "horas": "", "web": ""}
+{"n": "Don Gelato", "tipo": "ice_cream", "dir": "Piazza Niscemi 22", "lat": 38.1637774, "lon": 13.3314548, "horas": "", "web": ""}
+{"n": "Donnafranca", "tipo": "cafe", "dir": "Via Maqueda 292", "lat": 38.1183262, "lon": 13.3596229, "horas": "", "web": ""}
+{"n": "Dress bar", "tipo": "cafe", "dir": "", "lat": 38.1216771, "lon": 13.3546858, "horas": "", "web": ""}
+{"n": "Drunks", "tipo": "bar", "dir": "Piazza Sant'Anna 11", "lat": 38.1147289, "lon": 13.3650293, "horas": "Tu-Su 18:00-02:30", "web": ""}
+{"n": "Drunks Panini", "tipo": "fast_food", "dir": "", "lat": 38.1147936, "lon": 13.3650316, "horas": "Su 12:30-02:00, Mo-Sa 19:00-03:00; Mo off", "web": ""}
+{"n": "Duetto", "tipo": "restaurant", "dir": "Viale Regione Siciliana Sud Est", "lat": 38.0979197, "lon": 13.3344865, "horas": "", "web": ""}
+{"n": "Dumbo", "tipo": "restaurant", "dir": "Via Giovanni Argento 24", "lat": 38.106385, "lon": 13.354328, "horas": "", "web": ""}
+{"n": "Duomi Sushi", "tipo": "restaurant", "dir": "Via Libertà", "lat": 38.1414014, "lon": 13.3448264, "horas": "", "web": ""}
+{"n": "Duomi Sushi", "tipo": "restaurant", "dir": "", "lat": 38.1415694, "lon": 13.3449075, "horas": "", "web": ""}
+{"n": "Ecologica", "tipo": "restaurant", "dir": "Via dei Chiavettieri 38", "lat": 38.1180394, "lon": 13.366084, "horas": "Mo-Su 09:00-15:00", "web": "https://www.ecologica-palermo.it/en/"}
+{"n": "Ecomuseo Mare Memoria Viva", "tipo": "museum", "dir": "Via Messina Marine 14", "lat": 38.1090859, "lon": 13.3805623, "horas": "Tu-Fr 09:00-18:30; Sa 09:00-14:00", "web": "https://www.marememoriaviva.it/"}
+{"n": "Ego", "tipo": "restaurant", "dir": "Via Bara All'Olivella", "lat": 38.1207916, "lon": 13.3599519, "horas": "", "web": ""}
+{"n": "El Habib", "tipo": "pottery", "dir": "", "lat": 38.1120325, "lon": 13.3676165, "horas": "", "web": ""}
+{"n": "El Pepita Pub", "tipo": "restaurant", "dir": "", "lat": 38.1201512, "lon": 13.3600375, "horas": "", "web": ""}
+{"n": "Elen Fast Food", "tipo": "fast_food", "dir": "", "lat": 38.1108696, "lon": 13.3691042, "horas": "", "web": ""}
+{"n": "Elvy's Neapolitan Pizza", "tipo": "restaurant", "dir": "", "lat": 38.112162, "lon": 13.3524198, "horas": "", "web": ""}
+{"n": "Enomis", "tipo": "restaurant", "dir": "Via Vittorio Emanuele 413", "lat": 38.1146654, "lon": 13.3587298, "horas": "", "web": ""}
+{"n": "Enosteria Sicula", "tipo": "restaurant", "dir": "Via Torrearsa 3", "lat": 38.1267006, "lon": 13.3559192, "horas": "", "web": ""}
+{"n": "Enoteca Buonivini", "tipo": "wine", "dir": "", "lat": 38.1242351, "lon": 13.3532287, "horas": "", "web": ""}
+{"n": "Enoteca Tuttibrilli", "tipo": "restaurant", "dir": "Via Principe di Villafranca 54", "lat": 38.1277491, "lon": 13.3502088, "horas": "Tu-Su 12:30-14:30,18:00-01:00", "web": "https://www.tuttibrilli.com/"}
+{"n": "Enotequa", "tipo": "bar", "dir": "Via Maqueda 274", "lat": 38.117743, "lon": 13.3600343, "horas": "", "web": ""}
+{"n": "Enrico Albanese", "tipo": "memorial", "dir": "", "lat": 38.1179216, "lon": 13.3691906, "horas": "", "web": ""}
+{"n": "Esedra dal 1984", "tipo": "pastry", "dir": "Via Don Orione 103-105", "lat": 38.1401807, "lon": 13.3623317, "horas": "", "web": "https://esedra1984.it/"}
+{"n": "Esposizione strumenti medici ex ospedale psichiatrico", "tipo": "museum", "dir": "", "lat": 38.108694, "lon": 13.3324895, "horas": "", "web": ""}
+{"n": "Ex-Collegio Massimo dei Gesuiti", "tipo": "heritage", "dir": "Via Vittorio Emanuele 418", "lat": 38.1146071, "lon": 13.3579107, "horas": "", "web": ""}
+{"n": "Extrahop", "tipo": "bar", "dir": "", "lat": 38.114255, "lon": 13.3659326, "horas": "Mo-Su 18:00-02:00", "web": ""}
+{"n": "FUD", "tipo": "pub", "dir": "Piazza All'Olivella 4", "lat": 38.1203571, "lon": 13.3601397, "horas": "Mo-Su 12:00-01:00", "web": "https://www.fud.it/location/palermo/"}
+{"n": "Facebar", "tipo": "bar", "dir": "Viale Leonardo da Vinci", "lat": 38.1267451, "lon": 13.3218673, "horas": "24/7", "web": ""}
+{"n": "Facebar", "tipo": "bar", "dir": "Viale Leonardo da Vinci", "lat": 38.1267472, "lon": 13.3218862, "horas": "Mo-Sa", "web": ""}
+{"n": "Falstaff", "tipo": "pub", "dir": "", "lat": 38.120873, "lon": 13.3555705, "horas": "", "web": ""}
+{"n": "Farinelli", "tipo": "fast_food", "dir": "", "lat": 38.120035, "lon": 13.3587275, "horas": "", "web": ""}
+{"n": "Farmacia Alcolica", "tipo": "bar", "dir": "", "lat": 38.1153551, "lon": 13.3675837, "horas": "", "web": ""}
+{"n": "Fava's", "tipo": "cafe", "dir": "", "lat": 38.1199474, "lon": 13.3523619, "horas": "", "web": ""}
+{"n": "Ferramenta", "tipo": "restaurant", "dir": "", "lat": 38.1193751, "lon": 13.364192, "horas": "", "web": ""}
+{"n": "Finch Pub", "tipo": "pub", "dir": "Piazzetta Monteleone 5", "lat": 38.1196876, "lon": 13.3608556, "horas": "Mo-Su 17:30-03:00", "web": ""}
+{"n": "Fior di Pane", "tipo": "bakery", "dir": "Via Giuseppe Pagano 6", "lat": 38.1056392, "lon": 13.3308094, "horas": "", "web": ""}
+{"n": "First call", "tipo": "pub", "dir": "", "lat": 38.118418, "lon": 13.3588875, "horas": "Mo-Su 19:00-01:30", "web": ""}
+{"n": "Fiumefreddo D.O.C. srl", "tipo": "pastry", "dir": "Via Saverio Landolina 19", "lat": 38.1418095, "lon": 13.3604923, "horas": "", "web": "https://fiumefreddodoc.it/"}
+{"n": "Flower Burger", "tipo": "fast_food", "dir": "Via Isidoro La Lumia 3", "lat": 38.126088, "lon": 13.3568857, "horas": "", "web": "https://www.flowerburger.it/negozi/flower-burger-palermo-2/"}
+{"n": "Fly Cafè", "tipo": "pub", "dir": "", "lat": 38.127814, "lon": 13.3564069, "horas": "", "web": ""}
+{"n": "Focacceria Basile", "tipo": "restaurant", "dir": "", "lat": 38.1277221, "lon": 13.3564642, "horas": "", "web": ""}
+{"n": "Focacceria Polli allo Spiedo Testagrossa", "tipo": "fast_food", "dir": "", "lat": 38.1225077, "lon": 13.345973, "horas": "", "web": ""}
+{"n": "Focacceria San Giovanni", "tipo": "fast_food", "dir": "Vicolo San Mercurio 41", "lat": 38.1101646, "lon": 13.3543666, "horas": "", "web": ""}
+{"n": "Focacceria dei Mercanti", "tipo": "fast_food", "dir": "Via Vittorio Emanuele 156", "lat": 38.1173568, "lon": 13.3657976, "horas": "Th-Tu 07:00-01:30, We 09:00-01:30", "web": ""}
+{"n": "Focacceria della Circonvallazione", "tipo": "fast_food", "dir": "Viale Regione Siciliana Nord Ovest", "lat": 38.1076062, "lon": 13.3297222, "horas": "Mo-Th 09:00-21:15; Fr-Sa 09:00-21:30", "web": ""}
+{"n": "Fontana Pretoria", "tipo": "fountain", "dir": "", "lat": 38.1154824, "lon": 13.3620808, "horas": "", "web": ""}
+{"n": "Fontana danzante musicale \"Marina\"", "tipo": "attraction", "dir": "", "lat": 38.1235869, "lon": 13.3691623, "horas": "", "web": ""}
+{"n": "Formaggeria", "tipo": "cheese", "dir": "", "lat": 38.1242662, "lon": 13.3504446, "horas": "", "web": ""}
+{"n": "Forneria B. Bonaccorso", "tipo": "bakery", "dir": "Discesa Maccheronai 29", "lat": 38.1178189, "lon": 13.3632975, "horas": "", "web": ""}
+{"n": "Forneria del Papireto", "tipo": "bakery", "dir": "", "lat": 38.1166534, "lon": 13.3519402, "horas": "", "web": ""}
+{"n": "Forno", "tipo": "bakery", "dir": "", "lat": 38.1171389, "lon": 13.3648413, "horas": "", "web": ""}
+{"n": "Forno Qcinu", "tipo": "fast_food", "dir": "", "lat": 38.1652193, "lon": 13.3173393, "horas": "", "web": "https://www.sanlorenzomercato.it/bottega/forno/"}
+{"n": "Fra Pappina", "tipo": "restaurant", "dir": "Via Giuseppe Pitrè 11a", "lat": 38.1106376, "lon": 13.3391847, "horas": "", "web": ""}
+{"n": "Francesco Paolo Perez", "tipo": "memorial", "dir": "", "lat": 38.1092878, "lon": 13.3678371, "horas": "", "web": ""}
+{"n": "Frank Daniel's", "tipo": "cafe", "dir": "Corso dei Mille 69", "lat": 38.1108421, "lon": 13.368686, "horas": "", "web": ""}
+{"n": "Fratelli Di Giovanni", "tipo": "restaurant", "dir": "", "lat": 38.1307117, "lon": 13.3375709, "horas": "", "web": ""}
+{"n": "Freedom", "tipo": "restaurant", "dir": "", "lat": 38.1169924, "lon": 13.3573361, "horas": "", "web": ""}
+{"n": "Freschette • BioBistrot + Market", "tipo": "restaurant", "dir": "Piazzetta Monteleone 5", "lat": 38.1194917, "lon": 13.3612334, "horas": "", "web": "https://www.freschette.com/"}
+{"n": "Freschette • BioBistrot + Market", "tipo": "cafe", "dir": "", "lat": 38.1196995, "lon": 13.3608259, "horas": "Tu-Su 08:00-15:30,09:00-18:00; Tu-Sa 20:00-22:30", "web": "https://www.freschette.com/"}
+{"n": "Friggitoria", "tipo": "fast_food", "dir": "Via Montepellegrino 13", "lat": 38.1362434, "lon": 13.3587952, "horas": "", "web": ""}
+{"n": "Friggitoria Amedeo", "tipo": "fast_food", "dir": "", "lat": 38.1259289, "lon": 13.313103, "horas": "", "web": ""}
+{"n": "Friggitoria Poldo", "tipo": "fast_food", "dir": "Piazza Mondello", "lat": 38.207905, "lon": 13.3266, "horas": "24/7", "web": ""}
+{"n": "Frisku Cream Sweet Love", "tipo": "cafe", "dir": "Via Emerico Amari 40", "lat": 38.126433, "lon": 13.3611963, "horas": "", "web": "https://www.frisku.it/"}
+{"n": "Frutti di mare Raccuglia", "tipo": "seafood", "dir": "", "lat": 38.1123526, "lon": 13.3781197, "horas": "", "web": ""}
+{"n": "Fud Bocs", "tipo": "restaurant", "dir": "Caletta Sant'Erasmo", "lat": 38.1132891, "lon": 13.3785416, "horas": "", "web": "https://www.fud.it/location/fud-bocs/"}
+{"n": "Funside", "tipo": "books", "dir": "", "lat": 38.1843075, "lon": 13.3072666, "horas": "", "web": ""}
+{"n": "Fúnnaco PizzaLab", "tipo": "restaurant", "dir": "Via Pantelleria 19", "lat": 38.1199957, "lon": 13.3644627, "horas": "", "web": "https://www.funnaco.it"}
+{"n": "Gagini", "tipo": "restaurant", "dir": "Via Cassari 35", "lat": 38.1184845, "lon": 13.3661853, "horas": "Mo-Su 10:00-24:00", "web": ""}
+{"n": "Galleria Francesco Pantaleone Arte Contemporanea", "tipo": "gallery", "dir": "Via Vittorio Emanuele 303", "lat": 38.1158039, "lon": 13.3616191, "horas": "Tu-Sa 10:00-13:00,15:30-19:30", "web": ""}
+{"n": "Galleria Regionale", "tipo": "museum", "dir": "", "lat": 38.1165922, "lon": 13.3711754, "horas": "Tu-Sa 09:00-18:30; Su,PH 09:00-13:00; Mo off", "web": ""}
+{"n": "Galleria d'arte moderna \"Empedocle Restivo\"", "tipo": "museum", "dir": "Via Sant'Anna 21", "lat": 38.1150762, "lon": 13.3658349, "horas": "Mo-Su,PH 08:30-18:30", "web": ""}
+{"n": "Galloway", "tipo": "restaurant", "dir": "Piazza Giuseppe Verdi 54", "lat": 38.1205639, "lon": 13.3566034, "horas": "Mo-Su 12:00-00:00", "web": "https://www.gallowaypalermo.it/"}
+{"n": "Galloway", "tipo": "restaurant", "dir": "Via Gabriele D'Annunzio 42", "lat": 38.1379831, "lon": 13.3447931, "horas": "", "web": ""}
+{"n": "Gambero Rosso", "tipo": "restaurant", "dir": "", "lat": 38.1226219, "lon": 13.3693854, "horas": "", "web": ""}
+{"n": "Garden Cafe", "tipo": "cafe", "dir": "", "lat": 38.1342522, "lon": 13.3526374, "horas": "", "web": ""}
+{"n": "Gascoigne Pub", "tipo": "bar", "dir": "Piazza Teatro Santa Cecilia 1", "lat": 38.1144796, "lon": 13.3650404, "horas": "Th-Mo 18:00-03:00", "web": ""}
+{"n": "Gastronomia Panineria", "tipo": "fast_food", "dir": "Via Gino Marinuzzi 23", "lat": 38.1047267, "lon": 13.3350579, "horas": "", "web": ""}
+{"n": "Gattopardo", "tipo": "bar", "dir": "", "lat": 38.1147632, "lon": 13.3652252, "horas": "", "web": ""}
+{"n": "Gelateria Al Cassaro", "tipo": "ice_cream", "dir": "Via Vittorio Emanuele 214", "lat": 38.1166741, "lon": 13.3640826, "horas": "Mo off; Tu-Sa 12:00-24:00; Su 11:00-24:00", "web": ""}
+{"n": "Gelateria Ciccio", "tipo": "ice_cream", "dir": "Corso dei Mille 73", "lat": 38.1107948, "lon": 13.3687248, "horas": "Mo-Su 07:00-24:00", "web": "https://www.gelateriadaciccio.it"}
+{"n": "Gelateria La Kala", "tipo": "ice_cream", "dir": "Piazza Fonderia 8/7", "lat": 38.1191105, "lon": 13.3661597, "horas": "", "web": ""}
+{"n": "Gelateria La Vela", "tipo": "ice_cream", "dir": "", "lat": 38.1653149, "lon": 13.3692055, "horas": "", "web": ""}
+{"n": "Gelateria del mercato", "tipo": "ice_cream", "dir": "Via San Lorenzo 288", "lat": 38.1654398, "lon": 13.3173706, "horas": "", "web": "https://www.sanlorenzomercato.it/bottega/gelateria/"}
+{"n": "Giacalone", "tipo": "restaurant", "dir": "Via San Lorenzo 288", "lat": 38.16512, "lon": 13.3175548, "horas": "", "web": "https://www.sanlorenzomercato.it/bottega/carnezzeria/"}
+{"n": "Giada Cappello", "tipo": "ice_cream", "dir": "", "lat": 38.0997014, "lon": 13.3223266, "horas": "", "web": ""}
+{"n": "Giglio", "tipo": "cafe", "dir": "Via Giosuè Carducci 4", "lat": 38.1251067, "lon": 13.3542495, "horas": "", "web": ""}
+{"n": "Gilda", "tipo": "cafe", "dir": "Via Torre di Mondello 22", "lat": 38.2069191, "lon": 13.3258112, "horas": "", "web": ""}
+{"n": "Giovanni Corrao", "tipo": "memorial", "dir": "", "lat": 38.1179863, "lon": 13.3685916, "horas": "", "web": ""}
+{"n": "Giovanni Meli", "tipo": "memorial", "dir": "", "lat": 38.1230131, "lon": 13.3468374, "horas": "", "web": ""}
+{"n": "Giulio Cesare", "tipo": "restaurant", "dir": "", "lat": 38.1237735, "lon": 13.3543108, "horas": "", "web": ""}
+{"n": "Giunti al Punto", "tipo": "books", "dir": "", "lat": 38.1187536, "lon": 13.3623753, "horas": "", "web": ""}
+{"n": "Giuseppe Garibaldi", "tipo": "memorial", "dir": "", "lat": 38.1179654, "lon": 13.3688826, "horas": "", "web": ""}
+{"n": "Giuseppe La Massa", "tipo": "memorial", "dir": "", "lat": 38.1178527, "lon": 13.3693511, "horas": "", "web": ""}
+{"n": "Giuseppe Mazzini", "tipo": "memorial", "dir": "", "lat": 38.1177868, "lon": 13.3685789, "horas": "", "web": ""}
+{"n": "Giuseppe Tomasi di Lampedusa", "tipo": "memorial", "dir": "", "lat": 38.117803, "lon": 13.3734833, "horas": "", "web": ""}
+{"n": "Goccio - L’arte del miscelare", "tipo": "bar", "dir": "Via Alessandro Paternostro 79", "lat": 38.1167219, "lon": 13.3660128, "horas": "Tu-Su 18:00-02:00", "web": "http://l.ead.me/batnkI"}
+{"n": "Gohan", "tipo": "restaurant", "dir": "", "lat": 38.1241033, "lon": 13.3540922, "horas": "", "web": ""}
+{"n": "Gold of Coffee", "tipo": "cafe", "dir": "", "lat": 38.1867276, "lon": 13.3247123, "horas": "", "web": ""}
+{"n": "Golden House", "tipo": "cafe", "dir": "", "lat": 38.0976154, "lon": 13.3172094, "horas": "", "web": ""}
+{"n": "Graal club", "tipo": "wine", "dir": "", "lat": 38.1220807, "lon": 13.3533308, "horas": "", "web": ""}
+{"n": "Grace Coffee Corner", "tipo": "cafe", "dir": "Viale Venere 1/B", "lat": 38.1887406, "lon": 13.3247542, "horas": "", "web": "https://www.gracecoffee.it/"}
+{"n": "Grado Alcolico", "tipo": "pub", "dir": "Via Vincenzo Terrasi 9", "lat": 38.1497629, "lon": 13.3317961, "horas": "", "web": ""}
+{"n": "Gran Cafe San Domenico", "tipo": "cafe", "dir": "Plaza San Domenico", "lat": 38.1185119, "lon": 13.363233, "horas": "", "web": ""}
+{"n": "Gran Cafè Torino", "tipo": "cafe", "dir": "", "lat": 38.111394, "lon": 13.3660014, "horas": "", "web": "https://www.grancafetorino.it"}
+{"n": "Granatelli", "tipo": "restaurant", "dir": "", "lat": 38.1238363, "lon": 13.3582685, "horas": "", "web": ""}
+{"n": "Grasta", "tipo": "bakery", "dir": "", "lat": 38.127679, "lon": 13.3512059, "horas": "", "web": ""}
+{"n": "Graziano", "tipo": "bakery", "dir": "Via del Granatiere", "lat": 38.1444086, "lon": 13.3439039, "horas": "Mo-Sa 08:00-15:30,16:30-20:30; Su,PH off", "web": ""}
+{"n": "Graziano Al Mare", "tipo": "restaurant", "dir": "Porticciolo Sant'Erasmo", "lat": 38.1142776, "lon": 13.3785801, "horas": "", "web": "https://www.grazianopalermo.it/ALMARE"}
+{"n": "Griglieria popolare", "tipo": "restaurant", "dir": "", "lat": 38.1281783, "lon": 13.3564509, "horas": "", "web": ""}
+{"n": "Gudà", "tipo": "pub", "dir": "Via Castrofilippo 24", "lat": 38.1144883, "lon": 13.368709, "horas": "", "web": ""}
+{"n": "Guinness", "tipo": "cafe", "dir": "Corso Calatafimi 231", "lat": 38.1090492, "lon": 13.3447814, "horas": "", "web": ""}
+{"n": "Gusto", "tipo": "cafe", "dir": "", "lat": 38.1230031, "lon": 13.3480852, "horas": "", "web": ""}
+{"n": "Gustoso", "tipo": "restaurant", "dir": "", "lat": 38.1638689, "lon": 13.3200389, "horas": "", "web": ""}
+{"n": "HIO Sushilab", "tipo": "restaurant", "dir": "", "lat": 38.1273105, "lon": 13.3563968, "horas": "", "web": ""}
+{"n": "Haiku", "tipo": "restaurant", "dir": "Via Ricasoli 30", "lat": 38.1280041, "lon": 13.3549696, "horas": "13:00-15:30,20:00-23:30", "web": ""}
+{"n": "Hama Restaurant", "tipo": "restaurant", "dir": "", "lat": 38.1114846, "lon": 13.3655567, "horas": "", "web": ""}
+{"n": "Hanami Sushi", "tipo": "restaurant", "dir": "", "lat": 38.1411752, "lon": 13.3320272, "horas": "", "web": ""}
+{"n": "Hansel and Gretel", "tipo": "restaurant", "dir": "", "lat": 38.157725, "lon": 13.325008, "horas": "", "web": ""}
+{"n": "Herbarium Mediterraneum", "tipo": "attraction", "dir": "", "lat": 38.1134797, "lon": 13.3732792, "horas": "", "web": ""}
+{"n": "Hobento Palermo", "tipo": "restaurant", "dir": "Via Valerio Villareale 65", "lat": 38.1230282, "lon": 13.3547558, "horas": "Mo 12:00-16:00; Tu-Sa 09:00-18:00; Su 16:00-22:00", "web": ""}
+{"n": "Hope", "tipo": "pub", "dir": "", "lat": 38.113897, "lon": 13.3655096, "horas": "", "web": ""}
+{"n": "I Am Pizza", "tipo": "fast_food", "dir": "Via Maqueda", "lat": 38.118421, "lon": 13.3595669, "horas": "", "web": ""}
+{"n": "I Capricci del Pane", "tipo": "bakery", "dir": "", "lat": 38.108224, "lon": 13.3402566, "horas": "", "web": ""}
+{"n": "I Cucci", "tipo": "restaurant", "dir": "Piazza Bologni 3", "lat": 38.1150416, "lon": 13.3602078, "horas": "", "web": "https://www.icuccibistrorante.it/"}
+{"n": "I Cucci", "tipo": "fast_food", "dir": "", "lat": 38.1148816, "lon": 13.3596725, "horas": "", "web": "https://www.icuccibistrorante.it/"}
+{"n": "I Manciatari", "tipo": "restaurant", "dir": "", "lat": 38.1213375, "lon": 13.3494036, "horas": "", "web": ""}
+{"n": "I Pastari", "tipo": "restaurant", "dir": "Via Roma 218", "lat": 38.1164313, "lon": 13.3635398, "horas": "Mo-Su 12:00-23:00", "web": ""}
+{"n": "I Picciotti", "tipo": "restaurant", "dir": "", "lat": 38.1130242, "lon": 13.3696831, "horas": "", "web": ""}
+{"n": "I Sapori del Mare", "tipo": "restaurant", "dir": "Via Re Federico 8", "lat": 38.1224947, "lon": 13.3469361, "horas": "", "web": ""}
+{"n": "I Tre Porcellini", "tipo": "restaurant", "dir": "Via Ausonia", "lat": 38.1514546, "lon": 13.333374, "horas": "Tu-Su 18:30-23:30", "web": "https://dwweb.it/menu-sala-treporcellini/"}
+{"n": "I am pizza", "tipo": "fast_food", "dir": "", "lat": 38.1263348, "lon": 13.360984, "horas": "", "web": ""}
+{"n": "I comparucci", "tipo": "restaurant", "dir": "Via Domenico Di Marco 5", "lat": 38.1405436, "lon": 13.3440947, "horas": "", "web": ""}
+{"n": "I panini di Las Vegas", "tipo": "bar", "dir": "", "lat": 38.1185676, "lon": 13.3539579, "horas": "", "web": ""}
+{"n": "I sapori del golfo", "tipo": "seafood", "dir": "Via Belgio 61/65", "lat": 38.1509852, "lon": 13.3295825, "horas": "", "web": ""}
+{"n": "I segreti del chiostro - Dolceria Santa Caterina", "tipo": "pastry", "dir": "Piazza Bellini 1", "lat": 38.1153751, "lon": 13.3628714, "horas": "Mo-Su 10:00-18:00", "web": "https://www.monasterosantacaterina.com/dolceria"}
+{"n": "II Siciliano", "tipo": "restaurant", "dir": "Via Orologio 37", "lat": 38.1202818, "lon": 13.3591099, "horas": "", "web": "https://ilsicilianopalermo.it/"}
+{"n": "Igea Lea", "tipo": "bar", "dir": "via Ammiraglio Rizzo 65", "lat": 38.1430641, "lon": 13.3576808, "horas": "", "web": ""}
+{"n": "Il Baretto Wine Room", "tipo": "cafe", "dir": "", "lat": 38.1263357, "lon": 13.3529291, "horas": "", "web": ""}
+{"n": "Il Baro", "tipo": "restaurant", "dir": "Via Mario Rutelli 20", "lat": 38.1392841, "lon": 13.3468862, "horas": "Tu-Su 18:00-22:00", "web": "https://www.ilbaro.net/"}
+{"n": "Il Cambusone", "tipo": "restaurant", "dir": "Piazza S. Andrea 4", "lat": 38.1183539, "lon": 13.3634806, "horas": "", "web": ""}
+{"n": "Il Cappero", "tipo": "restaurant", "dir": "Via Generale Magliocco 26", "lat": 38.1215741, "lon": 13.3567486, "horas": "", "web": "https://www.ilcapperopalermo.it"}
+{"n": "Il Carnezziere", "tipo": "butcher", "dir": "", "lat": 38.1304498, "lon": 13.3384561, "horas": "", "web": ""}
+{"n": "Il Cedro", "tipo": "restaurant", "dir": "Via Montepellegrino 62", "lat": 38.1391498, "lon": 13.3576866, "horas": "", "web": ""}
+{"n": "Il Chioschetto", "tipo": "cafe", "dir": "", "lat": 38.1024777, "lon": 13.3952268, "horas": "", "web": ""}
+{"n": "Il Combusone", "tipo": "restaurant", "dir": "Sant'Andrea, Piazza Sant'Andrea 4", "lat": 38.1183394, "lon": 13.3634714, "horas": "", "web": "http://ristoranteilcambusone.it"}
+{"n": "Il Culinario", "tipo": "restaurant", "dir": "Via Principe di Belmonte 31", "lat": 38.1254001, "lon": 13.3606608, "horas": "", "web": ""}
+{"n": "Il Fedino", "tipo": "restaurant", "dir": "Via Giovanni Zappalà 10", "lat": 38.1401366, "lon": 13.3344993, "horas": "", "web": ""}
+{"n": "Il Fornaio", "tipo": "deli", "dir": "", "lat": 38.1163352, "lon": 13.3555213, "horas": "", "web": ""}
+{"n": "Il Genio di Palermo", "tipo": "fountain", "dir": "", "lat": 38.1141279, "lon": 13.3665511, "horas": "", "web": ""}
+{"n": "Il Giardino", "tipo": "restaurant", "dir": "", "lat": 38.1447618, "lon": 13.3572089, "horas": "", "web": ""}
+{"n": "Il Maestro del Brodo", "tipo": "restaurant", "dir": "Via Pannieri 9", "lat": 38.1168785, "lon": 13.3640038, "horas": "", "web": ""}
+{"n": "Il Marchese", "tipo": "bar", "dir": "Via Marchese Ugo 56", "lat": 38.13246, "lon": 13.3501331, "horas": "", "web": ""}
+{"n": "Il Melograno", "tipo": "restaurant", "dir": "", "lat": 38.0947466, "lon": 13.3094635, "horas": "", "web": ""}
+{"n": "Il Mercatone della Carne - Di Benedetto s.n.c.", "tipo": "butcher", "dir": "", "lat": 38.1038088, "lon": 13.3649951, "horas": "", "web": ""}
+{"n": "Il Nuovo Mercatone della Carne", "tipo": "butcher", "dir": "Via Papa Sergio Primo 46", "lat": 38.1515947, "lon": 13.370496, "horas": "", "web": ""}
+{"n": "Il Pipino Rosso", "tipo": "restaurant", "dir": "Salita Sant'Antonio 8", "lat": 38.116764, "lon": 13.362784, "horas": "Mo-Sa 19:00-23:00; Su 12:00-15:00,19:00-23:00", "web": "http://www.ilpipinorosso.it"}
+{"n": "Il Samurai Pub", "tipo": "pub", "dir": "", "lat": 38.1521231, "lon": 13.3740637, "horas": "", "web": ""}
+{"n": "Il Signor di Carbognano", "tipo": "ice_cream", "dir": "Viale Strasburgo 124/126", "lat": 38.1523789, "lon": 13.3303164, "horas": "", "web": ""}
+{"n": "Il Tentacolo", "tipo": "restaurant", "dir": "", "lat": 38.1173763, "lon": 13.3638554, "horas": "", "web": ""}
+{"n": "Il Tipico Insolito", "tipo": "gift", "dir": "", "lat": 38.1184964, "lon": 13.3631922, "horas": "", "web": ""}
+{"n": "Il Vizietto", "tipo": "restaurant", "dir": "", "lat": 38.1175394, "lon": 13.3641508, "horas": "", "web": ""}
+{"n": "Il bacio nero", "tipo": "bar", "dir": "Piazza Lolli", "lat": 38.12359, "lon": 13.34691, "horas": "Mo-Sa 09:00-18:00", "web": ""}
+{"n": "Il bacio nero", "tipo": "bar", "dir": "Piazza Lolli", "lat": 38.1235298, "lon": 13.3469328, "horas": "Mo-Su 09:00-00:00", "web": ""}
+{"n": "Il chicco in frac", "tipo": "bar", "dir": "Via Empedocle Restivo 101", "lat": 38.1483864, "lon": 13.3335847, "horas": "", "web": ""}
+{"n": "Il forno di Prestigiacomo", "tipo": "bakery", "dir": "", "lat": 38.142945, "lon": 13.3211464, "horas": "", "web": ""}
+{"n": "Il mercatone della carne 2", "tipo": "butcher", "dir": "", "lat": 38.1067324, "lon": 13.3396928, "horas": "", "web": ""}
+{"n": "Il proverbio", "tipo": "restaurant", "dir": "", "lat": 38.1152116, "lon": 13.3637931, "horas": "", "web": ""}
+{"n": "Il tuo Fornaio - A.D.Moisi", "tipo": "bakery", "dir": "Via Dante 184", "lat": 38.1226148, "lon": 13.3464511, "horas": "", "web": ""}
+{"n": "Il tuo fornaio", "tipo": "bakery", "dir": "Via Ammiraglio Rizzo", "lat": 38.1431126, "lon": 13.3583073, "horas": "", "web": ""}
+{"n": "Imperium Lounge Bar", "tipo": "bar", "dir": "", "lat": 38.12712, "lon": 13.3552886, "horas": "", "web": ""}
+{"n": "Impérium tab", "tipo": "restaurant", "dir": "", "lat": 38.1836516, "lon": 13.3090458, "horas": "", "web": ""}
+{"n": "Insalateria", "tipo": "restaurant", "dir": "Discesa Maccheronai 20", "lat": 38.1177869, "lon": 13.3631828, "horas": "", "web": ""}
+{"n": "Insimulab", "tipo": "gift", "dir": "Piazza Aragona 3", "lat": 38.1149758, "lon": 13.3664713, "horas": "", "web": ""}
+{"n": "Ishi al molo", "tipo": "restaurant", "dir": "Scalo dell'Arenella 8", "lat": 38.1513172, "lon": 13.3734905, "horas": "", "web": "https://www.ishialmolo.it/"}
+{"n": "I❤️ Poke", "tipo": "fast_food", "dir": "", "lat": 38.1839952, "lon": 13.3087618, "horas": "", "web": ""}
+{"n": "Johnnie Walker", "tipo": "bar", "dir": "", "lat": 38.1832548, "lon": 13.3091832, "horas": "", "web": ""}
+{"n": "Johnnie Walker", "tipo": "restaurant", "dir": "", "lat": 38.1443956, "lon": 13.3460629, "horas": "", "web": ""}
+{"n": "KFC", "tipo": "fast_food", "dir": "", "lat": 38.1235809, "lon": 13.3551446, "horas": "", "web": ""}
+{"n": "KFC", "tipo": "fast_food", "dir": "", "lat": 38.1832611, "lon": 13.3085489, "horas": "", "web": ""}
+{"n": "KFC", "tipo": "fast_food", "dir": "Piazza San Domenico", "lat": 38.1184674, "lon": 13.3631233, "horas": "", "web": ""}
+{"n": "Kairos", "tipo": "cafe", "dir": "", "lat": 38.1259737, "lon": 13.3515034, "horas": "", "web": ""}
+{"n": "Kairos Café", "tipo": "cafe", "dir": "", "lat": 38.1302205, "lon": 13.3587165, "horas": "", "web": ""}
+{"n": "Kala Kala", "tipo": "bar", "dir": "Via Cassari 57", "lat": 38.118269, "lon": 13.3656218, "horas": "", "web": ""}
+{"n": "Ke Palle - Arancine d‘autore", "tipo": "fast_food", "dir": "Via Maqueda 270", "lat": 38.11769, "lon": 13.3600809, "horas": "Mo-Su 10:00-23:55", "web": ""}
+{"n": "Kohinoor", "tipo": "restaurant", "dir": "", "lat": 38.1267201, "lon": 13.3581434, "horas": "Mo-Su 11:00-01:00", "web": ""}
+{"n": "Kotubia Food", "tipo": "fast_food", "dir": "", "lat": 38.1088669, "lon": 13.3668485, "horas": "", "web": ""}
+{"n": "Krust", "tipo": "bar", "dir": "", "lat": 38.1243791, "lon": 13.3528857, "horas": "", "web": ""}
+{"n": "Kursaal Kalhesa", "tipo": "restaurant", "dir": "", "lat": 38.1157415, "lon": 13.3742067, "horas": "", "web": ""}
+{"n": "Kus Kus", "tipo": "restaurant", "dir": "", "lat": 38.1237559, "lon": 13.3490678, "horas": "", "web": ""}
+{"n": "Kus Kus", "tipo": "restaurant", "dir": "", "lat": 38.1239049, "lon": 13.3489254, "horas": "", "web": ""}
+{"n": "L'Acquario", "tipo": "cafe", "dir": "", "lat": 38.0915992, "lon": 13.3767033, "horas": "", "web": ""}
+{"n": "L'Angolo Gastronomico", "tipo": "fast_food", "dir": "Corso Calatafimi 192", "lat": 38.1071884, "lon": 13.3407772, "horas": "", "web": ""}
+{"n": "L'Angolo del Kebab", "tipo": "fast_food", "dir": "", "lat": 38.1115365, "lon": 13.3681022, "horas": "", "web": ""}
+{"n": "L'Angolo dello Sfizzico", "tipo": "restaurant", "dir": "", "lat": 38.1297454, "lon": 13.357571, "horas": "", "web": ""}
+{"n": "L'Arte della Pizza", "tipo": "restaurant", "dir": "", "lat": 38.1103151, "lon": 13.3359792, "horas": "", "web": ""}
+{"n": "L'Uva e un Quarto", "tipo": "wine", "dir": "Viale Maria Santissima Mediatrice 34", "lat": 38.1007614, "lon": 13.3339196, "horas": "Mo 16:30-20:00; Tu-Sa 09:30-13:00", "web": ""}
+{"n": "L'alcova Dei Sapori", "tipo": "restaurant", "dir": "", "lat": 38.1206596, "lon": 13.3590156, "horas": "", "web": ""}
+{"n": "L'angolo Del Caffè", "tipo": "cafe", "dir": "Via Dante 278", "lat": 38.1220403, "lon": 13.3440307, "horas": "Mo-Sa 07:00-20:00", "web": ""}
+{"n": "L'angolo delle bontà", "tipo": "butcher", "dir": "Via Papa Sergio Primo 37", "lat": 38.1524713, "lon": 13.3705138, "horas": "", "web": ""}
+{"n": "L'arte della pastella", "tipo": "seafood", "dir": "", "lat": 38.1186888, "lon": 13.3541175, "horas": "", "web": ""}
+{"n": "L'artista del gelato", "tipo": "ice_cream", "dir": "Piazza Generale Euclide Turba 70d", "lat": 38.1006016, "lon": 13.3385752, "horas": "", "web": ""}
+{"n": "La Barbera", "tipo": "bakery", "dir": "Via degli Oleandri 18/20", "lat": 38.1977181, "lon": 13.3298441, "horas": "", "web": ""}
+{"n": "La Bottega Alimentare Cassaro", "tipo": "deli", "dir": "", "lat": 38.114636, "lon": 13.358675, "horas": "", "web": ""}
+{"n": "La Bottega del Principe", "tipo": "bakery", "dir": "Discesa Maccheronai", "lat": 38.1179925, "lon": 13.3631303, "horas": "", "web": ""}
+{"n": "La Bottiglia", "tipo": "wine", "dir": "", "lat": 38.1224354, "lon": 13.3456887, "horas": "", "web": ""}
+{"n": "La Boutique del pane", "tipo": "bakery", "dir": "Via Cardinale Guglielmo Massaia 26", "lat": 38.152415, "lon": 13.3711199, "horas": "", "web": ""}
+{"n": "La Boutique della Carne", "tipo": "butcher", "dir": "", "lat": 38.1284328, "lon": 13.3526249, "horas": "", "web": ""}
+{"n": "La Brace", "tipo": "restaurant", "dir": "Via Principe di Scordia 105", "lat": 38.1263276, "lon": 13.3599317, "horas": "", "web": ""}
+{"n": "La Brace", "tipo": "fast_food", "dir": "", "lat": 38.1260002, "lon": 13.3601475, "horas": "", "web": ""}
+{"n": "La Braceria", "tipo": "restaurant", "dir": "Via Nicoló Spedalieri 2", "lat": 38.1384792, "lon": 13.3588816, "horas": "", "web": ""}
+{"n": "La Braciera in Villa", "tipo": "restaurant", "dir": "Via dei Quartieri 104", "lat": 38.1656524, "lon": 13.3285667, "horas": "", "web": "https://labraciera.it/la-braciera-in-villa/"}
+{"n": "La Brasserie Valderice", "tipo": "restaurant", "dir": "Via Valderice 14", "lat": 38.1491659, "lon": 13.3360912, "horas": "Tu-Sa 18:00-24:00; Su 11:15-15:30,18:00-24:00", "web": "https://www.labrasserievalderice.it/"}
+{"n": "La Caffetteria degli Emiri", "tipo": "cafe", "dir": "Via degli Emiri", "lat": 38.1147751, "lon": 13.3312773, "horas": "", "web": ""}
+{"n": "La Caffetteria di Valentina", "tipo": "cafe", "dir": "Corso Finocchiaro Aprile", "lat": 38.1180667, "lon": 13.3448286, "horas": "", "web": ""}
+{"n": "La Cambusa", "tipo": "restaurant", "dir": "", "lat": 38.1176941, "lon": 13.3675993, "horas": "Mo-Su 12:30-15:00,19:30-23:00", "web": ""}
+{"n": "La Campìa Salumi e Formaggi", "tipo": "cheese", "dir": "Corso Calatafimi 560", "lat": 38.1008993, "lon": 13.3252252, "horas": "", "web": ""}
+{"n": "La Cantina", "tipo": "wine", "dir": "", "lat": 38.1003228, "lon": 13.3207738, "horas": "", "web": ""}
+{"n": "La Cantinetta", "tipo": "restaurant", "dir": "", "lat": 38.1977166, "lon": 13.3157973, "horas": "", "web": ""}
+{"n": "La Cassatella", "tipo": "cafe", "dir": "Viale Regione Siciliana Sud Est 694", "lat": 38.0980962, "lon": 13.3342621, "horas": "24/7", "web": ""}
+{"n": "La Cassatella. Specialità di Castellammare", "tipo": "confectionery", "dir": "Viale Emilia 79", "lat": 38.1471192, "lon": 13.3404997, "horas": "", "web": ""}
+{"n": "La Cuba", "tipo": "restaurant", "dir": "", "lat": 38.1381088, "lon": 13.3422174, "horas": "", "web": ""}
+{"n": "La Cubana", "tipo": "cafe", "dir": "", "lat": 38.1106216, "lon": 13.3307449, "horas": "", "web": ""}
+{"n": "La Cucina Di Alu'", "tipo": "bakery", "dir": "Via Siracusa 7/c", "lat": 38.1279014, "lon": 13.3522557, "horas": "Mo-Sa 08:00-20:00", "web": "https://www.lacucinadialu.com/"}
+{"n": "La Drogheria del Buongustaio", "tipo": "restaurant", "dir": "", "lat": 38.1252426, "lon": 13.3529846, "horas": "", "web": ""}
+{"n": "La Duchessa Pizza e Cucina", "tipo": "restaurant", "dir": "Via Principe di Belmonte 69/71", "lat": 38.1248026, "lon": 13.359193, "horas": "", "web": ""}
+{"n": "La Feltrinelli", "tipo": "books", "dir": "Via Camillo Benso Conte di Cavour 133", "lat": 38.1217065, "lon": 13.3588635, "horas": "Mo-Sa 09:30-20:30; Su 10:00-13:30, 16:00-20:30", "web": "https://www.lafeltrinelli.it/"}
+{"n": "La Feltrinelli", "tipo": "books", "dir": "Viale Cesare Brandi 1963", "lat": 38.1827329, "lon": 13.3090405, "horas": "", "web": ""}
+{"n": "La Galleria", "tipo": "restaurant", "dir": "Salita Giuseppe Artale 3", "lat": 38.1150695, "lon": 13.3564073, "horas": "Tu-Su 12:00-02:00", "web": ""}
+{"n": "La Locanda", "tipo": "restaurant", "dir": "8", "lat": 38.113697, "lon": 13.365465, "horas": "", "web": ""}
+{"n": "La Loggia", "tipo": "bar", "dir": "", "lat": 38.1180344, "lon": 13.3664834, "horas": "Tu-Su 18:00-02:00; Mo off", "web": ""}
+{"n": "La Majolica", "tipo": "fast_food", "dir": "", "lat": 38.1173306, "lon": 13.3574485, "horas": "", "web": ""}
+{"n": "La Martorana", "tipo": "cafe", "dir": "Via Vittorio Emanuele 196", "lat": 38.1169138, "lon": 13.3646853, "horas": "Mo-Su 07:00-01:00", "web": "https://la-martorana.business.site/"}
+{"n": "La Mattanza", "tipo": "restaurant", "dir": "", "lat": 38.16516, "lon": 13.3693866, "horas": "", "web": ""}
+{"n": "La Pescheria di Andrea e Figli", "tipo": "seafood", "dir": "", "lat": 38.1023675, "lon": 13.328271, "horas": "", "web": ""}
+{"n": "La Placa", "tipo": "pastry", "dir": "Via Marchesano 32/34", "lat": 38.1345018, "lon": 13.3237886, "horas": "", "web": "https://www.pasticcerialaplaca.it/"}
+{"n": "La Prelibata", "tipo": "fast_food", "dir": "Corso dei Mille 102", "lat": 38.1106152, "lon": 13.3693259, "horas": "", "web": ""}
+{"n": "La Siciliana - Amuri e Sapuri", "tipo": "restaurant", "dir": "", "lat": 38.1192063, "lon": 13.3618065, "horas": "Tu-Su 12:00-01:00; Mo 12:00-17:00", "web": ""}
+{"n": "La Spriga Doro", "tipo": "bakery", "dir": "", "lat": 38.1037387, "lon": 13.3690904, "horas": "", "web": ""}
+{"n": "La Staffa", "tipo": "restaurant", "dir": "Via Belmonte 2", "lat": 38.1444657, "lon": 13.367826, "horas": "", "web": ""}
+{"n": "La Tavernaccia", "tipo": "restaurant", "dir": "", "lat": 38.1215512, "lon": 13.3543401, "horas": "", "web": ""}
+{"n": "La Taverneria", "tipo": "fast_food", "dir": "", "lat": 38.1186189, "lon": 13.3596398, "horas": "", "web": ""}
+{"n": "La Tavernetta", "tipo": "cafe", "dir": "Vicolo Cappellieri", "lat": 38.1204302, "lon": 13.3595001, "horas": "", "web": ""}
+{"n": "La Termini Amunì", "tipo": "fast_food", "dir": "Via Paolo Balsamo 1", "lat": 38.1106555, "lon": 13.36882, "horas": "Mo-Su 06:00-01:00", "web": ""}
+{"n": "La Tramontina", "tipo": "restaurant", "dir": "", "lat": 38.1055133, "lon": 13.3324163, "horas": "", "web": ""}
+{"n": "La Traviata", "tipo": "restaurant", "dir": "", "lat": 38.1209759, "lon": 13.3598506, "horas": "", "web": ""}
+{"n": "La Trinacria Pizza e Polli", "tipo": "restaurant", "dir": "Via Giuseppe Pitrè 195", "lat": 38.1106881, "lon": 13.3256447, "horas": "", "web": ""}
+{"n": "La Villetta", "tipo": "restaurant", "dir": "Largo Leone XIII", "lat": 38.1528771, "lon": 13.3726305, "horas": "", "web": ""}
+{"n": "La Vucciria", "tipo": "marketplace", "dir": "", "lat": 38.1179576, "lon": 13.3632631, "horas": "", "web": ""}
+{"n": "La bottega della carne", "tipo": "butcher", "dir": "Via Uditore 21", "lat": 38.133015, "lon": 13.3229529, "horas": "", "web": ""}
+{"n": "La fontana del drago", "tipo": "restaurant", "dir": "", "lat": 38.0917977, "lon": 13.3028483, "horas": "", "web": ""}
+{"n": "La gondola", "tipo": "restaurant", "dir": "", "lat": 38.1268534, "lon": 13.3593049, "horas": "", "web": ""}
+{"n": "La monrealese", "tipo": "bakery", "dir": "Via Generale Vincenzo Streva 55", "lat": 38.1387435, "lon": 13.3525555, "horas": "", "web": ""}
+{"n": "La pregiata gastronomia", "tipo": "deli", "dir": "Via Uditore 30", "lat": 38.133578, "lon": 13.3220693, "horas": "", "web": ""}
+{"n": "La rosticceria dell'angolo", "tipo": "fast_food", "dir": "Via Giuseppe Mulè 11", "lat": 38.1027355, "lon": 13.3351988, "horas": "", "web": ""}
+{"n": "La stanza di carta", "tipo": "books", "dir": "", "lat": 38.1150035, "lon": 13.361766, "horas": "Mo,We-Sa 10:00-13:30, Mo,We-Sa 16:30-20:00, Tu 16:30-20:00, Su 17:00-20:00", "web": ""}
+{"n": "Laboratorio Dolci", "tipo": "confectionery", "dir": "Via G.Luca Barbieri 5", "lat": 38.1115683, "lon": 13.3590221, "horas": "", "web": ""}
+{"n": "Laboratorio Martino", "tipo": "cafe", "dir": "Via Niccolò Garzilli 43", "lat": 38.1259083, "lon": 13.3525862, "horas": "Tu-Su 07:30-20:15", "web": ""}
+{"n": "Lapide commemorativa a Pio La Torre e Rosario Di Salvo uccisi dalla mafia il 30 aprile 1982", "tipo": "memorial", "dir": "", "lat": 38.1049191, "lon": 13.3402575, "horas": "", "web": ""}
+{"n": "Lato B", "tipo": "bar", "dir": "", "lat": 38.1234532, "lon": 13.3593027, "horas": "", "web": ""}
+{"n": "Lattepà", "tipo": "ice_cream", "dir": "", "lat": 38.1179911, "lon": 13.3669716, "horas": "", "web": ""}
+{"n": "Lavazza", "tipo": "cafe", "dir": "", "lat": 38.1096948, "lon": 13.3672454, "horas": "", "web": ""}
+{"n": "Lazzart Belle Arti", "tipo": "craft", "dir": "Via Papireto 9", "lat": 38.1157824, "lon": 13.3529203, "horas": "", "web": "https://lazzart.it/"}
+{"n": "Le Angeliche", "tipo": "restaurant", "dir": "Vicolo dell'Abbadia 10-14", "lat": 38.1180151, "lon": 13.3540565, "horas": "Tu-Sa 10:00-23:00; Su 10:00-15:00", "web": "https://www.leangeliche.it"}
+{"n": "Le Antiche Mura", "tipo": "restaurant", "dir": "", "lat": 38.1959289, "lon": 13.3210774, "horas": "", "web": ""}
+{"n": "Le Cremolate di Nino Matranga", "tipo": "ice_cream", "dir": "", "lat": 38.1433936, "lon": 13.3671304, "horas": "", "web": ""}
+{"n": "Le Cupolette", "tipo": "bar", "dir": "", "lat": 38.1200286, "lon": 13.3607131, "horas": "", "web": ""}
+{"n": "Le Delizie", "tipo": "bakery", "dir": "Via Papa Sergio Primo 21d", "lat": 38.1501312, "lon": 13.3708792, "horas": "", "web": ""}
+{"n": "Le Delizie Del Mare", "tipo": "seafood", "dir": "", "lat": 38.1256577, "lon": 13.3054955, "horas": "", "web": ""}
+{"n": "Le Delizie delle Carni Bianche", "tipo": "butcher", "dir": "", "lat": 38.094192, "lon": 13.308166, "horas": "", "web": ""}
+{"n": "Le Dolcezze della Terra", "tipo": "restaurant", "dir": "", "lat": 38.1354439, "lon": 13.3514027, "horas": "", "web": ""}
+{"n": "Le Lunette", "tipo": "fast_food", "dir": "", "lat": 38.2061447, "lon": 13.3253853, "horas": "", "web": ""}
+{"n": "Le Palme", "tipo": "bar", "dir": "", "lat": 38.1009722, "lon": 13.3992361, "horas": "", "web": ""}
+{"n": "Le Pergamene", "tipo": "restaurant", "dir": "Piazza Marina 48", "lat": 38.117099, "lon": 13.369537, "horas": "", "web": ""}
+{"n": "Le Terrazze del Sole", "tipo": "restaurant", "dir": "Via Vittorio Emanuele 291", "lat": 38.1159728, "lon": 13.3619667, "horas": "18:00-24:00", "web": "https://www.leterrazzedelsole.it/"}
+{"n": "Le carni della sicilia", "tipo": "butcher", "dir": "Via Vito La Mantia 43", "lat": 38.121453, "lon": 13.3460838, "horas": "", "web": ""}
+{"n": "Le follie dello chef", "tipo": "restaurant", "dir": "Via Giuseppe Pagano 26", "lat": 38.1057356, "lon": 13.3314824, "horas": "", "web": ""}
+{"n": "Les Braises - Delizie alla brace di Salute Stefano", "tipo": "fast_food", "dir": "", "lat": 38.1259487, "lon": 13.3136407, "horas": "", "web": ""}
+{"n": "Levante", "tipo": "cafe", "dir": "Via della Leva 6", "lat": 38.15264, "lon": 13.3747638, "horas": "", "web": ""}
+{"n": "Liberia Forense", "tipo": "books", "dir": "Via Maqueda 185", "lat": 38.1145314, "lon": 13.3622921, "horas": "", "web": "https://www.facebook.com/people/Libreria-Forense/100057216049974/"}
+{"n": "Libreria Alaimo", "tipo": "books", "dir": "", "lat": 38.1151397, "lon": 13.3602992, "horas": "", "web": ""}
+{"n": "Libreria Del Cassaro", "tipo": "books", "dir": "Via Vittorio Emanuele 399", "lat": 38.114793, "lon": 13.3590756, "horas": "", "web": ""}
+{"n": "Libreria Dream", "tipo": "books", "dir": "Corso Calatafimi 903", "lat": 38.1004894, "lon": 13.323623, "horas": "", "web": ""}
+{"n": "Libreria Europa", "tipo": "books", "dir": "Via Uditore 22", "lat": 38.1332015, "lon": 13.3224542, "horas": "", "web": "https://libreria-europa.it/"}
+{"n": "Libreria Luigi Portinaio", "tipo": "books", "dir": "Via Vittorio Emanuele 422", "lat": 38.1142113, "lon": 13.3579978, "horas": "", "web": "https://libreriaportinaio.com"}
+{"n": "Libreria Macaione - Spazio Cultura", "tipo": "books", "dir": "Via Marchese di Villabianca 102", "lat": 38.1380875, "lon": 13.3494818, "horas": "Mo-Sa 09:00-13:00,16:00-19:30", "web": "https://spazioculturalibri.it/"}
+{"n": "Libreria Nuova Europa", "tipo": "books", "dir": "Via Empedocle Restivo 125", "lat": 38.1488369, "lon": 13.3333079, "horas": "", "web": ""}
+{"n": "Libreria Nuova Ipsa", "tipo": "books", "dir": "Via dei Leoni 71", "lat": 38.1474351, "lon": 13.3420306, "horas": "", "web": "https://www.nuovaipsa.com/"}
+{"n": "Libreria Paoline", "tipo": "books", "dir": "Via Vittorio Emanuele 456", "lat": 38.1138068, "lon": 13.3570484, "horas": "Tu-Sa 09:00-13:00,16:00-19:30; Mo 16:00-19:30", "web": "https://www.paoline.it/librerie/sicilia/palermo.html"}
+{"n": "Libreria Paoline", "tipo": "books", "dir": "Via Emanuele Notarbartolo 19f", "lat": 38.1329078, "lon": 13.345927, "horas": "Mo-Sa 09:00-13:00,16:00-19:15", "web": "https://www.paoline.it/librerie/sicilia/palermo-via-e-notarbartolo.html"}
+{"n": "Libreria Sciuti", "tipo": "books", "dir": "Via Giuseppe Sciuti 91f", "lat": 38.1398277, "lon": 13.3388982, "horas": "Mo-Sa 09:00-13:00,16:00-19:30", "web": ""}
+{"n": "Libreria Tramontana", "tipo": "books", "dir": "Via dei Nebrodi 61e-61h", "lat": 38.1514895, "lon": 13.3284743, "horas": "", "web": ""}
+{"n": "Libreria Vaccaro", "tipo": "books", "dir": "Via Vittorio Emanuele 439,441", "lat": 38.1141159, "lon": 13.3573803, "horas": "Mo-Sa 09:00-13:00,16:00-19:30", "web": "http://cassaroalto.it/libreria-vaccaro/"}
+{"n": "Libreria Zacco", "tipo": "books", "dir": "", "lat": 38.1145808, "lon": 13.3585306, "horas": "", "web": ""}
+{"n": "Libreria del Corso", "tipo": "books", "dir": "Via Vittorio Emanuele 332", "lat": 38.1152665, "lon": 13.3606094, "horas": "", "web": "https://www.sicilianeilibri.eu/"}
+{"n": "Libreria del Popolo", "tipo": "books", "dir": "Via Volturno", "lat": 38.1192882, "lon": 13.3527421, "horas": "", "web": ""}
+{"n": "Libreria del mare", "tipo": "books", "dir": "Via della Cala 50", "lat": 38.1189019, "lon": 13.3688668, "horas": "", "web": "https://www.libreriadelmare.com/"}
+{"n": "Lizard", "tipo": "pub", "dir": "Via Grande Lattarini 22", "lat": 38.1157014, "lon": 13.364589, "horas": "Mo-Th 17:00-01:00, Fr,Sa 17:00-02:00", "web": ""}
+{"n": "Lo Sparviero", "tipo": "restaurant", "dir": "", "lat": 38.1213963, "lon": 13.3568215, "horas": "", "web": ""}
+{"n": "Lo Strascino", "tipo": "restaurant", "dir": "Viale Regione Siciliana Nord Ovest 2282", "lat": 38.1242577, "lon": 13.3288596, "horas": "", "web": ""}
+{"n": "Lo Verde Gastronom", "tipo": "deli", "dir": "Via Serradifalco 266", "lat": 38.1303112, "lon": 13.337882, "horas": "Mo-Fr 09:00-15:00, Sa 09:00-13:30", "web": ""}
+{"n": "Lo bianco", "tipo": "bar", "dir": "Viale Leonardo da Vinci", "lat": 38.1266614, "lon": 13.3184273, "horas": "24/7", "web": ""}
+{"n": "Locale", "tipo": "restaurant", "dir": "Via Francesco Guardione 88", "lat": 38.1222512, "lon": 13.3600352, "horas": "", "web": "https://www.localepalermo.it/"}
+{"n": "Locanda del Gusto", "tipo": "restaurant", "dir": "Via Vittorio Emanuele 316", "lat": 38.1152764, "lon": 13.3609664, "horas": "", "web": ""}
+{"n": "Loggiato di San Bartolomeo", "tipo": "museum", "dir": "Via Vittorio Emanuele 25", "lat": 38.1198021, "lon": 13.3708224, "horas": "", "web": "https://cittametropolitana.pa.it/turismo/tesori_d_arte_a_palermo/00007996_Loggiato_di_San_Bartolomeo.html"}
+{"n": "Lord Green", "tipo": "bar", "dir": "", "lat": 38.1258923, "lon": 13.352722, "horas": "", "web": ""}
+{"n": "Lucchese", "tipo": "restaurant", "dir": "Piazza San Domenico 11", "lat": 38.1184486, "lon": 13.3630203, "horas": "", "web": ""}
+{"n": "Lucchese", "tipo": "bakery", "dir": "", "lat": 38.1173385, "lon": 13.3613942, "horas": "", "web": ""}
+{"n": "Luci e calici", "tipo": "restaurant", "dir": "", "lat": 38.1288597, "lon": 13.3477839, "horas": "", "web": ""}
+{"n": "Lullè", "tipo": "cafe", "dir": "Via Antonio Veneziano 6", "lat": 38.1220404, "lon": 13.3448017, "horas": "", "web": ""}
+{"n": "Lulù Sushi", "tipo": "restaurant", "dir": "Via Abramo Lincoln", "lat": 38.1122618, "lon": 13.3702396, "horas": "", "web": ""}
+{"n": "Lumia Restaurant", "tipo": "restaurant", "dir": "Via Sant'Agostino 136", "lat": 38.1177154, "lon": 13.3564895, "horas": "", "web": ""}
+{"n": "Luppolo", "tipo": "pub", "dir": "Via Manin 36/38", "lat": 38.129732, "lon": 13.3530577, "horas": "Mo-Sa 18:00-00:00", "web": "https://lottavonano.it/"}
+{"n": "Luxury Gold", "tipo": "cafe", "dir": "Via Empedocle Restivo 106a", "lat": 38.14589, "lon": 13.334716, "horas": "", "web": ""}
+{"n": "L’Aquario", "tipo": "restaurant", "dir": "", "lat": 38.1470349, "lon": 13.3432902, "horas": "", "web": ""}
+{"n": "M.A.E.R.", "tipo": "gift", "dir": "Via Vittorio Emanuele 322", "lat": 38.1153625, "lon": 13.3608369, "horas": "", "web": ""}
+{"n": "MEC Museum", "tipo": "museum", "dir": "Via Vittorio Emanuele 452", "lat": 38.1138883, "lon": 13.3573264, "horas": "Tu-Sa 09:30-17:00; Su 09:00-12:00, 17:00-20:00", "web": "https://www.mecmuseum.it/"}
+{"n": "MONTI Bar", "tipo": "cafe", "dir": "Via Cataldo Parisio 87", "lat": 38.1252747, "lon": 13.3350973, "horas": "", "web": ""}
+{"n": "Maccio", "tipo": "restaurant", "dir": "", "lat": 38.1203966, "lon": 13.3596837, "horas": "", "web": ""}
+{"n": "Macelleria", "tipo": "butcher", "dir": "", "lat": 38.1330305, "lon": 13.3229349, "horas": "", "web": ""}
+{"n": "Macelleria Carne Equina", "tipo": "butcher", "dir": "Via Cappuccini 15a", "lat": 38.1113303, "lon": 13.3492414, "horas": "", "web": ""}
+{"n": "Macelleria Caruso Lidia", "tipo": "butcher", "dir": "", "lat": 38.1252193, "lon": 13.3124444, "horas": "", "web": ""}
+{"n": "Macelleria Cuba", "tipo": "butcher", "dir": "Via Cuba 48", "lat": 38.1057483, "lon": 13.3410844, "horas": "", "web": ""}
+{"n": "Macelleria Da Luciano", "tipo": "butcher", "dir": "Via Gaetano La Loggia 190", "lat": 38.1069044, "lon": 13.3326971, "horas": "", "web": ""}
+{"n": "Macelleria Lisciandro Gaetano", "tipo": "butcher", "dir": "Via Emiro Giafar 147", "lat": 38.0935188, "lon": 13.3872598, "horas": "", "web": ""}
+{"n": "Macelleria del Corso", "tipo": "butcher", "dir": "Corso Finocchiaro Aprile", "lat": 38.1189916, "lon": 13.3502228, "horas": "", "web": ""}
+{"n": "Made in Palermo", "tipo": "fast_food", "dir": "", "lat": 38.1134527, "lon": 13.3629869, "horas": "", "web": ""}
+{"n": "MadoniEAT", "tipo": "restaurant", "dir": "Via Butera 20", "lat": 38.1181973, "lon": 13.3714948, "horas": "Tu-Su 09:30-16:00; Mo off", "web": ""}
+{"n": "Malaspina Cafè", "tipo": "cafe", "dir": "", "lat": 38.1301545, "lon": 13.3386889, "horas": "", "web": ""}
+{"n": "Malox", "tipo": "bar", "dir": "", "lat": 38.1156566, "lon": 13.3588848, "horas": "", "web": ""}
+{"n": "Mama galda", "tipo": "restaurant", "dir": "", "lat": 38.1240524, "lon": 13.3579887, "horas": "", "web": ""}
+{"n": "Mamiloca", "tipo": "restaurant", "dir": "Via Nave 11", "lat": 38.1038635, "lon": 13.3205693, "horas": "", "web": ""}
+{"n": "Mamma Sicilia", "tipo": "cafe", "dir": "Via Aquileia 24", "lat": 38.1412256, "lon": 13.3334171, "horas": "Mo-Sa 07:30-21:00; Su 07:30-14:30", "web": ""}
+{"n": "Mamà Pizza & Bistrot", "tipo": "restaurant", "dir": "Via Marchese di Villabianca 153", "lat": 38.1403212, "lon": 13.3488563, "horas": "Mo-Fr 12:30-15:00,19:30-23:00; Sa 19:30-23:00", "web": "https://www.mamapizzeriabistrot.com"}
+{"n": "Mangiamoci sù", "tipo": "fast_food", "dir": "", "lat": 38.112203, "lon": 13.3599684, "horas": "", "web": ""}
+{"n": "Manila", "tipo": "bar", "dir": "Via Galileo Galilei", "lat": 38.1362526, "lon": 13.3328324, "horas": "Mo-Su 06:00-22:00", "web": ""}
+{"n": "Manzella", "tipo": "bakery", "dir": "Via Michele Titone 18a", "lat": 38.107281, "lon": 13.3377749, "horas": "", "web": ""}
+{"n": "Maqueda Bistrot", "tipo": "cafe", "dir": "", "lat": 38.1166416, "lon": 13.3609133, "horas": "", "web": ""}
+{"n": "Maracanà", "tipo": "restaurant", "dir": "Via Imperatore Federico", "lat": 38.1468551, "lon": 13.3535705, "horas": "", "web": ""}
+{"n": "Mare Pronto", "tipo": "seafood", "dir": "Via Cesare Battisti 35", "lat": 38.1100475, "lon": 13.3626872, "horas": "Tu-Sa 07:30-20:30; Su 08:00-13:30", "web": "https://m.facebook.com/100063744533665/"}
+{"n": "Marilyn", "tipo": "fast_food", "dir": "", "lat": 38.1104014, "lon": 13.3682088, "horas": "", "web": ""}
+{"n": "Marrakech", "tipo": "fast_food", "dir": "", "lat": 38.1113215, "lon": 13.3650338, "horas": "", "web": ""}
+{"n": "Massaro", "tipo": "cafe", "dir": "", "lat": 38.1275154, "lon": 13.3512909, "horas": "", "web": ""}
+{"n": "Massaro", "tipo": "cafe", "dir": "Via Ernesto Basile 26", "lat": 38.1070212, "lon": 13.3540883, "horas": "Mo-Su 06:00-22:00", "web": ""}
+{"n": "Mastri Vinai", "tipo": "wine", "dir": "Via Gaetano La Loggia 184", "lat": 38.1069561, "lon": 13.3329231, "horas": "", "web": ""}
+{"n": "Matri Mia Burger La Corte Dei Mangioni", "tipo": "restaurant", "dir": "", "lat": 38.1272816, "lon": 13.34872, "horas": "", "web": ""}
+{"n": "Maxi Bar", "tipo": "cafe", "dir": "Viale Regione Siciliana Sud Est 306", "lat": 38.1005768, "lon": 13.3319243, "horas": "Mo-Su 06:30-21:30", "web": ""}
+{"n": "Mazzini 30 Taverna", "tipo": "restaurant", "dir": "Via Giuseppe Mazzini 30", "lat": 38.1275217, "lon": 13.3556108, "horas": "Mo-Su 18:00-01:00", "web": ""}
+{"n": "McDonald's", "tipo": "fast_food", "dir": "", "lat": 38.1280802, "lon": 13.3288588, "horas": "", "web": ""}
+{"n": "McDonald's", "tipo": "fast_food", "dir": "", "lat": 38.1321851, "lon": 13.3421402, "horas": "Su-Th 10:00-23:00+; Fr,Sa 10:00-23:30+", "web": ""}
+{"n": "McDonald's", "tipo": "fast_food", "dir": "Piazza Giulio Cesare", "lat": 38.1096617, "lon": 13.3671657, "horas": "Mo-Tu 08:30-23:00; We 08:30-21:30; Th-Su 08:30-23:00", "web": "https://www.mcdonalds.it/ristorante/sicilia/palermo/palermo-stazione"}
+{"n": "McDonald's", "tipo": "fast_food", "dir": "", "lat": 38.124737, "lon": 13.3570733, "horas": "", "web": ""}
+{"n": "McDonald's", "tipo": "fast_food", "dir": "106", "lat": 38.1629644, "lon": 13.3124926, "horas": "Mo-Th,Su 10:30-24:00; Fr-Sa 10:30-24:30", "web": ""}
+{"n": "Medioriente Kebab", "tipo": "restaurant", "dir": "", "lat": 38.121065, "lon": 13.3601753, "horas": "", "web": ""}
+{"n": "Mediterraneo Cafe", "tipo": "cafe", "dir": "Piazza Bologni 23", "lat": 38.1148623, "lon": 13.3599071, "horas": "", "web": ""}
+{"n": "Mensa", "tipo": "restaurant", "dir": "", "lat": 38.1041458, "lon": 13.3590836, "horas": "", "web": ""}
+{"n": "Mensa universitaria", "tipo": "restaurant", "dir": "", "lat": 38.1064217, "lon": 13.351929, "horas": "", "web": ""}
+{"n": "Meraviglie di Sicilia", "tipo": "gift", "dir": "Via Vittorio Emanuele", "lat": 38.1152889, "lon": 13.3606538, "horas": "Mo-Su 09:00-20:00", "web": ""}
+{"n": "Mercari Ballarò", "tipo": "marketplace", "dir": "", "lat": 38.1104901, "lon": 13.3636633, "horas": "", "web": ""}
+{"n": "Mercari del Capo", "tipo": "attraction", "dir": "Via Porta Carini", "lat": 38.1191474, "lon": 13.3537402, "horas": "", "web": ""}
+{"n": "Mercari do Ballaro", "tipo": "attraction", "dir": "Piazza Ballarò", "lat": 38.1118342, "lon": 13.3607601, "horas": "", "web": ""}
+{"n": "Mercatino Rionale di Villa Tasca", "tipo": "marketplace", "dir": "", "lat": 38.1018833, "lon": 13.3347614, "horas": "Th 06:30-16:00", "web": ""}
+{"n": "Mercatino Rionale di Villa Tasca", "tipo": "marketplace", "dir": "", "lat": 38.1013398, "lon": 13.3358353, "horas": "Th 06:30-16:00", "web": ""}
+{"n": "Mercatino rionale (sabato mattina)", "tipo": "marketplace", "dir": "", "lat": 38.0996739, "lon": 13.3244975, "horas": "", "web": ""}
+{"n": "Mercatino rionale di Via Titone", "tipo": "marketplace", "dir": "", "lat": 38.1066814, "lon": 13.3353648, "horas": "Mo 08:00 - 14:00", "web": ""}
+{"n": "Mercato Della Vucciria", "tipo": "marketplace", "dir": "Piazza Caracciolo", "lat": 38.1173828, "lon": 13.3637039, "horas": "Mo-Sa 07:00-20:00", "web": ""}
+{"n": "Mercato Ittico", "tipo": "marketplace", "dir": "", "lat": 38.1210098, "lon": 13.3668353, "horas": "", "web": ""}
+{"n": "Mercato alimentare all'aperto in via Montalbo", "tipo": "marketplace", "dir": "Via Montalbo 119", "lat": 38.1376958, "lon": 13.3609682, "horas": "", "web": ""}
+{"n": "Mercato del Capo", "tipo": "marketplace", "dir": "", "lat": 38.1186189, "lon": 13.3540701, "horas": "", "web": ""}
+{"n": "Mercatone della Carne", "tipo": "butcher", "dir": "Via Amilcare Barca 23", "lat": 38.1388015, "lon": 13.3629833, "horas": "", "web": ""}
+{"n": "Mida Lounge Bar Valdesi", "tipo": "bar", "dir": "Piazza Valdesi", "lat": 38.1971042, "lon": 13.3321885, "horas": "", "web": ""}
+{"n": "Miles Davis Jazz Club", "tipo": "bar", "dir": "Via Enrico Albanese 5", "lat": 38.1312476, "lon": 13.3572724, "horas": "", "web": ""}
+{"n": "Millegolosità", "tipo": "confectionery", "dir": "Via Papa Sergio Primo 51", "lat": 38.1528091, "lon": 13.3707213, "horas": "", "web": ""}
+{"n": "Millesuoli", "tipo": "wine", "dir": "", "lat": 38.1396502, "lon": 13.3444836, "horas": "", "web": ""}
+{"n": "Millesuoli Enoteca Siciliana", "tipo": "restaurant", "dir": "Via Sant'Alessandro 41", "lat": 38.1207512, "lon": 13.3642777, "horas": "Mo-Su 18:30-23:00", "web": "https://enoteca.millesuoli.it/"}
+{"n": "Minas Tirith", "tipo": "pub", "dir": "Via Principe di Scordia 152", "lat": 38.1269099, "lon": 13.3592632, "horas": "Mo,We,Th 16:00-01:00; Fr,Sa 16:00-03:00; Su 17:00-01:00", "web": "https://minas-tirith-irish-pub-coffee-house.business.site/"}
+{"n": "Mind House", "tipo": "pub", "dir": "Via San Lorenzo 273", "lat": 38.167018, "lon": 13.3159153, "horas": "", "web": ""}
+{"n": "Mini Bar", "tipo": "cafe", "dir": "Via Rocco Pirri 21", "lat": 38.1096424, "lon": 13.3681608, "horas": "Mo-Sa 06:00-19:00", "web": ""}
+{"n": "Minichello Frutti di Mare", "tipo": "restaurant", "dir": "", "lat": 38.1006528, "lon": 13.4015514, "horas": "", "web": ""}
+{"n": "Minà gastronomia", "tipo": "restaurant", "dir": "Via pannieri 26", "lat": 38.1170809, "lon": 13.3638382, "horas": "We-Su 12:00-22:00", "web": ""}
+{"n": "Miracolo", "tipo": "bar", "dir": "", "lat": 38.1179313, "lon": 13.3647161, "horas": "", "web": ""}
+{"n": "Mistral", "tipo": "cafe", "dir": "", "lat": 38.1651087, "lon": 13.3682339, "horas": "", "web": ""}
+{"n": "Modusvivendi", "tipo": "books", "dir": "Via Quintino Sella", "lat": 38.1269028, "lon": 13.3546984, "horas": "", "web": ""}
+{"n": "Moka Sushi Restaurant", "tipo": "restaurant", "dir": "Piazza Marina 32", "lat": 38.117078, "lon": 13.3681467, "horas": "", "web": ""}
+{"n": "Mokacafe", "tipo": "cafe", "dir": "", "lat": 38.1085876, "lon": 13.3672002, "horas": "Mo-Su 06:00-20:00", "web": ""}
+{"n": "Molo 53", "tipo": "restaurant", "dir": "", "lat": 38.123554, "lon": 13.369911, "horas": "Mo-Th 18:00-23:30; Fr-Su 11:00-23:30", "web": "https://www.molo53.it/"}
+{"n": "Moltivolti", "tipo": "restaurant", "dir": "Via San Giuseppe Mario Puglia 21", "lat": 38.1128745, "lon": 13.3593469, "horas": "Mo-Su 09:00-24:00", "web": ""}
+{"n": "Momenti Felici", "tipo": "gift", "dir": "Viale Maria Santissima Mediatrice 86/88", "lat": 38.1004985, "lon": 13.3331945, "horas": "Mo-Sa 09:00-13:00,16:30-19:30", "web": ""}
+{"n": "Mon Cafè dal 1961", "tipo": "cafe", "dir": "Via Principe di Scordia 146/154", "lat": 38.1267856, "lon": 13.359574, "horas": "Mo-Th 06:00-17:00; Fr 06:00-20:30; Sa 06:00-13:30, 16:30-20:30; Su 08:00-12:30, 16:30-20:30", "web": "https://www.moncafe1961.it"}
+{"n": "Monastero di Santa Caterina", "tipo": "building", "dir": "Piazza Bellini 1", "lat": 38.1155988, "lon": 13.3629841, "horas": "", "web": "https://www.monasterosantacaterina.com"}
+{"n": "Mondadori", "tipo": "books", "dir": "Via Roma 270", "lat": 38.1177704, "lon": 13.3628744, "horas": "", "web": ""}
+{"n": "Mondadori", "tipo": "books", "dir": "Via Mariano Stabile 233", "lat": 38.122174, "lon": 13.3554236, "horas": "", "web": "https://www.mondadoripointpalermo.it/"}
+{"n": "Mondadori", "tipo": "books", "dir": "Via San Lorenzo 288", "lat": 38.1653639, "lon": 13.3172873, "horas": "Mo-Su 10:00-23:00", "web": ""}
+{"n": "Monkey", "tipo": "bar", "dir": "Piazza Sant'Anna 19", "lat": 38.1149842, "lon": 13.3653171, "horas": "Tu-Sa 08:30-02:00; Mo off", "web": ""}
+{"n": "Monumento a Ignazio Florio", "tipo": "monument", "dir": "", "lat": 38.1248331, "lon": 13.3602192, "horas": "", "web": ""}
+{"n": "Monumento ai Caduti della lotta contro la mafia", "tipo": "monument", "dir": "", "lat": 38.1227592, "lon": 13.3647637, "horas": "", "web": ""}
+{"n": "Moon Indian", "tipo": "restaurant", "dir": "Via Giuseppe La Masa 2", "lat": 38.1247989, "lon": 13.3620429, "horas": "Mo-Su 11:30-15:00,17:00-24:00", "web": "https://moon-indianrestaurant.business.site"}
+{"n": "Mordi & Fuggi", "tipo": "fast_food", "dir": "Via Vittorio Emanuele 416", "lat": 38.1142745, "lon": 13.3581454, "horas": "", "web": ""}
+{"n": "Morettino", "tipo": "cafe", "dir": "Via Vittorio Emanuele 308", "lat": 38.1156351, "lon": 13.3616744, "horas": "Mo-Su 08:00-20:00", "web": "https://morettinocaffepalermo.it"}
+{"n": "Morettino Coffee Lab", "tipo": "cafe", "dir": "", "lat": 38.122993, "lon": 13.3698967, "horas": "", "web": ""}
+{"n": "Morgan's", "tipo": "pub", "dir": "Via Isidoro La Lumia 26b", "lat": 38.1271555, "lon": 13.3559076, "horas": "", "web": ""}
+{"n": "Mortadella & Gin Osteria Nonna Rita", "tipo": "pub", "dir": "Via Antonio Pacinotti 58,60", "lat": 38.1282583, "lon": 13.3359704, "horas": "Tu-Su 18:00-01:00", "web": ""}
+{"n": "Mudù", "tipo": "restaurant", "dir": "Via Enrico Albanese 24", "lat": 38.1311046, "lon": 13.3577291, "horas": "Mo-Sa 20:00-24:00; Su 12:30-15:00,20:00-24:00", "web": ""}
+{"n": "Mug", "tipo": "bar", "dir": "", "lat": 38.1157739, "lon": 13.3588422, "horas": "", "web": ""}
+{"n": "Multiservices", "tipo": "books", "dir": "Corso Tukory", "lat": 38.1077361, "lon": 13.3556307, "horas": "Mo-Fr 08:15-13:30,16:00-19:45; Sa 08:15-13:30", "web": "https://www.cartoleriamultiservices.it/"}
+{"n": "Mura delle Cattive", "tipo": "citywalls", "dir": "", "lat": 38.1193214, "lon": 13.3713451, "horas": "", "web": ""}
+{"n": "Mura delle Cattive", "tipo": "citywalls", "dir": "", "lat": 38.1182759, "lon": 13.3720294, "horas": "", "web": ""}
+{"n": "Museo Archeologico Regionale Antonio Salinas", "tipo": "museum", "dir": "Piazza All'Olivella 24", "lat": 38.1208995, "lon": 13.360791, "horas": "Tu-Sa 09:00-19:00,Su 09:00-13:00; Mo off", "web": "https://www.beniculturali.it/luogo/museo-archeologico-regionale-antonino-salinas"}
+{"n": "Museo Diocesano di Palermo (MUdiPA)", "tipo": "museum", "dir": "Via Matteo Bonello 2", "lat": 38.11373, "lon": 13.355544, "horas": "Mo-Sa 09:30-18:00; Su 10:00-18:00", "web": "https://www.museodiocesanopa.it/"}
+{"n": "Museo Giovanni Falcone e Paolo Borsellino", "tipo": "museum", "dir": "", "lat": 38.1182898, "lon": 13.3520405, "horas": "", "web": "https://www.progettolegalita.it/progetti/museo-falcone-e-borsellino-il-bunkerino/"}
+{"n": "Museo Regionale della Fotografia", "tipo": "museum", "dir": "Piazza Virgilio", "lat": 38.1235075, "lon": 13.3486544, "horas": "Tu-Sa 09:00-12:15; Su [1,3] 09:00-13:00; Mo off", "web": ""}
+{"n": "Museo d'Arte Contemporanea della Sicilia", "tipo": "museum", "dir": "", "lat": 38.1152216, "lon": 13.3598843, "horas": "Tu-Sa 09:00-18:30; Su 09:00-13:00", "web": ""}
+{"n": "Museo del Risorgimento Vittorio Emanuele Orlando", "tipo": "museum", "dir": "", "lat": 38.1194078, "lon": 13.3630909, "horas": "", "web": ""}
+{"n": "Museo dell'Osservatorio Astronomico", "tipo": "museum", "dir": "", "lat": 38.1114372, "lon": 13.3531724, "horas": "", "web": ""}
+{"n": "Museo delle maioliche \"Stanze al genio\"", "tipo": "museum", "dir": "Via Giuseppe Garibaldi 11", "lat": 38.1129109, "lon": 13.367352, "horas": "Tu-Fr 16:00-18:00; Sa 10:00-12:00; Su 10:30-11:30", "web": "https://www.stanzealgenio.it/"}
+{"n": "Museo di Geologia Gemmelaro", "tipo": "museum", "dir": "Corso Tukory 131", "lat": 38.1090313, "lon": 13.3594588, "horas": "Mo-Fr 09:00-13:00, 15:00-17:00; Sa 09:00-13:00", "web": "http://www.museogeologia.unipa.it/"}
+{"n": "Museo di Mineralogia", "tipo": "museum", "dir": "", "lat": 38.1102465, "lon": 13.3734204, "horas": "", "web": ""}
+{"n": "Museo di Palazzo Mirto", "tipo": "museum", "dir": "", "lat": 38.1165506, "lon": 13.3682238, "horas": "", "web": ""}
+{"n": "Museo di Zoologia Doderlein", "tipo": "museum", "dir": "Via Archirafi 16", "lat": 38.1121922, "lon": 13.3719164, "horas": "", "web": ""}
+{"n": "Museo etnografico siciliano Giuseppe Pitrè", "tipo": "museum", "dir": "", "lat": 38.1669714, "lon": 13.3308361, "horas": "", "web": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=21&id=185"}
+{"n": "Museo internazionale delle marionette Antonio Pasqualino", "tipo": "museum", "dir": "Piazzetta Antonio Pasqualino 5", "lat": 38.1185396, "lon": 13.3705559, "horas": "Mo,Su 10:00-14:00; Tu-Sa 10:00-18:00", "web": "http://museomarionettepalermo.it/"}
+{"n": "Museo storico dei motori e dei meccanismi", "tipo": "museum", "dir": "Viale delle Scienze", "lat": 38.1043965, "lon": 13.3470991, "horas": "Mo-Fr 09:00-15:00", "web": "https://www.museomotori.unipa.it/"}
+{"n": "Mínimo Bistrot", "tipo": "cafe", "dir": "Via Giovanni Meli 31", "lat": 38.1199651, "lon": 13.3630169, "horas": "", "web": "https://www.minimbistrot.it/"}
+{"n": "NOVA food pairing", "tipo": "restaurant", "dir": "Via Materassai 72", "lat": 38.1191799, "lon": 13.3648163, "horas": "", "web": "https://novafoodpairing.it/"}
+{"n": "NOZ", "tipo": "cafe", "dir": "", "lat": 38.1172437, "lon": 13.3388382, "horas": "", "web": ""}
+{"n": "Na Za Teresa", "tipo": "fast_food", "dir": "", "lat": 38.114711, "lon": 13.3457065, "horas": "", "web": ""}
+{"n": "Naif", "tipo": "restaurant", "dir": "Via Vann'antò 17", "lat": 38.135184, "lon": 13.3447693, "horas": "", "web": ""}
+{"n": "Nalù Caffé e Cucina", "tipo": "bar", "dir": "Via Uditore 2B", "lat": 38.1261261, "lon": 13.3289867, "horas": "Mo-Sa 07:00-20:00", "web": ""}
+{"n": "Natural'è", "tipo": "restaurant", "dir": "Via Paolo Paternostro 7", "lat": 38.123617, "lon": 13.3540279, "horas": "", "web": "https://it-it.facebook.com/pages/Natural%C3%A8/368135239876558"}
+{"n": "Nauto", "tipo": "bar", "dir": "Piazza Capitaneria di Porto", "lat": 38.1207068, "lon": 13.371377, "horas": "PH,Sa,Su 09:00-19:00", "web": "https://www.nautopalermo.it/"}
+{"n": "Necropoli cristiana", "tipo": "ruins", "dir": "", "lat": 38.1122559, "lon": 13.3559163, "horas": "", "web": ""}
+{"n": "Necropoli punica", "tipo": "archaeological_site", "dir": "", "lat": 38.1089184, "lon": 13.3450814, "horas": "", "web": ""}
+{"n": "Negozio della carne - Marco Zito", "tipo": "butcher", "dir": "", "lat": 38.1238792, "lon": 13.3488519, "horas": "", "web": ""}
+{"n": "Nero Miciok cat cafe", "tipo": "cafe", "dir": "Via Generale Giuseppe Arimondi 71", "lat": 38.1370153, "lon": 13.3524488, "horas": "", "web": "https://www.facebook.com/neromiciok/"}
+{"n": "New Art drink & food", "tipo": "bar", "dir": "Via Alloro 110", "lat": 38.1149859, "lon": 13.3666803, "horas": "Su-Th 07:30-01:00, Fr,Sa 07:30-04:00", "web": ""}
+{"n": "New Garden", "tipo": "cafe", "dir": "", "lat": 38.0968014, "lon": 13.3152444, "horas": "", "web": ""}
+{"n": "New Paradise", "tipo": "pastry", "dir": "Via Giovanni Campolo 7", "lat": 38.1282109, "lon": 13.3338156, "horas": "", "web": "https://new-paradise.it"}
+{"n": "NiRò PoetaCoffeeLab", "tipo": "cafe", "dir": "Via S. Italo Albanese 12-14-16", "lat": 38.1208053, "lon": 13.362236, "horas": "Mo-Su,PH 07:30-21:00", "web": "https://niropoetacoffeelab.it/"}
+{"n": "Nicola Balcescu", "tipo": "memorial", "dir": "", "lat": 38.1180401, "lon": 13.368866, "horas": "", "web": ""}
+{"n": "Nicolosi Coffee & Food", "tipo": "cafe", "dir": "Via Ugo La Malfa 115", "lat": 38.1631684, "lon": 13.3143982, "horas": "", "web": ""}
+{"n": "Nino 'u Ballerino", "tipo": "fast_food", "dir": "Corso Finocchiaro Aprile 76,78", "lat": 38.1186953, "lon": 13.3490798, "horas": "", "web": "https://ninouballerino.it/"}
+{"n": "Nino ù Ballerino", "tipo": "fast_food", "dir": "Corso Calatafimi", "lat": 38.111607, "lon": 13.3517347, "horas": "", "web": "https://ninouballerino.it"}
+{"n": "Nni Franco u' Vastiddaru", "tipo": "fast_food", "dir": "Piazza Marina 2", "lat": 38.1178795, "lon": 13.3671013, "horas": "Mo-Su 08:00-01:00", "web": ""}
+{"n": "No Mafia Memorial", "tipo": "museum", "dir": "", "lat": 38.1152749, "lon": 13.3602596, "horas": "", "web": ""}
+{"n": "Non solo carne", "tipo": "butcher", "dir": "", "lat": 38.1265086, "lon": 13.3511953, "horas": "", "web": ""}
+{"n": "NonnAngé", "tipo": "pastry", "dir": "Via Sant'Agostino 11", "lat": 38.1183159, "lon": 13.3593251, "horas": "Mo-Sa 10:00-15:00", "web": ""}
+{"n": "Nonnino", "tipo": "ice_cream", "dir": "", "lat": 38.118856, "lon": 13.3623296, "horas": "", "web": ""}
+{"n": "Note di Gusto", "tipo": "restaurant", "dir": "", "lat": 38.100366, "lon": 13.3207052, "horas": "", "web": ""}
+{"n": "Nu Figghiu e Niputi ru' zu' Ginu", "tipo": "fast_food", "dir": "Via Giuseppe Pitrè 143", "lat": 38.1106168, "lon": 13.33058, "horas": "", "web": ""}
+{"n": "N’Amuri Sicilian Store", "tipo": "deli", "dir": "", "lat": 38.1141317, "lon": 13.3574449, "horas": "", "web": ""}
+{"n": "Oasi Bar", "tipo": "cafe", "dir": "", "lat": 38.1236818, "lon": 13.3613509, "horas": "", "web": ""}
+{"n": "Obelisco", "tipo": "memorial", "dir": "", "lat": 38.1151724, "lon": 13.375991, "horas": "", "web": ""}
+{"n": "Obelisco", "tipo": "memorial", "dir": "", "lat": 38.110653, "lon": 13.351059, "horas": "", "web": ""}
+{"n": "Obelisco alle Tredici Vittime del 14 Aprile 1860 - Rivolta della Gancia", "tipo": "monument", "dir": "", "lat": 38.1223669, "lon": 13.364638, "horas": "", "web": ""}
+{"n": "Oceania", "tipo": "restaurant", "dir": "", "lat": 38.1311414, "lon": 13.3329116, "horas": "", "web": ""}
+{"n": "Officina Di Dio", "tipo": "pub", "dir": "", "lat": 38.1268913, "lon": 13.3569652, "horas": "", "web": ""}
+{"n": "Oishi", "tipo": "restaurant", "dir": "Via Camillo Benso Conte di Cavour 149", "lat": 38.1215787, "lon": 13.3583754, "horas": "Mo-Su 12:00-15:30,19:00-23:30", "web": ""}
+{"n": "Old Wild West", "tipo": "restaurant", "dir": "", "lat": 38.1841301, "lon": 13.3082867, "horas": "", "web": ""}
+{"n": "Onda Blu", "tipo": "seafood", "dir": "Via Carmelo Onorato", "lat": 38.1072552, "lon": 13.3466806, "horas": "", "web": ""}
+{"n": "Orocolato", "tipo": "bar", "dir": "Via Giuseppe Alessi 4", "lat": 38.1400485, "lon": 13.3491272, "horas": "", "web": ""}
+{"n": "Osaki Restaurant Palermo", "tipo": "restaurant", "dir": "Corso Calatafimi 691", "lat": 38.1029729, "lon": 13.3296598, "horas": "Mo-Th,Su 12:00-15:30,19:00-23:00; Fr,Sa 12:00-15:30,19:00-23:30", "web": ""}
+{"n": "Oste dello Stabile", "tipo": "restaurant", "dir": "Via Mariano Stabile 39", "lat": 38.1247171, "lon": 13.3619201, "horas": "", "web": "https://www.ostedellostabile.it/"}
+{"n": "Osteria Alivàru", "tipo": "restaurant", "dir": "", "lat": 38.1145214, "lon": 13.3709764, "horas": "", "web": ""}
+{"n": "Osteria Ballaro", "tipo": "restaurant", "dir": "", "lat": 38.1159675, "lon": 13.3654403, "horas": "", "web": ""}
+{"n": "Osteria Lo Bianco", "tipo": "restaurant", "dir": "Via Belgio 41/49", "lat": 38.151197, "lon": 13.3299363, "horas": "", "web": ""}
+{"n": "Osteria Mangia & Bevi", "tipo": "restaurant", "dir": "Largo Cavalieri di Malta 18", "lat": 38.1200157, "lon": 13.3639305, "horas": "", "web": ""}
+{"n": "Osteria Mercede", "tipo": "restaurant", "dir": "Via Pignatelli Aragona", "lat": 38.1208315, "lon": 13.3556292, "horas": "", "web": ""}
+{"n": "Osteria Mercede", "tipo": "restaurant", "dir": "Via Sammartino 1a", "lat": 38.1229791, "lon": 13.3511809, "horas": "", "web": ""}
+{"n": "Osteria Nanna Mica", "tipo": "restaurant", "dir": "", "lat": 38.116826, "lon": 13.3530041, "horas": "", "web": ""}
+{"n": "Osteria Nonna Dora", "tipo": "restaurant", "dir": "Piazza Colonna 7/8", "lat": 38.1216544, "lon": 13.361617, "horas": "", "web": ""}
+{"n": "Osteria Norma", "tipo": "restaurant", "dir": "Via Maqueda 339", "lat": 38.1183647, "lon": 13.3598135, "horas": "", "web": "https://osteria-norma.localoria.com/"}
+{"n": "Osteria Pane E Alivi", "tipo": "restaurant", "dir": "Piazza Sant'Onofrio 17", "lat": 38.1174293, "lon": 13.3586392, "horas": "Th-Tu 19:30-23:30", "web": ""}
+{"n": "Osteria Pantelleria ai Cavalieri di Malta", "tipo": "restaurant", "dir": "Via Pantelleria 24", "lat": 38.1198709, "lon": 13.3642571, "horas": "", "web": ""}
+{"n": "Osteria Pizzeria Re Borbone", "tipo": "restaurant", "dir": "Piazzetta Bagnasco 8", "lat": 38.1233693, "lon": 13.3554881, "horas": "", "web": ""}
+{"n": "Osteria Sciapò", "tipo": "restaurant", "dir": "Via Giuseppe La Masa 11", "lat": 38.1251952, "lon": 13.3619961, "horas": "", "web": ""}
+{"n": "Osteria SpaccaPalermo", "tipo": "restaurant", "dir": "", "lat": 38.1280818, "lon": 13.3588314, "horas": "", "web": ""}
+{"n": "Osteria Trabucco", "tipo": "restaurant", "dir": "Via Bottai 24", "lat": 38.1174527, "lon": 13.3674866, "horas": "", "web": ""}
+{"n": "Osteria dei Vespri", "tipo": "restaurant", "dir": "", "lat": 38.1146708, "lon": 13.365816, "horas": "", "web": "http://www.osteriadeivespri.it/"}
+{"n": "Osteria lo Bianco", "tipo": "restaurant", "dir": "", "lat": 38.1254974, "lon": 13.3588911, "horas": "", "web": ""}
+{"n": "Otto Breakfast and Grill", "tipo": "restaurant", "dir": "", "lat": 38.1195482, "lon": 13.3588457, "horas": "", "web": ""}
+{"n": "P.S. Gastronomia Polleria", "tipo": "fast_food", "dir": "Viale Maria Santissima Mediatrice 9", "lat": 38.1010444, "lon": 13.3336307, "horas": "", "web": ""}
+{"n": "PIZZARÉ", "tipo": "restaurant", "dir": "Via Sant'Agostino 206", "lat": 38.1177097, "lon": 13.3549922, "horas": "Tu-Th 13:00-17:00, 19:00-23:30; Fr-Sa 13:00-17:00, 19:00-00:00; Su 18:00-00:00", "web": ""}
+{"n": "PPP Burger", "tipo": "fast_food", "dir": "Piazza San Francesco di Paola 49", "lat": 38.1215153, "lon": 13.3536119, "horas": "", "web": "https://pregiataputiapalermitana.com/"}
+{"n": "Padre Pio", "tipo": "memorial", "dir": "", "lat": 38.1146252, "lon": 13.3690483, "horas": "", "web": ""}
+{"n": "Palazzo Alliata Di Villafranca", "tipo": "building", "dir": "", "lat": 38.1145038, "lon": 13.3600199, "horas": "", "web": ""}
+{"n": "Palazzo Arcivescovile", "tipo": "yes", "dir": "", "lat": 38.1136661, "lon": 13.3551583, "horas": "", "web": ""}
+{"n": "Palazzo Butera", "tipo": "museum", "dir": "8", "lat": 38.1187828, "lon": 13.3710741, "horas": "Tu-Su 10:00-20:00", "web": "https://www.palazzobutera.it/"}
+{"n": "Palazzo Chiaramonte-Steri", "tipo": "museum", "dir": "Piazza Marina", "lat": 38.1175826, "lon": 13.3701318, "horas": "Tu-Sa 10:00-19:00", "web": "http://www.musei.unipa.it/carceri.html"}
+{"n": "Palazzo Francavilla", "tipo": "building", "dir": "Via Ruggero Settimo 8", "lat": 38.1213407, "lon": 13.3574036, "horas": "", "web": ""}
+{"n": "Palazzo Galletti", "tipo": "heritage", "dir": "Piazza Marina 46", "lat": 38.1169513, "lon": 13.3694672, "horas": "", "web": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=95"}
+{"n": "Palazzo Jung", "tipo": "heritage", "dir": "", "lat": 38.1130508, "lon": 13.371229, "horas": "", "web": ""}
+{"n": "Palazzo Sambuca", "tipo": "restaurant", "dir": "Via Alloro 26", "lat": 38.1160872, "lon": 13.3695039, "horas": "Mo-Sa 12:00-15:00,19:00-23:00", "web": ""}
+{"n": "Palazzo Zito", "tipo": "museum", "dir": "Via della Libertà 52", "lat": 38.1344399, "lon": 13.3489259, "horas": "Mar 01-Oct 31 Mo-Su 09:30-19:30; Nov 01-Feb 28 Mo-We 08:30-13:30, Th-Su 14:30-19:30; Tu off; Dec 25 off; Jan 01 14:30-19:00", "web": "https://www.villazito.it/"}
+{"n": "Palazzo dei Normanni", "tipo": "attraction", "dir": "Piazza del Parlamento 1", "lat": 38.1112051, "lon": 13.3533944, "horas": "Mo-Sa 08:15-17:45; Su 08:15-13:00", "web": "https://www.federicosecondo.org/palazzo-reale-2/"}
+{"n": "Palchetto della Musica", "tipo": "yes", "dir": "", "lat": 38.1174079, "lon": 13.3729927, "horas": "", "web": ""}
+{"n": "Palchetto della musica", "tipo": "monument", "dir": "", "lat": 38.1174157, "lon": 13.3730138, "horas": "", "web": ""}
+{"n": "Palermo Home Restaurant", "tipo": "restaurant", "dir": "Via Giacomo Aricò", "lat": 38.1346561, "lon": 13.3230404, "horas": "", "web": "http://www.palermohomerestaurant.com"}
+{"n": "Palermo Store Café", "tipo": "cafe", "dir": "Via Maqueda 403", "lat": 38.1193825, "lon": 13.3591585, "horas": "", "web": ""}
+{"n": "Palermo view", "tipo": "viewpoint", "dir": "", "lat": 38.1522196, "lon": 13.3608301, "horas": "", "web": ""}
+{"n": "Panaro", "tipo": "fast_food", "dir": "Via Maqueda 288", "lat": 38.1181492, "lon": 13.3597344, "horas": "", "web": ""}
+{"n": "Pane e Caffè", "tipo": "bar", "dir": "Via Empedocle Restivo 144", "lat": 38.1474964, "lon": 13.3337479, "horas": "", "web": ""}
+{"n": "Pane e pizza", "tipo": "bakery", "dir": "Via Autonomia Siciliana", "lat": 38.141856, "lon": 13.3535448, "horas": "Mo-Sa 09:00-20:00", "web": ""}
+{"n": "Panificio", "tipo": "bakery", "dir": "", "lat": 38.1005612, "lon": 13.3717817, "horas": "", "web": ""}
+{"n": "Panificio A. Leto", "tipo": "bakery", "dir": "Via Palmerino 52e", "lat": 38.0986682, "lon": 13.3355209, "horas": "", "web": ""}
+{"n": "Panificio Abbate", "tipo": "bakery", "dir": "Via Giuseppe Pollaci 22", "lat": 38.10359, "lon": 13.3295041, "horas": "", "web": ""}
+{"n": "Panificio Abbate", "tipo": "bakery", "dir": "Via Giuseppe Pitrè 148", "lat": 38.1104388, "lon": 13.3263907, "horas": "", "web": ""}
+{"n": "Panificio Accardi", "tipo": "bakery", "dir": "", "lat": 38.1258912, "lon": 13.3130263, "horas": "", "web": ""}
+{"n": "Panificio Anastasi Salvatore", "tipo": "bakery", "dir": "", "lat": 38.1105777, "lon": 13.3344745, "horas": "", "web": ""}
+{"n": "Panificio Angelini", "tipo": "bakery", "dir": "Via Cappuccini", "lat": 38.1112096, "lon": 13.3488342, "horas": "", "web": ""}
+{"n": "Panificio Biondo", "tipo": "bakery", "dir": "Piazza Pietro Micca 16", "lat": 38.1095543, "lon": 13.3086445, "horas": "", "web": ""}
+{"n": "Panificio Bonomolo Alessandra", "tipo": "bakery", "dir": "Via Porta Carini 18", "lat": 38.117883, "lon": 13.354504, "horas": "", "web": ""}
+{"n": "Panificio Cangemi", "tipo": "bakery", "dir": "", "lat": 38.093954, "lon": 13.307907, "horas": "", "web": ""}
+{"n": "Panificio Cannatella", "tipo": "bakery", "dir": "Via Giuseppe Pitrè 98", "lat": 38.1104042, "lon": 13.3290165, "horas": "", "web": ""}
+{"n": "Panificio Carella", "tipo": "bakery", "dir": "", "lat": 38.1174805, "lon": 13.363843, "horas": "", "web": ""}
+{"n": "Panificio Cernigliaro", "tipo": "bakery", "dir": "", "lat": 38.1300238, "lon": 13.3582802, "horas": "", "web": ""}
+{"n": "Panificio Costa", "tipo": "bakery", "dir": "", "lat": 38.1392065, "lon": 13.3136912, "horas": "", "web": ""}
+{"n": "Panificio D'Amico - Golosità da forno", "tipo": "bakery", "dir": "Via Pietro Platania 43,45", "lat": 38.099657, "lon": 13.3338957, "horas": "Mo-Sa 04:30-14:30,16:30-20:30; Su 08:00-13:30", "web": ""}
+{"n": "Panificio D'Amico Rosario", "tipo": "bakery", "dir": "21", "lat": 38.1071285, "lon": 13.3808825, "horas": "", "web": ""}
+{"n": "Panificio D'amico", "tipo": "bakery", "dir": "Via Carmelo Trasselli 20", "lat": 38.1056341, "lon": 13.3392252, "horas": "", "web": ""}
+{"n": "Panificio De Simone", "tipo": "cafe", "dir": "", "lat": 38.1029975, "lon": 13.3271453, "horas": "", "web": ""}
+{"n": "Panificio Di Marco", "tipo": "bakery", "dir": "", "lat": 38.1223587, "lon": 13.3444555, "horas": "", "web": ""}
+{"n": "Panificio Figli Fiorentino", "tipo": "bakery", "dir": "Via Rocco Jemma", "lat": 38.1039113, "lon": 13.3644649, "horas": "", "web": ""}
+{"n": "Panificio Fratelli Lattuca", "tipo": "bakery", "dir": "Corso Pisani", "lat": 38.1086637, "lon": 13.34915, "horas": "", "web": ""}
+{"n": "Panificio Fratelli Zappa", "tipo": "bakery", "dir": "", "lat": 38.1137671, "lon": 13.3465546, "horas": "Mo-Sa 07:30-20:45; Su 07:30-13:30", "web": ""}
+{"n": "Panificio Freschi", "tipo": "bakery", "dir": "Via Guido Jung 3A/B", "lat": 38.1419737, "lon": 13.363258, "horas": "Mo-Sa 07:30-20:30; Su 07:30-13:30", "web": ""}
+{"n": "Panificio Frusteri", "tipo": "bakery", "dir": "Via Oreto", "lat": 38.1062749, "lon": 13.3676738, "horas": "", "web": ""}
+{"n": "Panificio Garofalo", "tipo": "bakery", "dir": "Via G. Stazzone 8", "lat": 38.1337344, "lon": 13.3234886, "horas": "", "web": ""}
+{"n": "Panificio Ingrassia", "tipo": "bakery", "dir": "Via Dante 42", "lat": 38.1238604, "lon": 13.3516678, "horas": "", "web": ""}
+{"n": "Panificio Le Sette Stelle di Priolo Giuseppe", "tipo": "bakery", "dir": "", "lat": 38.123503, "lon": 13.3103266, "horas": "", "web": ""}
+{"n": "Panificio Luzio", "tipo": "bakery", "dir": "", "lat": 38.110669, "lon": 13.37115, "horas": "Mo-Sa 07:30-15:00,16:30-20:30; Su 07:30-14:00", "web": ""}
+{"n": "Panificio Ottavio Guccione", "tipo": "bakery", "dir": "Via Giuseppe Pipitone Federico 63", "lat": 38.1359393, "lon": 13.345403, "horas": "", "web": ""}
+{"n": "Panificio Pan D'oro", "tipo": "bakery", "dir": "", "lat": 38.1335216, "lon": 13.3448183, "horas": "", "web": ""}
+{"n": "Panificio Pensabene Giuseppe", "tipo": "bakery", "dir": "", "lat": 38.1109422, "lon": 13.35535, "horas": "", "web": ""}
+{"n": "Panificio Pirrotta", "tipo": "bakery", "dir": "", "lat": 38.1308999, "lon": 13.3440783, "horas": "", "web": ""}
+{"n": "Panificio Pizzo", "tipo": "bakery", "dir": "Via Belgio 67", "lat": 38.1509254, "lon": 13.3294864, "horas": "", "web": ""}
+{"n": "Panificio Polizzi", "tipo": "bakery", "dir": "", "lat": 38.1226953, "lon": 13.3505014, "horas": "", "web": ""}
+{"n": "Panificio Puccio", "tipo": "bakery", "dir": "", "lat": 38.136818, "lon": 13.3519586, "horas": "Mo-Sa 08:00-21:30; Su 08:00-13:30", "web": ""}
+{"n": "Panificio Puccio Diego", "tipo": "bakery", "dir": "Via Volturno 37", "lat": 38.1198614, "lon": 13.3548221, "horas": "", "web": ""}
+{"n": "Panificio S. Morello", "tipo": "bakery", "dir": "", "lat": 38.1175445, "lon": 13.3544828, "horas": "", "web": ""}
+{"n": "Panificio Scalavino", "tipo": "bakery", "dir": "Corso Calatafimi", "lat": 38.1071991, "lon": 13.3401993, "horas": "", "web": ""}
+{"n": "Panificio Sclafani", "tipo": "bakery", "dir": "Via Giuseppe Mulè 6", "lat": 38.1024821, "lon": 13.3361864, "horas": "", "web": ""}
+{"n": "Panificio Sclafani Giuseppe e Figli", "tipo": "bakery", "dir": "Viale Regione Siciliana Sud Est 218", "lat": 38.1012833, "lon": 13.3312876, "horas": "", "web": ""}
+{"n": "Panificio Spinnato", "tipo": "bakery", "dir": "Via Giuseppe Arcoleo 36", "lat": 38.1062492, "lon": 13.3334274, "horas": "", "web": ""}
+{"n": "Panificio Velardi", "tipo": "bakery", "dir": "Via Vittorio Emanuele 159-161", "lat": 38.1173938, "lon": 13.3654326, "horas": "Mo-Sa 09:00-20:00; Su 09:00-14:00; PH off", "web": ""}
+{"n": "Panificio Vercio Pietro", "tipo": "bakery", "dir": "Via Porta di Castro 24", "lat": 38.1121217, "lon": 13.3595738, "horas": "", "web": ""}
+{"n": "Panificio dell'Alloro", "tipo": "bakery", "dir": "", "lat": 38.1150492, "lon": 13.3672303, "horas": "", "web": ""}
+{"n": "Panificio e panelle da Vittorio", "tipo": "bakery", "dir": "", "lat": 38.1065678, "lon": 13.3842357, "horas": "", "web": ""}
+{"n": "Panineria Da Spirito", "tipo": "fast_food", "dir": "", "lat": 38.1134705, "lon": 13.343068, "horas": "", "web": ""}
+{"n": "Panineria Santa Rosalia", "tipo": "fast_food", "dir": "", "lat": 38.1161925, "lon": 13.3744666, "horas": "", "web": ""}
+{"n": "Panini Club", "tipo": "cafe", "dir": "Corso dei Mille 69", "lat": 38.1108713, "lon": 13.3686641, "horas": "", "web": ""}
+{"n": "Pantharé", "tipo": "restaurant", "dir": "", "lat": 38.125185, "lon": 13.3601322, "horas": "", "web": "https://www.panthare.it/"}
+{"n": "Papyrus", "tipo": "restaurant", "dir": "Piazza Papireto 15", "lat": 38.1152154, "lon": 13.3541321, "horas": "Su-Fr 11:45-23:00; Sa 11:45-23:59", "web": ""}
+{"n": "Passami U Coppu", "tipo": "fast_food", "dir": "Via Maqueda", "lat": 38.1172402, "lon": 13.3603543, "horas": "", "web": ""}
+{"n": "Passami Ù Coppu", "tipo": "cafe", "dir": "", "lat": 38.1227609, "lon": 13.3695768, "horas": "", "web": ""}
+{"n": "Passani Ù Coppu", "tipo": "fast_food", "dir": "", "lat": 38.1167186, "lon": 13.3636677, "horas": "Tu-Th,Su 09:30-24:00, Fr 10:00-02:00, Sa 10:00-03:00; Mo off", "web": ""}
+{"n": "Pastari Food", "tipo": "restaurant", "dir": "", "lat": 38.1211389, "lon": 13.3593716, "horas": "", "web": ""}
+{"n": "Pasticceria Alba", "tipo": "pastry", "dir": "Piazza Don Bosco 7c", "lat": 38.1437059, "lon": 13.3452544, "horas": "", "web": ""}
+{"n": "Pasticceria Albicocco Vincenzo", "tipo": "pastry", "dir": "Via Carmelo Trasselli 34", "lat": 38.1048868, "lon": 13.339729, "horas": "Mo-Su 06:00-21:00", "web": ""}
+{"n": "Pasticceria Cappello", "tipo": "confectionery", "dir": "Via Colonna Rotta 68", "lat": 38.1121405, "lon": 13.3502492, "horas": "", "web": "https://www.pasticceriacappello.it/"}
+{"n": "Pasticceria Citarda", "tipo": "pastry", "dir": "Via Cipressi 36", "lat": 38.1145365, "lon": 13.3458228, "horas": "Mo-Su 06:00-21:00", "web": ""}
+{"n": "Pasticceria Di Maio", "tipo": "pastry", "dir": "", "lat": 38.123437, "lon": 13.3102373, "horas": "", "web": ""}
+{"n": "Pasticceria Jasmine", "tipo": "pastry", "dir": "", "lat": 38.1106429, "lon": 13.3393243, "horas": "", "web": ""}
+{"n": "Pasticceria Matteo Albicocco", "tipo": "pastry", "dir": "Via Giuseppe Pagano 42", "lat": 38.1057976, "lon": 13.3318562, "horas": "", "web": ""}
+{"n": "Pasticceria Mediatrice", "tipo": "pastry", "dir": "Piazza Barbarino Costanzo 22", "lat": 38.1006035, "lon": 13.334594, "horas": "Tu-Sa 06:00-00:00; Su 06:00-24:00", "web": ""}
+{"n": "Pasticceria Oscar 1965", "tipo": "pastry", "dir": "Via Marino Migliaccio 39", "lat": 38.128834, "lon": 13.3324534, "horas": "Mo-Fr,Su 07:00-22:00; Sa 07:00-24:00", "web": "https://oscar1965.com"}
+{"n": "Pasticceria Panificio Badagliaca Eleonora", "tipo": "bakery", "dir": "Via Catania 40", "lat": 38.128136, "lon": 13.3502959, "horas": "Mo-Sa 07:00-21:30; Su 09:00-14:00", "web": ""}
+{"n": "Pasticceria Salvo Albicocco", "tipo": "pastry", "dir": "Viale Regione Siciliana Sud Est 258", "lat": 38.1009994, "lon": 13.3315, "horas": "", "web": ""}
+{"n": "Pasticceria Salvo Albicocco", "tipo": "cafe", "dir": "", "lat": 38.0999515, "lon": 13.3222538, "horas": "", "web": ""}
+{"n": "Pasticceria San Lorenzo", "tipo": "cafe", "dir": "", "lat": 38.1668384, "lon": 13.3156835, "horas": "", "web": ""}
+{"n": "Pastory", "tipo": "restaurant", "dir": "Via Sammartino", "lat": 38.1234729, "lon": 13.3509076, "horas": "", "web": ""}
+{"n": "Patrono macelleria e steakhouse", "tipo": "butcher", "dir": "Viale Maria Santissima Mediatrice 5", "lat": 38.1010812, "lon": 13.3337226, "horas": "", "web": ""}
+{"n": "Pecoraro", "tipo": "bakery", "dir": "", "lat": 38.1208632, "lon": 13.3328592, "horas": "", "web": ""}
+{"n": "Pedro’s Coffee & Food", "tipo": "restaurant", "dir": "Via Maqueda 345", "lat": 38.1184714, "lon": 13.35973, "horas": "Mo-Th 07:30-00:00; Fr-Su 07:30-01:00", "web": ""}
+{"n": "Pennino3", "tipo": "butcher", "dir": "", "lat": 38.1297041, "lon": 13.3578343, "horas": "", "web": ""}
+{"n": "Pescato", "tipo": "fast_food", "dir": "Via Nicolò Gallo 7", "lat": 38.1259887, "lon": 13.3559773, "horas": "", "web": ""}
+{"n": "Pescheria", "tipo": "restaurant", "dir": "Via San Lorenzo 288", "lat": 38.1650791, "lon": 13.3174211, "horas": "Mo-Su 10:00-15:00,18:00-23:00", "web": "https://www.sanlorenzomercato.it/bottega/pescheria/"}
+{"n": "Pescheria Camarda", "tipo": "seafood", "dir": "", "lat": 38.12589, "lon": 13.3129165, "horas": "", "web": ""}
+{"n": "Pescheria Europa", "tipo": "seafood", "dir": "Corso Finocchiaro Aprile 80", "lat": 38.1186983, "lon": 13.3490145, "horas": "", "web": "https://www.pescheriaeuropa.it/"}
+{"n": "Pescheria Francesco Viola", "tipo": "seafood", "dir": "Corso Calatafimi 599", "lat": 38.1047159, "lon": 13.334016, "horas": "Mo-Sa 07:00-14:30, 16:00-20:00", "web": ""}
+{"n": "Pescheria Sampino", "tipo": "seafood", "dir": "", "lat": 38.1302655, "lon": 13.338599, "horas": "", "web": ""}
+{"n": "Pescheria Scardino", "tipo": "seafood", "dir": "", "lat": 38.100328, "lon": 13.3232173, "horas": "", "web": ""}
+{"n": "Pescheria da Enzo", "tipo": "seafood", "dir": "", "lat": 38.1066956, "lon": 13.3396048, "horas": "", "web": ""}
+{"n": "Pescheria del Golfo - Cosenza", "tipo": "seafood", "dir": "Viale Maria Santissima Mediatrice 29", "lat": 38.1009165, "lon": 13.3332825, "horas": "", "web": ""}
+{"n": "Peterland Hamburgeria", "tipo": "fast_food", "dir": "Piazza Rivoluzione 11", "lat": 38.1143399, "lon": 13.3664841, "horas": "", "web": ""}
+{"n": "Piacere Espresso", "tipo": "cafe", "dir": "", "lat": 38.1453199, "lon": 13.3153624, "horas": "", "web": ""}
+{"n": "Pinelli Angelo", "tipo": "butcher", "dir": "Via Carmelo Onorato", "lat": 38.1074063, "lon": 13.3465877, "horas": "", "web": ""}
+{"n": "Pirtusiddu", "tipo": "bar", "dir": "", "lat": 38.1172776, "lon": 13.3638729, "horas": "", "web": ""}
+{"n": "Pizza Club da Tonino", "tipo": "restaurant", "dir": "Via Palmerino 54v", "lat": 38.0983601, "lon": 13.3349286, "horas": "Mo-Su 10:00 - 23:30", "web": "https://pizza-club-da-tonino.it/"}
+{"n": "Pizza Factory", "tipo": "fast_food", "dir": "", "lat": 38.1224036, "lon": 13.3536734, "horas": "", "web": ""}
+{"n": "Pizza Goethe", "tipo": "fast_food", "dir": "", "lat": 38.1197483, "lon": 13.3506128, "horas": "", "web": ""}
+{"n": "Pizza Uno", "tipo": "restaurant", "dir": "", "lat": 38.1240546, "lon": 13.3505693, "horas": "", "web": ""}
+{"n": "Pizza Uno", "tipo": "restaurant", "dir": "", "lat": 38.140693, "lon": 13.3331942, "horas": "", "web": ""}
+{"n": "Pizza e Cucina", "tipo": "restaurant", "dir": "Piazza Castelnuovo 37", "lat": 38.1242421, "lon": 13.3540006, "horas": "", "web": ""}
+{"n": "Pizzera Katia", "tipo": "fast_food", "dir": "", "lat": 38.1140708, "lon": 13.3570484, "horas": "Mo-Su 10:30-18:30", "web": ""}
+{"n": "Pizzeria & polleria Scattía", "tipo": "restaurant", "dir": "Via Palmerino 18", "lat": 38.1000132, "lon": 13.337286, "horas": "", "web": ""}
+{"n": "Pizzeria Carmen", "tipo": "restaurant", "dir": "Via Evangelista Torricelli 16", "lat": 38.1306519, "lon": 13.3357909, "horas": "", "web": ""}
+{"n": "Pizzeria Da Alfonso", "tipo": "restaurant", "dir": "Via San Vincenzo de' Paoli 24", "lat": 38.1525449, "lon": 13.3741159, "horas": "", "web": ""}
+{"n": "Pizzeria Frida", "tipo": "restaurant", "dir": "Piazza Sant'Onofrio 37,38", "lat": 38.1172831, "lon": 13.3591282, "horas": "We-Mo 19:30-00:00", "web": "https://www.fridapizzeria.it"}
+{"n": "Pizzeria Lory e Manu", "tipo": "restaurant", "dir": "", "lat": 38.1038774, "lon": 13.3353588, "horas": "", "web": ""}
+{"n": "Pizzeria Margo'", "tipo": "restaurant", "dir": "Piazza Sant'Onofrio 3", "lat": 38.1174691, "lon": 13.3593812, "horas": "", "web": ""}
+{"n": "Pizzeria Sant'Agostino", "tipo": "restaurant", "dir": "Via Sant'Agostino 37", "lat": 38.118181, "lon": 13.358705, "horas": "Mo-Su 11:30-00:00", "web": ""}
+{"n": "Pizzeria Tondo", "tipo": "restaurant", "dir": "Via Principe di Granatelli 28", "lat": 38.1243799, "lon": 13.3599059, "horas": "", "web": ""}
+{"n": "Pizzeria Torquemada", "tipo": "restaurant", "dir": "Via Pignatelli Aragona 64", "lat": 38.1209065, "lon": 13.355433, "horas": "", "web": ""}
+{"n": "Pizzeria Vespri Siciliani", "tipo": "restaurant", "dir": "", "lat": 38.1057767, "lon": 13.3428054, "horas": "", "web": ""}
+{"n": "Pizzeria del Corso", "tipo": "restaurant", "dir": "", "lat": 38.096418, "lon": 13.314286, "horas": "", "web": "https://www.facebook.com/profile.php?id=100028020593319"}
+{"n": "Pizzicotto", "tipo": "restaurant", "dir": "Via Resuttana 468", "lat": 38.154507, "lon": 13.3326458, "horas": "", "web": "https://www.pizzicottopalermo.it"}
+{"n": "Player World", "tipo": "internet_cafe", "dir": "Corso Calatafimi 163", "lat": 38.1102418, "lon": 13.3477238, "horas": "", "web": ""}
+{"n": "Plaza Pretoria", "tipo": "restaurant", "dir": "", "lat": 38.1158218, "lon": 13.3619923, "horas": "", "web": "https://www.plazapretoria.it/"}
+{"n": "Pokè - Hawaiian taste", "tipo": "restaurant", "dir": "Via San Lorenzo 288", "lat": 38.1651923, "lon": 13.3176767, "horas": "", "web": "https://www.sanlorenzomercato.it/bottega/pokehawaiiantaste/"}
+{"n": "Poké Hawaiian Taste", "tipo": "restaurant", "dir": "Piazza San Francesco di Paola 3", "lat": 38.1212205, "lon": 13.353516, "horas": "", "web": "https://pokehawaiiantaste.it"}
+{"n": "Polleria alla brace in corso", "tipo": "fast_food", "dir": "", "lat": 38.09424, "lon": 13.3089677, "horas": "", "web": ""}
+{"n": "Polli allo spiedo - Focacceria", "tipo": "fast_food", "dir": "Corso Calatafimi 579", "lat": 38.1048862, "lon": 13.3344518, "horas": "", "web": ""}
+{"n": "Pollicino", "tipo": "bakery", "dir": "", "lat": 38.1289483, "lon": 13.3563888, "horas": "", "web": ""}
+{"n": "Pollo e pizza", "tipo": "bakery", "dir": "Via Don Orione 21", "lat": 38.1417023, "lon": 13.361969, "horas": "", "web": ""}
+{"n": "Ponfitt", "tipo": "restaurant", "dir": "Via Michele Cipolla 77", "lat": 38.110308, "lon": 13.3711416, "horas": "12:00-15:00; 18:00-21:00", "web": ""}
+{"n": "Ponte dell'Ammiraglio", "tipo": "yes", "dir": "", "lat": 38.105025, "lon": 13.375063, "horas": "", "web": ""}
+{"n": "Ponte dell'Ammiraglio", "tipo": "yes", "dir": "", "lat": 38.105024, "lon": 13.3750649, "horas": "", "web": ""}
+{"n": "Ponticello", "tipo": "restaurant", "dir": "", "lat": 38.1136504, "lon": 13.3626266, "horas": "", "web": ""}
+{"n": "Porta Carbone", "tipo": "fast_food", "dir": "", "lat": 38.1187498, "lon": 13.3684937, "horas": "Mo-Fr 07:30-22:00; Sa 07:30-24:00", "web": ""}
+{"n": "Porta Carbone", "tipo": "fast_food", "dir": "Via Maqueda 295", "lat": 38.1175672, "lon": 13.3603759, "horas": "", "web": ""}
+{"n": "Porta Felice", "tipo": "city_gate", "dir": "", "lat": 38.1196607, "lon": 13.3712615, "horas": "", "web": ""}
+{"n": "Porta Nuova", "tipo": "attraction", "dir": "", "lat": 38.1121455, "lon": 13.3526847, "horas": "", "web": ""}
+{"n": "Porta Sant'Agara Trentacoste", "tipo": "pastry", "dir": "Via Pietro Mignosi 10", "lat": 38.1103003, "lon": 13.3614062, "horas": "", "web": ""}
+{"n": "Porta Sant'Agata", "tipo": "city_gate", "dir": "", "lat": 38.1095965, "lon": 13.3617062, "horas": "", "web": ""}
+{"n": "Porta dei Greci", "tipo": "city_gate", "dir": "", "lat": 38.1161933, "lon": 13.3740412, "horas": "", "web": ""}
+{"n": "Porta di Vicari", "tipo": "city_gate", "dir": "", "lat": 38.1101402, "lon": 13.3650662, "horas": "", "web": ""}
+{"n": "Portocostanza", "tipo": "cafe", "dir": "", "lat": 38.1233243, "lon": 13.370078, "horas": "", "web": ""}
+{"n": "Pozzo Punico o cava di calcarenite o fossa frumentaria", "tipo": "attraction", "dir": "", "lat": 38.141863, "lon": 13.3440266, "horas": "", "web": ""}
+{"n": "Prem.ta enoteca buttice", "tipo": "wine", "dir": "", "lat": 38.1210995, "lon": 13.3531652, "horas": "", "web": ""}
+{"n": "Presto che è tardi", "tipo": "restaurant", "dir": "", "lat": 38.1200597, "lon": 13.3455436, "horas": "", "web": ""}
+{"n": "Primo Canto - Gelateria", "tipo": "cafe", "dir": "Via Maqueda 215", "lat": 38.1159682, "lon": 13.3613435, "horas": "", "web": ""}
+{"n": "Principe del pane", "tipo": "bakery", "dir": "", "lat": 38.1268271, "lon": 13.3595573, "horas": "", "web": ""}
+{"n": "Procopio Pizzeria", "tipo": "fast_food", "dir": "", "lat": 38.1177992, "lon": 13.3597101, "horas": "", "web": ""}
+{"n": "Procopio Strasburgo | Pizzeria Palermo", "tipo": "restaurant", "dir": "Viale Strasburgo 119", "lat": 38.1525959, "lon": 13.330814, "horas": "", "web": "https://pizzeriaprocopio.it/"}
+{"n": "Pulcinella", "tipo": "restaurant", "dir": "Via Michelangelo Falvetto 17", "lat": 38.0999623, "lon": 13.3327593, "horas": "Mo-Su 16:00-24:00", "web": ""}
+{"n": "Punk Funk Record Shop Music Bar", "tipo": "bar", "dir": "Via Napoli 10", "lat": 38.1179257, "lon": 13.3626883, "horas": "Tu-Su 17:00-01:00", "web": "https://m.facebook.com/p/PunkFunk-record-shop-music-bar-100063318185568"}
+{"n": "Punta Panoramico Piano Zotta", "tipo": "viewpoint", "dir": "", "lat": 38.1665985, "lon": 13.3595464, "horas": "", "web": ""}
+{"n": "Punto Panoramico Pizzo Vuletta", "tipo": "viewpoint", "dir": "", "lat": 38.1562436, "lon": 13.3526019, "horas": "", "web": ""}
+{"n": "Punto Pizzo Free L’Emporio", "tipo": "deli", "dir": "Via Vittorio Emanuele 172", "lat": 38.1171718, "lon": 13.3652931, "horas": "Mo-Su 11:00-20:00", "web": ""}
+{"n": "Pupi Siciliani", "tipo": "gift", "dir": "Via Vittorio Emanuele 445", "lat": 38.1140976, "lon": 13.3573324, "horas": "", "web": ""}
+{"n": "Q Tuppo", "tipo": "cafe", "dir": "Corso Calatafimi 9", "lat": 38.1121131, "lon": 13.3522974, "horas": "", "web": ""}
+{"n": "Qcinu", "tipo": "restaurant", "dir": "Via Mariano Stabile 205,207", "lat": 38.122407, "lon": 13.3560111, "horas": "", "web": ""}
+{"n": "Quartararo", "tipo": "bar", "dir": "Via Ausonia 112", "lat": 38.1502208, "lon": 13.3339474, "horas": "", "web": ""}
+{"n": "Quattro Canti", "tipo": "monument", "dir": "", "lat": 38.1156849, "lon": 13.3614594, "horas": "", "web": ""}
+{"n": "Quattroventi Comfort Food", "tipo": "restaurant", "dir": "Via Enrico Albanese 30", "lat": 38.1310636, "lon": 13.3576084, "horas": "Tu-Su 19:00-23:00", "web": "https://www.quattroventipalermo.it"}
+{"n": "Queen Pizzeria Polleria da asporto", "tipo": "restaurant", "dir": "", "lat": 38.1248856, "lon": 13.3115718, "horas": "", "web": ""}
+{"n": "Quid", "tipo": "restaurant", "dir": "Piazza Marina 52", "lat": 38.1173049, "lon": 13.3697316, "horas": "Th-Tu 11:30-15:30,18:30-23:00", "web": "https://www.quidgustosiciliano.com/"}
+{"n": "Qvivi", "tipo": "bar", "dir": "Piazza Rivoluzione 5", "lat": 38.1143297, "lon": 13.3666996, "horas": "", "web": ""}
+{"n": "RV Cicero&Cicero Ceramiche", "tipo": "ceramics", "dir": "", "lat": 38.1325544, "lon": 13.3444162, "horas": "", "web": "https://www.rvceramiche.com/"}
+{"n": "Raccuglia", "tipo": "ice_cream", "dir": "", "lat": 38.1429952, "lon": 13.3465597, "horas": "", "web": ""}
+{"n": "Raspho", "tipo": "bar", "dir": "", "lat": 38.119099, "lon": 13.3642526, "horas": "", "web": "https://raspho.it/"}
+{"n": "ReFritto", "tipo": "fast_food", "dir": "Piazza Castelnuovo 3", "lat": 38.1242014, "lon": 13.3557571, "horas": "", "web": "https://refritto.it"}
+{"n": "Regina", "tipo": "restaurant", "dir": "", "lat": 38.1178064, "lon": 13.3664886, "horas": "", "web": ""}
+{"n": "Renato", "tipo": "cafe", "dir": "", "lat": 38.2077618, "lon": 13.3261371, "horas": "", "web": ""}
+{"n": "Restaurant Carillon", "tipo": "restaurant", "dir": "Lungomare Cristoforo Colombo 4456", "lat": 38.1902397, "lon": 13.3451583, "horas": "", "web": ""}
+{"n": "Retrobottega", "tipo": "restaurant", "dir": "", "lat": 38.1229061, "lon": 13.3697974, "horas": "", "web": ""}
+{"n": "Retrogusto", "tipo": "restaurant", "dir": "Piazza Giovanni Paolo II 18", "lat": 38.1525463, "lon": 13.3391644, "horas": "", "web": ""}
+{"n": "Riccio", "tipo": "restaurant", "dir": "", "lat": 38.1273279, "lon": 13.3557653, "horas": "", "web": ""}
+{"n": "Ristibar Gallitano", "tipo": "cafe", "dir": "", "lat": 38.1320911, "lon": 13.3428595, "horas": "", "web": ""}
+{"n": "Risto pizza", "tipo": "restaurant", "dir": "Piazza Barbarino Costanzo 54", "lat": 38.1006233, "lon": 13.3345782, "horas": "", "web": ""}
+{"n": "Ristopescheria Marcello", "tipo": "seafood", "dir": "Via Ammiraglio Luigi Rizzo 64", "lat": 38.1436738, "lon": 13.3622868, "horas": "", "web": ""}
+{"n": "Ristorante 131", "tipo": "restaurant", "dir": "Viale della Libertà 131", "lat": 38.1370035, "lon": 13.3479171, "horas": "Tu-Sa 19:00-23:30; Su 12:30-15:00, 19:00-23:30", "web": "https://m.facebook.com/ristorante131/"}
+{"n": "Ristorante Alle Terrazze", "tipo": "restaurant", "dir": "", "lat": 38.2022861, "lon": 13.3273573, "horas": "We-Mo 11:00-23:55", "web": "https://www.alleterrazze.it/"}
+{"n": "Ristorante Cutino", "tipo": "restaurant", "dir": "", "lat": 38.148268, "lon": 13.339315, "horas": "", "web": ""}
+{"n": "Ristorante Da Bacco", "tipo": "restaurant", "dir": "Vicolo Cacciatore", "lat": 38.1203435, "lon": 13.359241, "horas": "", "web": ""}
+{"n": "Ristorante Felice", "tipo": "restaurant", "dir": "Via Mariano Stabile 58", "lat": 38.124311, "lon": 13.3613673, "horas": "Mo-Su 12:00-14:30, 18:30-00:00", "web": ""}
+{"n": "Ristorante Giada", "tipo": "restaurant", "dir": "Via Principe di Belmonte 60-64", "lat": 38.1249431, "lon": 13.3595338, "horas": "Mo-Sa 07:00-23:00; Su 12:00-23:00", "web": ""}
+{"n": "Ristorante Gianni", "tipo": "restaurant", "dir": "", "lat": 38.1264136, "lon": 13.3617317, "horas": "", "web": ""}
+{"n": "Ristorante Il Mirto e la Rosa", "tipo": "restaurant", "dir": "", "lat": 38.1243115, "lon": 13.3597487, "horas": "", "web": ""}
+{"n": "Ristorante Mangia e bevi", "tipo": "restaurant", "dir": "Piazza Marina 24", "lat": 38.1175781, "lon": 13.3680421, "horas": "Mo-Su 13:00-15:00,20:00-23:00", "web": ""}
+{"n": "Ristorante Pizzeria Bellini", "tipo": "restaurant", "dir": "Piazza Bellini 6", "lat": 38.1149851, "lon": 13.362948, "horas": "", "web": ""}
+{"n": "Ristorante Pizzeria Principe", "tipo": "restaurant", "dir": "Via Principe di Belmonte 85", "lat": 38.1241095, "lon": 13.3580491, "horas": "", "web": ""}
+{"n": "Ristorante Pizzeria al 59", "tipo": "restaurant", "dir": "Piazza Giuseppe Verdi 59", "lat": 38.1210777, "lon": 13.3570486, "horas": "Mo-Su 11:30-00:30", "web": "https://www.al59.com/"}
+{"n": "Ristorante Zaytuna", "tipo": "restaurant", "dir": "Via Judica 18", "lat": 38.116752, "lon": 13.3562864, "horas": "Mo-Sa 11:30-23:00", "web": ""}
+{"n": "Ristorantino Da Spanò", "tipo": "restaurant", "dir": "Via Degli Scalini 6", "lat": 38.1165227, "lon": 13.3538985, "horas": "", "web": ""}
+{"n": "Ristoro Paruta", "tipo": "cafe", "dir": "", "lat": 38.0961878, "lon": 13.3188907, "horas": "", "web": ""}
+{"n": "Ristoro del Massimo", "tipo": "cafe", "dir": "Via Maqueda 364", "lat": 38.1199652, "lon": 13.3585676, "horas": "", "web": ""}
+{"n": "Ro.Vi.Ro Cafè", "tipo": "cafe", "dir": "Fondo La Manna", "lat": 38.1199295, "lon": 13.3308899, "horas": "", "web": ""}
+{"n": "Rosa nero", "tipo": "cafe", "dir": "Piazzetta Porta Reale 6", "lat": 38.1143678, "lon": 13.3740135, "horas": "", "web": "http://www.barrosanero.com/"}
+{"n": "Rosalia Osteria in Festa", "tipo": "cafe", "dir": "", "lat": 38.114266, "lon": 13.3668, "horas": "", "web": ""}
+{"n": "Rosolino Pilo", "tipo": "memorial", "dir": "", "lat": 38.1179833, "lon": 13.3687298, "horas": "", "web": ""}
+{"n": "Rosso Divino", "tipo": "restaurant", "dir": "", "lat": 38.1239937, "lon": 13.3595632, "horas": "", "web": ""}
+{"n": "Rosso Sapere", "tipo": "fast_food", "dir": "", "lat": 38.1825089, "lon": 13.3082739, "horas": "", "web": ""}
+{"n": "Roxane", "tipo": "pub", "dir": "", "lat": 38.1197475, "lon": 13.3607989, "horas": "", "web": ""}
+{"n": "Roxanne", "tipo": "pub", "dir": "", "lat": 38.1198788, "lon": 13.3607058, "horas": "", "web": ""}
+{"n": "Roxy Bar", "tipo": "fast_food", "dir": "27", "lat": 38.2079618, "lon": 13.3266894, "horas": "", "web": ""}
+{"n": "Roy's", "tipo": "cafe", "dir": "", "lat": 38.1353619, "lon": 13.3412231, "horas": "", "web": ""}
+{"n": "Rucolo Beer And Wine", "tipo": "cafe", "dir": "Via Maqueda 219", "lat": 38.1161698, "lon": 13.3612315, "horas": "", "web": ""}
+{"n": "Ruggero Settimo", "tipo": "memorial", "dir": "", "lat": 38.1248593, "lon": 13.355987, "horas": "", "web": ""}
+{"n": "Ruvolo", "tipo": "cafe", "dir": "Via Maqueda 449", "lat": 38.1206075, "lon": 13.358446, "horas": "", "web": ""}
+{"n": "Ruvolo", "tipo": "restaurant", "dir": "", "lat": 38.1204187, "lon": 13.3601096, "horas": "", "web": ""}
+{"n": "Ruvolo La Cafeteria", "tipo": "cafe", "dir": "", "lat": 38.1161166, "lon": 13.3610954, "horas": "", "web": ""}
+{"n": "S. Rita", "tipo": "bakery", "dir": "", "lat": 38.1267566, "lon": 13.3487308, "horas": "", "web": ""}
+{"n": "SKK", "tipo": "fast_food", "dir": "Corso Calatafimi 386", "lat": 38.104598, "lon": 13.3343148, "horas": "", "web": ""}
+{"n": "SVS Plaza", "tipo": "internet_cafe", "dir": "Via Vito La Mantia 27", "lat": 38.1218575, "lon": 13.3459641, "horas": "", "web": ""}
+{"n": "Sakura", "tipo": "restaurant", "dir": "Via Imperatore Federico 114a", "lat": 38.1475656, "lon": 13.3518731, "horas": "Mo-Su 12:00-15:00, 19:00-23:30", "web": "https://www.sakurapalermo.it/"}
+{"n": "Sal Capone", "tipo": "restaurant", "dir": "Viale Emilia 69", "lat": 38.1470712, "lon": 13.3404029, "horas": "", "web": ""}
+{"n": "Salmoriglio", "tipo": "restaurant", "dir": "", "lat": 38.1164657, "lon": 13.363183, "horas": "Th-Su 12:00-23:30; Mo,Tu 16:00-23:30; We off", "web": ""}
+{"n": "Salumeria Macelleria Guagliata Pietro", "tipo": "butcher", "dir": "Via Porta Carini 63-65", "lat": 38.1190553, "lon": 13.3538186, "horas": "", "web": ""}
+{"n": "Salumi e Formaggi", "tipo": "cheese", "dir": "Via Brunetto Latini 2", "lat": 38.1226369, "lon": 13.3505898, "horas": "", "web": ""}
+{"n": "Salvo Albicocco", "tipo": "pastry", "dir": "", "lat": 38.1267998, "lon": 13.3510481, "horas": "", "web": ""}
+{"n": "Salvo Albicocco", "tipo": "pastry", "dir": "Viale Strasburgo 123", "lat": 38.1529272, "lon": 13.3305096, "horas": "", "web": ""}
+{"n": "Salvo Albicocco", "tipo": "confectionery", "dir": "Viale Regione Siciliana Sud Est 686", "lat": 38.0981265, "lon": 13.3342173, "horas": "Mo-Su 06:30-20:30", "web": "https://salvoalbicocco.it/"}
+{"n": "Salvo Albicocco", "tipo": "ice_cream", "dir": "", "lat": 38.1327065, "lon": 13.3450848, "horas": "", "web": ""}
+{"n": "Sampolo", "tipo": "cafe", "dir": "", "lat": 38.1249179, "lon": 13.3686978, "horas": "", "web": ""}
+{"n": "Sampolo 246", "tipo": "pastry", "dir": "Via Sampolo 242,246", "lat": 38.1389829, "lon": 13.3522313, "horas": "Mo-Sa 06:30-21:00; Su 06:30-20:30", "web": "https://www.sampolo246.com/"}
+{"n": "San Brò", "tipo": "restaurant", "dir": "", "lat": 38.1279029, "lon": 13.3568367, "horas": "", "web": ""}
+{"n": "Santa Maria dell’Ammiraglio (La Martorana)", "tipo": "place_of_worship", "dir": "Piazza Bellini 3", "lat": 38.1147401, "lon": 13.362893, "horas": "Mo-Sa 10:00-18:30; Su 13:00-18:30", "web": ""}
+{"n": "Santa Monica", "tipo": "bar", "dir": "", "lat": 38.126448, "lon": 13.3535314, "horas": "", "web": ""}
+{"n": "Santa Rita", "tipo": "bakery", "dir": "Via Villa Florio 34", "lat": 38.120547, "lon": 13.3462564, "horas": "", "web": ""}
+{"n": "Santa Rita Panificio", "tipo": "bakery", "dir": "", "lat": 38.128471, "lon": 13.3585736, "horas": "", "web": ""}
+{"n": "Santamarina Bistrot", "tipo": "restaurant", "dir": "", "lat": 38.1139323, "lon": 13.3598155, "horas": "", "web": ""}
+{"n": "Santo Padre", "tipo": "bakery", "dir": "Via Antonio Veneziano 59", "lat": 38.1204449, "lon": 13.3451823, "horas": "Mo-Sa 07:30-21:00+", "web": ""}
+{"n": "Santoro", "tipo": "restaurant", "dir": "Via Alcide De Gasperi 42", "lat": 38.1499115, "lon": 13.3356741, "horas": "Mo,Tu 07:30-18:30; We-Su 07:30-23:30", "web": "https://www.ristorantesantoro.it/ristorante/"}
+{"n": "Santoro", "tipo": "cafe", "dir": "Piazza Indipendenza", "lat": 38.1111071, "lon": 13.3508826, "horas": "", "web": ""}
+{"n": "Sapore di Sicilia", "tipo": "restaurant", "dir": "", "lat": 38.1141117, "lon": 13.3577763, "horas": "", "web": ""}
+{"n": "Sapurito", "tipo": "restaurant", "dir": "", "lat": 38.1250527, "lon": 13.3517012, "horas": "", "web": ""}
+{"n": "Sardina PastaBar", "tipo": "bar", "dir": "", "lat": 38.1184136, "lon": 13.3659897, "horas": "", "web": ""}
+{"n": "Sbariamo", "tipo": "cafe", "dir": "Corso Calatafimi 109", "lat": 38.1108981, "lon": 13.3493328, "horas": "", "web": ""}
+{"n": "Scatassa", "tipo": "bar", "dir": "Via Ammiraglio Rizzo 65/f", "lat": 38.1438473, "lon": 13.3604567, "horas": "", "web": ""}
+{"n": "Scavi Archeologici di Epoca Romana", "tipo": "archaeological_site", "dir": "", "lat": 38.1149197, "lon": 13.3569658, "horas": "", "web": ""}
+{"n": "Scecco in discoteca", "tipo": "pub", "dir": "", "lat": 38.1152181, "lon": 13.3636763, "horas": "", "web": ""}
+{"n": "Scimone", "tipo": "cafe", "dir": "", "lat": 38.1976336, "lon": 13.3306169, "horas": "", "web": ""}
+{"n": "SciuRum", "tipo": "restaurant", "dir": "Via Maqueda 25", "lat": 38.1180389, "lon": 13.3594951, "horas": "", "web": ""}
+{"n": "Sciuscia", "tipo": "restaurant", "dir": "Via Dante 212", "lat": 38.1223804, "lon": 13.3454135, "horas": "", "web": ""}
+{"n": "Scolapasta", "tipo": "restaurant", "dir": "Via Alessandro Paternostro 49", "lat": 38.1160775, "lon": 13.3663866, "horas": "", "web": ""}
+{"n": "Scommesse & Caffetteria", "tipo": "cafe", "dir": "Viale Michelangelo", "lat": 38.139377, "lon": 13.3283114, "horas": "", "web": ""}
+{"n": "Senza tappo giusto un calice", "tipo": "bar", "dir": "Via Sammartino 55", "lat": 38.1252645, "lon": 13.3499168, "horas": "", "web": ""}
+{"n": "Senza tappo vini sfusi biologici", "tipo": "wine", "dir": "Via Sammartino 55", "lat": 38.1251906, "lon": 13.3499517, "horas": "", "web": ""}
+{"n": "Seven Restaurant Rooftop", "tipo": "restaurant", "dir": "", "lat": 38.1141472, "lon": 13.364954, "horas": "", "web": ""}
+{"n": "Sfizi di carne", "tipo": "butcher", "dir": "", "lat": 38.1033509, "lon": 13.3358202, "horas": "", "web": ""}
+{"n": "Sfrigola", "tipo": "fast_food", "dir": "Via Maqueda 223", "lat": 38.1162158, "lon": 13.3612061, "horas": "Mo-Su 10:00-24:00", "web": "https://www.sfrigola.it/"}
+{"n": "Sfrigola", "tipo": "fast_food", "dir": "Corso Calatafimi 11", "lat": 38.1120881, "lon": 13.3522223, "horas": "", "web": ""}
+{"n": "Shamrock Cafè", "tipo": "restaurant", "dir": "", "lat": 38.1454255, "lon": 13.3381345, "horas": "", "web": ""}
+{"n": "Shock Kebab", "tipo": "restaurant", "dir": "", "lat": 38.1452712, "lon": 13.3323615, "horas": "", "web": ""}
+{"n": "Sicilia", "tipo": "bar", "dir": "", "lat": 38.1443818, "lon": 13.3406729, "horas": "", "web": ""}
+{"n": "Sicilia Libri", "tipo": "books", "dir": "Via Danimarca 32", "lat": 38.1545039, "lon": 13.3309987, "horas": "", "web": ""}
+{"n": "Sicilian Bistro", "tipo": "cafe", "dir": "", "lat": 38.1196593, "lon": 13.3577095, "horas": "", "web": ""}
+{"n": "Sicilian Foodhouse", "tipo": "restaurant", "dir": "", "lat": 38.1284182, "lon": 13.3553392, "horas": "", "web": ""}
+{"n": "Sicily Cool", "tipo": "restaurant", "dir": "Piazza Marina 11", "lat": 38.1177593, "lon": 13.3674034, "horas": "", "web": ""}
+{"n": "Sicily Shopping", "tipo": "gift", "dir": "Via Maqueda 360", "lat": 38.1198779, "lon": 13.3586192, "horas": "Mo-Su 09:30-20:00", "web": "https://sicily-shopping.business.site/"}
+{"n": "Sicily Street Food", "tipo": "restaurant", "dir": "", "lat": 38.110278, "lon": 13.3638704, "horas": "", "web": ""}
+{"n": "Sirio", "tipo": "cafe", "dir": "Via Gino Marinuzzi 17", "lat": 38.1046581, "lon": 13.3351156, "horas": "", "web": ""}
+{"n": "Sisu", "tipo": "restaurant", "dir": "", "lat": 38.1513732, "lon": 13.371421, "horas": "", "web": ""}
+{"n": "Sit & Mancia", "tipo": "restaurant", "dir": "", "lat": 38.1191402, "lon": 13.3538276, "horas": "", "web": ""}
+{"n": "Sit & Mangia", "tipo": "restaurant", "dir": "", "lat": 38.119031, "lon": 13.3538975, "horas": "", "web": ""}
+{"n": "Sjabaca", "tipo": "restaurant", "dir": "", "lat": 38.1148084, "lon": 13.3672491, "horas": "", "web": ""}
+{"n": "Skk Doner House", "tipo": "fast_food", "dir": "", "lat": 38.1651478, "lon": 13.3176644, "horas": "Mo-Su 12:00-15:00,18:00-23:00", "web": "https://www.sanlorenzomercato.it/bottega/skk/"}
+{"n": "Skybar", "tipo": "bar", "dir": "Via Mariano Stabile 136", "lat": 38.1231894, "lon": 13.3585114, "horas": "", "web": ""}
+{"n": "Sobremesa", "tipo": "restaurant", "dir": "", "lat": 38.1165621, "lon": 13.3644607, "horas": "", "web": ""}
+{"n": "Solemar", "tipo": "restaurant", "dir": "", "lat": 38.1841952, "lon": 13.3635275, "horas": "", "web": ""}
+{"n": "Solleòne", "tipo": "restaurant", "dir": "Via Tommaso Marcellini", "lat": 38.0993161, "lon": 13.3194583, "horas": "", "web": ""}
+{"n": "Sonar Bangla", "tipo": "fast_food", "dir": "", "lat": 38.1175092, "lon": 13.3602092, "horas": "", "web": ""}
+{"n": "Sorelle Mozza Pizzeria", "tipo": "restaurant", "dir": "", "lat": 38.1182207, "lon": 13.3596895, "horas": "Mo-Su 10:00-01:00", "web": ""}
+{"n": "Spazio MediterraneAttidune", "tipo": "gallery", "dir": "Via Dante 32", "lat": 38.1239211, "lon": 13.3519289, "horas": "", "web": ""}
+{"n": "Spiler Original", "tipo": "bar", "dir": "Via Ammiraglio Luigi Rizzo 78", "lat": 38.1432084, "lon": 13.3586311, "horas": "", "web": ""}
+{"n": "Spinnato", "tipo": "bakery", "dir": "", "lat": 38.1232928, "lon": 13.3492853, "horas": "", "web": ""}
+{"n": "Spinnato", "tipo": "bar", "dir": "Piazza Castelnuovo 16", "lat": 38.1239069, "lon": 13.3552617, "horas": "", "web": ""}
+{"n": "Spinno", "tipo": "restaurant", "dir": "Via Marche 12", "lat": 38.1436253, "lon": 13.3334898, "horas": "Tu-Sa 12:30-15:00,19:00-22:30; Su 12:30-15:00", "web": "https://www.spinno.org/"}
+{"n": "Spirro La Birroteca", "tipo": "restaurant", "dir": "", "lat": 38.1097907, "lon": 13.3541421, "horas": "", "web": ""}
+{"n": "Sporting Club", "tipo": "restaurant", "dir": "", "lat": 38.1969144, "lon": 13.3257167, "horas": "", "web": ""}
+{"n": "Srilankan Kebab", "tipo": "fast_food", "dir": "", "lat": 38.1227409, "lon": 13.3469496, "horas": "", "web": ""}
+{"n": "Stancampiano", "tipo": "cafe", "dir": "Via Giovanni Campolo 94", "lat": 38.1290973, "lon": 13.3365843, "horas": "", "web": "https://stancampiano.it/"}
+{"n": "Stancampiano", "tipo": "ice_cream", "dir": "", "lat": 38.1398923, "lon": 13.3451488, "horas": "", "web": ""}
+{"n": "Stancampiano Gelateria", "tipo": "ice_cream", "dir": "", "lat": 38.1312159, "lon": 13.3404535, "horas": "", "web": ""}
+{"n": "Stazione di posta (resti)", "tipo": "yes", "dir": "", "lat": 38.111945, "lon": 13.351911, "horas": "", "web": ""}
+{"n": "Stefa Piccolo Bar", "tipo": "cafe", "dir": "Via Montepellegrino 51", "lat": 38.1369194, "lon": 13.3587158, "horas": "", "web": ""}
+{"n": "Strapizzami", "tipo": "restaurant", "dir": "Via Carmelo Trasselli 42", "lat": 38.1047922, "lon": 13.3397906, "horas": "We-Mo 17:00-00:00", "web": ""}
+{"n": "Streed Food Maqueda", "tipo": "fast_food", "dir": "", "lat": 38.1195814, "lon": 13.3590586, "horas": "", "web": ""}
+{"n": "Street Art Parking", "tipo": "attraction", "dir": "", "lat": 38.1284198, "lon": 13.3609443, "horas": "", "web": ""}
+{"n": "St’Orto", "tipo": "bar", "dir": "", "lat": 38.1152346, "lon": 13.3634576, "horas": "", "web": ""}
+{"n": "Sud", "tipo": "restaurant", "dir": "Via Maqueda 278", "lat": 38.1179336, "lon": 13.3599027, "horas": "", "web": ""}
+{"n": "Sud Antica Forneria Siciliana", "tipo": "restaurant", "dir": "", "lat": 38.1180204, "lon": 13.3598233, "horas": "", "web": ""}
+{"n": "Supra I Mura", "tipo": "restaurant", "dir": "Via Mura di San Vito 5", "lat": 38.1190544, "lon": 13.3540663, "horas": "", "web": ""}
+{"n": "Tacco e Spacco", "tipo": "restaurant", "dir": "", "lat": 38.1419694, "lon": 13.3475188, "horas": "", "web": ""}
+{"n": "Tagliavia", "tipo": "seafood", "dir": "Via Siracusa 22", "lat": 38.1273188, "lon": 13.3514384, "horas": "", "web": ""}
+{"n": "Take Away", "tipo": "restaurant", "dir": "Via Papa Sergio Primo 50", "lat": 38.152305, "lon": 13.3705305, "horas": "", "web": ""}
+{"n": "Talamanca", "tipo": "bakery", "dir": "Via Principe di Scordia 58", "lat": 38.123924, "lon": 13.3614772, "horas": "", "web": ""}
+{"n": "Tatum Art Jazz Club", "tipo": "bar", "dir": "Via Dell' Università 38", "lat": 38.1141627, "lon": 13.3610973, "horas": "Mo-Su 19:00-02:00", "web": "https://www.facebook.com/tatumart38/"}
+{"n": "Taverna Azzurra", "tipo": "bar", "dir": "Discesa Maccheronai 9", "lat": 38.1176395, "lon": 13.363446, "horas": "", "web": ""}
+{"n": "Taverna Azzurra", "tipo": "restaurant", "dir": "Via Giuseppe Sciuti 236", "lat": 38.141686, "lon": 13.3372771, "horas": "", "web": ""}
+{"n": "Taverna dei 4 canti", "tipo": "fast_food", "dir": "Via Maqueda 235", "lat": 38.1163052, "lon": 13.3611605, "horas": "", "web": ""}
+{"n": "TeTaThè - Caffetteria Mediterranea", "tipo": "cafe", "dir": "Via Orologio 14", "lat": 38.1204348, "lon": 13.3598153, "horas": "", "web": ""}
+{"n": "Teatro Marmoreo", "tipo": "memorial", "dir": "", "lat": 38.1113542, "lon": 13.3544836, "horas": "", "web": ""}
+{"n": "Teatro Massimo Vittorio Emanuele", "tipo": "theatre", "dir": "Piazza Giuseppe Verdi", "lat": 38.1201641, "lon": 13.3571235, "horas": "Tu-Su 10:00-15:00", "web": "https://www.teatromassimo.it/"}
+{"n": "Tempio Munito Fortezza Mistica", "tipo": "monument", "dir": "", "lat": 38.1192104, "lon": 13.3580317, "horas": "", "web": ""}
+{"n": "Terra Natural Spirit", "tipo": "bar", "dir": "", "lat": 38.114934, "lon": 13.3690311, "horas": "", "web": ""}
+{"n": "Terrazza Chiesa Santissimo Salvatore", "tipo": "viewpoint", "dir": "", "lat": 38.1144146, "lon": 13.358689, "horas": "", "web": ""}
+{"n": "Terremoto Jek Panineria", "tipo": "bar", "dir": "", "lat": 38.1179965, "lon": 13.3650857, "horas": "", "web": ""}
+{"n": "Terzo Cerchio - Gelateria Artigianale", "tipo": "ice_cream", "dir": "Via Maqueda 415", "lat": 38.1198399, "lon": 13.3588515, "horas": "Mo-Th,Su 09:30-01:00; Fr-Sa 10:00-02:00", "web": ""}
+{"n": "Testagrossa", "tipo": "fast_food", "dir": "Corso Calatafimi", "lat": 38.111012, "lon": 13.3496353, "horas": "", "web": ""}
+{"n": "Testagrossa", "tipo": "restaurant", "dir": "Corso Calatafimi 99", "lat": 38.110954, "lon": 13.349474, "horas": "", "web": ""}
+{"n": "Testagrossa Gastronomia", "tipo": "fast_food", "dir": "Corso Calatafimi 795", "lat": 38.1017976, "lon": 13.3268976, "horas": "Mo-Su 07:30-23:00", "web": "https://focacceriatestagrossa.trovaweb.net/"}
+{"n": "The Chicken", "tipo": "fast_food", "dir": "Via Giuseppe Pitrè 32", "lat": 38.1103785, "lon": 13.3307176, "horas": "", "web": ""}
+{"n": "The Island", "tipo": "gift", "dir": "", "lat": 38.1148261, "lon": 13.3595104, "horas": "", "web": ""}
+{"n": "Thun", "tipo": "gift", "dir": "", "lat": 38.1225378, "lon": 13.3507209, "horas": "", "web": ""}
+{"n": "Thun", "tipo": "gift", "dir": "Via Mariano Stabile 169b", "lat": 38.1230034, "lon": 13.3575302, "horas": "Mo-Sa 09:30-13:30,16:00-20:00", "web": "https://www.thun.com/it_it/pointofsale/pa/palermo/via-mariano-stabile-169-b"}
+{"n": "Thun", "tipo": "gift", "dir": "", "lat": 38.1840212, "lon": 13.3077323, "horas": "", "web": ""}
+{"n": "Thun", "tipo": "gift", "dir": "Via Roma 221", "lat": 38.1174769, "lon": 13.3633111, "horas": "", "web": ""}
+{"n": "Tijuana", "tipo": "bar", "dir": "Via Cassari 63", "lat": 38.1182398, "lon": 13.3655188, "horas": "", "web": ""}
+{"n": "Timilia: Pizza di Sicilia", "tipo": "restaurant", "dir": "Via Maqueda 221", "lat": 38.1162047, "lon": 13.3612604, "horas": "Fr-Sa 11:30-02:00; Su-Th 11:30-01:00", "web": ""}
+{"n": "Tina Pica", "tipo": "bar", "dir": "", "lat": 38.1194953, "lon": 13.3653472, "horas": "", "web": ""}
+{"n": "Tinto's", "tipo": "restaurant", "dir": "", "lat": 38.1266203, "lon": 13.3525186, "horas": "", "web": ""}
+{"n": "Toniada's Streetfood", "tipo": "fast_food", "dir": "", "lat": 38.099776, "lon": 13.3224651, "horas": "", "web": ""}
+{"n": "Tonico", "tipo": "pub", "dir": "Vicolo San Carlo 48", "lat": 38.1146681, "lon": 13.3670098, "horas": "We,Th 18:00-00:00, Fr-Su 18:00-02:00", "web": ""}
+{"n": "Tosto", "tipo": "fast_food", "dir": "Via Maqueda", "lat": 38.1184736, "lon": 13.3595057, "horas": "", "web": ""}
+{"n": "Touring Café", "tipo": "cafe", "dir": "", "lat": 38.2032845, "lon": 13.3255129, "horas": "", "web": ""}
+{"n": "Tratoria CELSO", "tipo": "restaurant", "dir": "", "lat": 38.1198008, "lon": 13.3586841, "horas": "", "web": ""}
+{"n": "Trattoria Ai Cascinari", "tipo": "restaurant", "dir": "Via D'Ossuna 43,45", "lat": 38.1155025, "lon": 13.3499493, "horas": "Tu 12:00-15:00; We-Fr 12:00-22:30; Sa 12:00-23:00; Su 12:00-14:30", "web": "https://www.cascinari.com"}
+{"n": "Trattoria Al Cancelleto", "tipo": "restaurant", "dir": "Via Ottavio d'Aragona 34", "lat": 38.1237328, "lon": 13.3612068, "horas": "", "web": ""}
+{"n": "Trattoria Al Sorriso", "tipo": "restaurant", "dir": "", "lat": 38.1097268, "lon": 13.3687569, "horas": "Mo-Sa 11:00-16:00,19:00-23:00", "web": ""}
+{"n": "Trattoria Al Vecchio Club Rosanero", "tipo": "restaurant", "dir": "Vicolo Caldomai 18", "lat": 38.1175537, "lon": 13.3597676, "horas": "Mo-We 13:00-15:30; Th-Sa 13:00-23:00; Su", "web": ""}
+{"n": "Trattoria Ambasciata", "tipo": "restaurant", "dir": "Via Ruggero Loria 2", "lat": 38.139153, "lon": 13.3586138, "horas": "", "web": ""}
+{"n": "Trattoria Biondo", "tipo": "restaurant", "dir": "Via Giosuè Carducci 15", "lat": 38.1249229, "lon": 13.3532086, "horas": "", "web": ""}
+{"n": "Trattoria Carpaccio", "tipo": "restaurant", "dir": "Via della Libertà 6", "lat": 38.1252068, "lon": 13.3549233, "horas": "", "web": ""}
+{"n": "Trattoria Casamichele", "tipo": "restaurant", "dir": "", "lat": 38.1200778, "lon": 13.3478243, "horas": "", "web": "https://casamichele.it/"}
+{"n": "Trattoria Da Enzo", "tipo": "restaurant", "dir": "Piazza Mondello 16", "lat": 38.2077997, "lon": 13.3263014, "horas": "Mo-Su 12:00-16:00,18:30-24:00; We off", "web": "https://www.trattoriadaenzo.it/"}
+{"n": "Trattoria Ferro di cavallo", "tipo": "restaurant", "dir": "Via Venezia 20", "lat": 38.11711, "lon": 13.3626747, "horas": "", "web": "https://www.ferrodicavallopalermo.it/"}
+{"n": "Trattoria Gira e Firria", "tipo": "restaurant", "dir": "", "lat": 38.1229383, "lon": 13.3529468, "horas": "", "web": ""}
+{"n": "Trattoria I Compari", "tipo": "restaurant", "dir": "Via Domenico Scinà 82", "lat": 38.1282818, "lon": 13.3589408, "horas": "", "web": ""}
+{"n": "Trattoria Il Calessino", "tipo": "restaurant", "dir": "", "lat": 38.1109831, "lon": 13.3626474, "horas": "", "web": ""}
+{"n": "Trattoria Michele e Jolanda", "tipo": "restaurant", "dir": "Via Cappuccini 12", "lat": 38.1111993, "lon": 13.3492241, "horas": "", "web": ""}
+{"n": "Trattoria Piccolo Napoli", "tipo": "restaurant", "dir": "Vicolo Cusimano 4", "lat": 38.1274839, "lon": 13.3584782, "horas": "", "web": ""}
+{"n": "Trattoria Pinseria", "tipo": "restaurant", "dir": "Via dello Spirito Santo 25", "lat": 38.117241, "lon": 13.3574644, "horas": "", "web": ""}
+{"n": "Trattoria Pizzeria La Grotta", "tipo": "restaurant", "dir": "Via Danisinni 4", "lat": 38.1115572, "lon": 13.3489703, "horas": "", "web": ""}
+{"n": "Trattoria Sicilia e dintorni", "tipo": "restaurant", "dir": "", "lat": 38.1030618, "lon": 13.3936788, "horas": "", "web": ""}
+{"n": "Trattoria Trapani", "tipo": "restaurant", "dir": "Piazza Giulio Cesare 16", "lat": 38.1106205, "lon": 13.3674751, "horas": "Mo-Sa 12:00-15:00,19:15-22:00", "web": ""}
+{"n": "Trattoria da Peppe e Franco", "tipo": "restaurant", "dir": "Via Bara All'Olivella 24", "lat": 38.1207748, "lon": 13.3596645, "horas": "", "web": ""}
+{"n": "Trattoria da Piero", "tipo": "restaurant", "dir": "Piazza Mondello 12", "lat": 38.2077453, "lon": 13.3260727, "horas": "", "web": ""}
+{"n": "Trattoria da Pino", "tipo": "restaurant", "dir": "Via dello Spezio 6", "lat": 38.1268808, "lon": 13.3581049, "horas": "", "web": ""}
+{"n": "Trattoria da Toto", "tipo": "restaurant", "dir": "", "lat": 38.1176699, "lon": 13.3637056, "horas": "", "web": ""}
+{"n": "Trattoria del Carmine", "tipo": "restaurant", "dir": "", "lat": 38.1110596, "lon": 13.3619391, "horas": "", "web": ""}
+{"n": "Trattoria del Massimo", "tipo": "restaurant", "dir": "", "lat": 38.1194845, "lon": 13.3561739, "horas": "", "web": ""}
+{"n": "Trattoria del Pescatore", "tipo": "restaurant", "dir": "Via Maqueda 309", "lat": 38.1178002, "lon": 13.3602171, "horas": "", "web": "https://trattoriadalpescatore.it/"}
+{"n": "Trattoria il Vecchio Mafone", "tipo": "restaurant", "dir": "Via Judica 22", "lat": 38.1167057, "lon": 13.3561843, "horas": "Tu-Su 12:30-15:00,19:30-23:15", "web": ""}
+{"n": "Trattoria no zu Totó e niputi", "tipo": "restaurant", "dir": "", "lat": 38.116539, "lon": 13.3576975, "horas": "Mo 12:00-15:30,18:30-23:00; We-Su 12:00-15:00,18:30-23:00", "web": "https://nozutotoeniputi.it"}
+{"n": "Tredici", "tipo": "restaurant", "dir": "Via Mariano Stabile 47", "lat": 38.1246432, "lon": 13.3617283, "horas": "", "web": "http://www.tredicitapasbar.com"}
+{"n": "Tredicisette", "tipo": "restaurant", "dir": "", "lat": 38.1273936, "lon": 13.3516784, "horas": "", "web": ""}
+{"n": "Trentacoste", "tipo": "bakery", "dir": "Via Papa Sergio Primo 12", "lat": 38.1480742, "lon": 13.3703662, "horas": "", "web": "https://www.panificiosalvatoretrentacoste.com/"}
+{"n": "Tripi souvenirs", "tipo": "gift", "dir": "", "lat": 38.1139436, "lon": 13.3573618, "horas": "", "web": ""}
+{"n": "Tritalo Burger&Tartare", "tipo": "restaurant", "dir": "Via Principe di Belmonte 84a", "lat": 38.1242651, "lon": 13.3584317, "horas": "Mo, Th 12:00-16:00, 18:30-23:30; We 12:00-15:30, 18:30-23:30; Fr-Sa 12:00-16:00, 18:30-00:00; Su 13:00-16:00, 18:00-00:00", "web": "https://m.facebook.com/Tritalo-604898419695732/?hc_ref=PAGES_TIMELINE"}
+{"n": "Trizzano", "tipo": "restaurant", "dir": "Piazza Tonnara 2", "lat": 38.1513299, "lon": 13.373739, "horas": "", "web": "https://social.quandoo.com/en/groups/trizzano-98670"}
+{"n": "U Bar", "tipo": "cafe", "dir": "", "lat": 38.1401075, "lon": 13.3325083, "horas": "", "web": ""}
+{"n": "U Pirtgusu Outlet", "tipo": "gift", "dir": "Via Vittorio Emanuele 331", "lat": 38.1154771, "lon": 13.3607755, "horas": "", "web": ""}
+{"n": "U cunsulu", "tipo": "restaurant", "dir": "Via Cesare Terranova 71", "lat": 38.0970242, "lon": 13.3216192, "horas": "", "web": ""}
+{"n": "U' Cafè Sicilianu", "tipo": "bar", "dir": "", "lat": 38.1170087, "lon": 13.3715236, "horas": "", "web": ""}
+{"n": "UBar", "tipo": "bar", "dir": "", "lat": 38.1824475, "lon": 13.3084586, "horas": "", "web": ""}
+{"n": "Un Mare di Bontà", "tipo": "seafood", "dir": "", "lat": 38.109735, "lon": 13.329439, "horas": "", "web": ""}
+{"n": "Unto", "tipo": "fast_food", "dir": "Via San Lorenzo 288", "lat": 38.1651784, "lon": 13.3177629, "horas": "Mo-Su 12:00-15:00,18:00-23:00", "web": "https://www.sanlorenzomercato.it/bottega/unto/"}
+{"n": "Vago - Rizzuto: Speciality Coffee and Snacks", "tipo": "cafe", "dir": "Via Giovanni Meli 82", "lat": 38.1191927, "lon": 13.3629865, "horas": "", "web": ""}
+{"n": "Vanilla", "tipo": "cafe", "dir": "Via Porrazzi 12c", "lat": 38.1037285, "lon": 13.3340192, "horas": "", "web": ""}
+{"n": "Vera coffice break", "tipo": "cafe", "dir": "Via Generale Magliocco 31", "lat": 38.1214759, "lon": 13.3561294, "horas": "Mo-Fr 08:00-20:00; Sa-Su 09:00-20:00", "web": ""}
+{"n": "Verdechiaro", "tipo": "restaurant", "dir": "Via Giuseppe Alessi 40", "lat": 38.1412158, "lon": 13.3519102, "horas": "Tu-Su 18:00-23:00; Fr-Su 09:30-15:30", "web": "https://www.verdechiaro.info/"}
+{"n": "Vermuteria Palermo", "tipo": "bar", "dir": "Piazza Cattolica 1", "lat": 38.1158595, "lon": 13.3662986, "horas": "", "web": ""}
+{"n": "Villa Ermosa Cafe Bistrot", "tipo": "cafe", "dir": "Via Villaermosa 25", "lat": 38.1227628, "lon": 13.3593126, "horas": "", "web": ""}
+{"n": "Villa Flora", "tipo": "restaurant", "dir": "", "lat": 38.0908858, "lon": 13.3045323, "horas": "", "web": ""}
+{"n": "Villa Forni", "tipo": "attraction", "dir": "largo Tranchina 1", "lat": 38.1010437, "lon": 13.3409137, "horas": "", "web": ""}
+{"n": "Villa Niscemi", "tipo": "attraction", "dir": "", "lat": 38.1648498, "lon": 13.3343422, "horas": "", "web": ""}
+{"n": "Villa Pizza", "tipo": "fast_food", "dir": "", "lat": 38.1837775, "lon": 13.3076032, "horas": "", "web": ""}
+{"n": "Villabianca Cafè", "tipo": "cafe", "dir": "", "lat": 38.1413189, "lon": 13.3481804, "horas": "", "web": ""}
+{"n": "Vincent Cafe", "tipo": "cafe", "dir": "", "lat": 38.1113761, "lon": 13.3686518, "horas": "", "web": ""}
+{"n": "Vincenzo Bellini angelo della musica fu accolto e ospitato l'anno 1833", "tipo": "memorial", "dir": "", "lat": 38.1176573, "lon": 13.3601262, "horas": "", "web": ""}
+{"n": "Vincenzo Capuano", "tipo": "restaurant", "dir": "Via Emerico Amari 98", "lat": 38.1256968, "lon": 13.3593883, "horas": "", "web": ""}
+{"n": "Vincenzo Florio", "tipo": "memorial", "dir": "", "lat": 38.1164295, "lon": 13.3740254, "horas": "", "web": ""}
+{"n": "Vineria", "tipo": "bar", "dir": "Via San Lorenzo 288", "lat": 38.1652822, "lon": 13.3179047, "horas": "", "web": "https://www.sanlorenzomercato.it/bottega/vineria/"}
+{"n": "Vinile", "tipo": "bar", "dir": "Via Giuseppe Piazzi 19", "lat": 38.1242334, "lon": 13.3473713, "horas": "", "web": ""}
+{"n": "Vino Divino", "tipo": "restaurant", "dir": "Via Sant'Oliva 35,36", "lat": 38.1225598, "lon": 13.3539111, "horas": "", "web": "https://enotecavinodivino.com/"}
+{"n": "Vino pomodoro", "tipo": "restaurant", "dir": "", "lat": 38.1245146, "lon": 13.3586265, "horas": "", "web": ""}
+{"n": "Vinoversa", "tipo": "bar", "dir": "", "lat": 38.1256051, "lon": 13.3572743, "horas": "", "web": ""}
+{"n": "Vinum Bonum", "tipo": "wine", "dir": "Corso Finocchiaro Aprile 70", "lat": 38.1187072, "lon": 13.349237, "horas": "Mo-Sa 10:00-13:30,16:00-20:00", "web": "https://enoteca-vinum-bonum.business.site/"}
+{"n": "Visiva stampa digitale insegne", "tipo": "gift", "dir": "Viale delle Alpi 36b", "lat": 38.1415987, "lon": 13.3345868, "horas": "", "web": "https://www.visiva.net/"}
+{"n": "Vista dal campanile", "tipo": "viewpoint", "dir": "", "lat": 38.1090903, "lon": 13.3546006, "horas": "", "web": ""}
+{"n": "Viticultori Associati Canicatti", "tipo": "wine", "dir": "", "lat": 38.1167513, "lon": 13.3460919, "horas": "", "web": ""}
+{"n": "Vittime civili di guerra", "tipo": "memorial", "dir": "", "lat": 38.1147766, "lon": 13.3567785, "horas": "", "web": ""}
+{"n": "Vivaio Frutti di Mare", "tipo": "seafood", "dir": "", "lat": 38.1241248, "lon": 13.3484691, "horas": "", "web": ""}
+{"n": "Vivaio Gold", "tipo": "seafood", "dir": "", "lat": 38.1204307, "lon": 13.3062509, "horas": "", "web": ""}
+{"n": "Vizi & Sfizi", "tipo": "restaurant", "dir": "", "lat": 38.1540379, "lon": 13.3308579, "horas": "", "web": ""}
+{"n": "Voglia di Pizza", "tipo": "restaurant", "dir": "Via Chiavettieri", "lat": 38.1179924, "lon": 13.366214, "horas": "Tu-Su 10:00-24:00; Mo off", "web": ""}
+{"n": "Vossia", "tipo": "restaurant", "dir": "", "lat": 38.1173163, "lon": 13.360732, "horas": "", "web": ""}
+{"n": "Wakami Sushi", "tipo": "restaurant", "dir": "Piazza Unità d'Italia 10", "lat": 38.1378264, "lon": 13.3443549, "horas": "Tu-Su 12:00-15:00, 19:00-23:30", "web": ""}
+{"n": "Wasabi", "tipo": "restaurant", "dir": "", "lat": 38.1239085, "lon": 13.3482485, "horas": "", "web": ""}
+{"n": "WenCheng Ramen", "tipo": "restaurant", "dir": "Via Roma 198", "lat": 38.1159748, "lon": 13.3637887, "horas": "", "web": ""}
+{"n": "Whisky & Drink", "tipo": "bar", "dir": "Via Giosuè Carducci 36", "lat": 38.1245025, "lon": 13.3526089, "horas": "", "web": ""}
+{"n": "White", "tipo": "pub", "dir": "Scalo dell'Arenella 66", "lat": 38.1502772, "lon": 13.3734157, "horas": "", "web": ""}
+{"n": "Wild", "tipo": "restaurant", "dir": "", "lat": 38.121175, "lon": 13.3588942, "horas": "", "web": ""}
+{"n": "Willy", "tipo": "bar", "dir": "", "lat": 38.1017938, "lon": 13.3615873, "horas": "", "web": ""}
+{"n": "Wok One", "tipo": "restaurant", "dir": "Via San Lorenzo 288", "lat": 38.1653851, "lon": 13.31778, "horas": "", "web": "https://www.sanlorenzomercato.it/bottega/wok-one/"}
+{"n": "Wok one", "tipo": "restaurant", "dir": "", "lat": 38.1274083, "lon": 13.3553501, "horas": "", "web": "https://www.wok-one.it/"}
+{"n": "X - Sushi", "tipo": "restaurant", "dir": "Viale Strasburgo 350", "lat": 38.1568438, "lon": 13.3259576, "horas": "Mo-Su 11:00-15:30, 19:00-23:30", "web": ""}
+{"n": "Xò", "tipo": "pub", "dir": "", "lat": 38.1418556, "lon": 13.3366876, "horas": "", "web": ""}
+{"n": "Yogurtlandia", "tipo": "ice_cream", "dir": "", "lat": 38.1141712, "lon": 13.3575302, "horas": "", "web": ""}
+{"n": "Yoshi", "tipo": "restaurant", "dir": "", "lat": 38.124113, "lon": 13.3587438, "horas": "", "web": ""}
+{"n": "Zafferano", "tipo": "restaurant", "dir": "", "lat": 38.1256492, "lon": 13.3540715, "horas": "", "web": ""}
+{"n": "Zaliclò", "tipo": "restaurant", "dir": "", "lat": 38.1075077, "lon": 13.3406642, "horas": "", "web": ""}
+{"n": "Zammu Drink and More", "tipo": "bar", "dir": "Piazza Rivoluzione", "lat": 38.1140417, "lon": 13.3667363, "horas": "", "web": ""}
+{"n": "Zangaloro Meat Factory", "tipo": "fast_food", "dir": "Via Generale Giuseppe Arimondi 35", "lat": 38.1367412, "lon": 13.3516267, "horas": "", "web": "https://www.zangaloro.it/home"}
+{"n": "Zangaloro Meat Factory", "tipo": "fast_food", "dir": "Viale Venere 1", "lat": 38.1887308, "lon": 13.3246703, "horas": "", "web": "https://www.zangaloro.it/home/rYD5feNjWa9EmbdqMbDubdwi"}
+{"n": "Zanzibar", "tipo": "bar", "dir": "Via Giuseppe Pitrè 195", "lat": 38.110684, "lon": 13.3254308, "horas": "", "web": ""}
+{"n": "Zero Glutine", "tipo": "bakery", "dir": "Piazza Principe di Camporeale 30", "lat": 38.1203442, "lon": 13.3398851, "horas": "", "web": "https://www.zeroglutinelife.it/"}
+{"n": "Ziatina", "tipo": "pub", "dir": "", "lat": 38.1209203, "lon": 13.3585685, "horas": "", "web": ""}
+{"n": "Zona di trafico librario", "tipo": "books", "dir": "", "lat": 38.120974, "lon": 13.3619731, "horas": "Mo-Sa 09:00-18:00", "web": ""}
+{"n": "al Pollo Duemila", "tipo": "restaurant", "dir": "Corso Calatafimi 745", "lat": 38.1023962, "lon": 13.3283418, "horas": "Mo-Su 17:30-22:30", "web": ""}
+{"n": "al viale", "tipo": "restaurant", "dir": "", "lat": 38.1284215, "lon": 13.3538143, "horas": "", "web": ""}
+{"n": "antico forno scalavino", "tipo": "bakery", "dir": "", "lat": 38.1209915, "lon": 13.3353611, "horas": "", "web": ""}
+{"n": "bioesserì", "tipo": "restaurant", "dir": "Via Giuseppe La Farina 4", "lat": 38.1295964, "lon": 13.3514443, "horas": "Mo-Su 08:00-00:00", "web": "https://www.bioesseri.it/bioesseri-palermo/"}
+{"n": "byblo's", "tipo": "restaurant", "dir": "", "lat": 38.1285731, "lon": 13.3540175, "horas": "", "web": ""}
+{"n": "carizzi d'amuri", "tipo": "restaurant", "dir": "Via Lungarini 21", "lat": 38.1158196, "lon": 13.3673725, "horas": "", "web": ""}
+{"n": "centro città", "tipo": "restaurant", "dir": "", "lat": 38.1283392, "lon": 13.3540994, "horas": "", "web": ""}
+{"n": "champagneria", "tipo": "bar", "dir": "", "lat": 38.1211358, "lon": 13.3586952, "horas": "", "web": ""}
+{"n": "creperia", "tipo": "restaurant", "dir": "Via Giosuè Carducci 25", "lat": 38.1247945, "lon": 13.3528948, "horas": "", "web": ""}
+{"n": "di Vino in Gusto", "tipo": "restaurant", "dir": "Via Giuseppe Pagano", "lat": 38.1056892, "lon": 13.3332704, "horas": "", "web": ""}
+{"n": "divincibo", "tipo": "restaurant", "dir": "", "lat": 38.125737, "lon": 13.3537711, "horas": "", "web": ""}
+{"n": "enoTÈCO", "tipo": "bar", "dir": "", "lat": 38.1136897, "lon": 13.3668849, "horas": "", "web": ""}
+{"n": "faidathè", "tipo": "cafe", "dir": "", "lat": 38.1161465, "lon": 13.3666409, "horas": "", "web": ""}
+{"n": "grano granis", "tipo": "restaurant", "dir": "", "lat": 38.121367, "lon": 13.3596783, "horas": "", "web": ""}
+{"n": "i comparucci", "tipo": "restaurant", "dir": "Via Domenico Di Marco 5", "lat": 38.1261308, "lon": 13.3520933, "horas": "", "web": ""}
+{"n": "il Culinario", "tipo": "restaurant", "dir": "", "lat": 38.1211584, "lon": 13.3603103, "horas": "", "web": ""}
+{"n": "il fornaio Maniscalco", "tipo": "bakery", "dir": "Via Beati Paoli 18", "lat": 38.1162929, "lon": 13.3555777, "horas": "", "web": ""}
+{"n": "in ricordo di Enzo Fragalà", "tipo": "memorial", "dir": "", "lat": 38.1194753, "lon": 13.35308, "horas": "", "web": ""}
+{"n": "kitsch", "tipo": "bar", "dir": "", "lat": 38.1254777, "lon": 13.3531163, "horas": "", "web": ""}
+{"n": "la Casa del Pesce", "tipo": "seafood", "dir": "", "lat": 38.1245426, "lon": 13.3534078, "horas": "", "web": ""}
+{"n": "la Cueva", "tipo": "bar", "dir": "", "lat": 38.1108936, "lon": 13.3570609, "horas": "", "web": ""}
+{"n": "museo dell'Islam", "tipo": "museum", "dir": "Piazza Zisa", "lat": 38.1166201, "lon": 13.3410945, "horas": "", "web": ""}
+{"n": "panificio Porta Reale", "tipo": "bakery", "dir": "Via Nicolò Cervello 17", "lat": 38.1151724, "lon": 13.3736577, "horas": "", "web": ""}
+{"n": "ricordo della strage di via Carini", "tipo": "memorial", "dir": "", "lat": 38.1287494, "lon": 13.3558398, "horas": "", "web": ""}
+{"n": "rueBallu 36 Bookshop & Café", "tipo": "cafe", "dir": "Piazzetta Santa Sofia 4/5", "lat": 38.1172875, "lon": 13.3643556, "horas": "Mo-Sa 10:30-20:00", "web": "https://shop.rueballu.it/"}
+{"n": "sandwiches", "tipo": "fast_food", "dir": "", "lat": 38.1165273, "lon": 13.3745856, "horas": "", "web": ""}
+{"n": "sciampagna pasticceria", "tipo": "bakery", "dir": "Via Riccardo Wagner 8c", "lat": 38.1245832, "lon": 13.3580428, "horas": "", "web": ""}
+{"n": "seminara", "tipo": "cafe", "dir": "Via Cavour", "lat": 38.1222268, "lon": 13.3612512, "horas": "", "web": ""}
+{"n": "sushi station", "tipo": "fast_food", "dir": "", "lat": 38.1273073, "lon": 13.3562152, "horas": "", "web": ""}
+{"n": "uccisione di Gaetano Costa, 6 agosto 1980", "tipo": "memorial", "dir": "", "lat": 38.1214344, "lon": 13.3580787, "horas": "", "web": ""}
+{"n": "uccisione di Pietro Scaglione e Antonino Lorusso, 5 maggio 1971", "tipo": "memorial", "dir": "", "lat": 38.1126088, "lon": 13.3409389, "horas": "", "web": ""}

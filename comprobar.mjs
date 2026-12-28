@@ -2,8 +2,8 @@
 // URL=https://iaadileli.github.io/guias/ node comprobar.mjs → prueba la publicada
 // ANTES=carpeta → compara el texto con la copia de las guías originales
 import { createRequire } from "node:module"; import http from "node:http"; import fs from "node:fs"; import path from "node:path";
-const R = import.meta.dirname, { chromium } = createRequire(path.join(R, "../cata-te/"))("playwright-core");
-const G = { copenhague: "copenhague", tailandia: "viaje-tailandia-2026", lyon: "viaje-lyon-2026", nerja: "viaje-nerja-2026", londres: "viaje-londres-2026", vietnam: "viaje-vietnam-2026" };
+const R = import.meta.dirname, { chromium } = createRequire(path.join(R, "../palermo/"))("playwright-core");
+const G = { palermo: "palermo", copenhague: "copenhague", tailandia: "viaje-tailandia-2026", lyon: "viaje-lyon-2026", nerja: "viaje-nerja-2026", londres: "viaje-londres-2026", vietnam: "viaje-vietnam-2026" };
 const M = { ".html": "text/html", ".js": "text/javascript", ".webmanifest": "application/manifest+json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".mp3": "audio/mpeg" };
 let mal = 0; const ok = (c, t) => { console.log((c ? "  ✓ " : "  ✗ ") + t); if (!c) mal++; };
 const srv = http.createServer((q, s) => { let f = decodeURI(q.url.split("?")[0]); f = f.startsWith("/guias/") ? path.join(R, f.slice(6)) : path.join(process.env.ANTES || "/nada", f); if (f.endsWith("/")) f += "index.html";
@@ -12,10 +12,10 @@ const L = `http://localhost:${srv.address().port}/`, B = process.env.URL || L + 
 const b = await chromium.launch({ channel: "chromium" });
 const nuevo = async () => { const c = await b.newContext({ viewport: { width: 390, height: 844 } }); await c.route(u => ![new URL(L).host, new URL(B).host].includes(u.host), r => r.abort()); return c; };
 { console.log("Portada", B); const c = await nuevo(), p = await c.newPage(), e = []; p.on("pageerror", x => e.push(x.message)); await p.goto(B); await p.evaluate(() => navigator.serviceWorker.getRegistration("index.html")); await p.waitForTimeout(2500);
-  ok(await p.evaluate(() => [...document.images].every(i => i.complete && i.naturalWidth)) && await p.locator("li a").count() === 6, "seis portadas cargadas"); ok(p.url() === B + "index.html", "dirección " + p.url());
+  ok(await p.evaluate(() => [...document.images].every(i => i.complete && i.naturalWidth)) && await p.locator("li a").count() === 7, "siete portadas cargadas"); ok(p.url() === B + "index.html", "dirección " + p.url());
   ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "sin desbordes"); ok(!e.length, "sin errores " + e);
   for (const s of ["light", "dark"]) { await p.emulateMedia({ colorScheme: s }); await p.screenshot({ path: `${process.env.SALIDA || "."}/portada-${s}.png`, fullPage: true }); }
-  ok(JSON.stringify(await p.evaluate(() => caches.keys())) === '["guias-portada-v1"]', "caché propia"); await c.setOffline(true); await p.reload(); ok(await p.locator("li a").count() === 6 && await p.evaluate(() => [...document.images].every(i => i.complete && i.naturalWidth)), "portada sin conexión"); await c.close(); }
+  ok(JSON.stringify(await p.evaluate(() => caches.keys())) === '["guias-portada-v2"]', "caché propia"); await c.setOffline(true); await p.reload(); ok(await p.locator("li a").count() === 7 && await p.evaluate(() => [...document.images].every(i => i.complete && i.naturalWidth)), "portada sin conexión"); await c.close(); }
 for (const [g, v] of Object.entries(G)) { console.log(g); let t0 = null, r0 = [];
   if (process.env.ANTES) { const c = await nuevo(), p = await c.newPage(); p.on("response", r => r.status() >= 400 && r0.push(new URL(r.url()).pathname.split("/").slice(2).join("/"))); await p.goto(`${L}${v}/`, { waitUntil: "load" }); await p.waitForTimeout(800); t0 = await p.evaluate(() => document.body.innerText); await c.close(); }
   const c = await nuevo(), p = await c.newPage(), e = [], r = []; p.on("pageerror", x => e.push(x.message)); p.on("response", x => x.status() >= 400 && r.push(new URL(x.url()).pathname.split("/guias/" + g + "/")[1]));

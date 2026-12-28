@@ -1,0 +1,819 @@
+[
+ {
+  "nombre": "I Segreti del Chiostro",
+  "tipo": "pasteleria",
+  "zona": "capo",
+  "direccion": "Piazza Bellini 1, Palermo",
+  "lat": 38.1153751,
+  "lon": 13.3628714,
+  "que_es": "La dulcería del monasterio de Santa Caterina, abierta en 2017 para recuperar las recetas de los conventos de Palermo. Se come en el claustro, junto a la fuente.",
+  "por_que": "Es el único sitio donde probar juntos los dulces que hacían las monjas, y el cannolo te lo rellenan delante.",
+  "que_pedir": "Un cannolo para compartir (es enorme) y algo que no veréis en otro sitio: minne di vergine, trionfo di gola, fedde del cancelliere o un biscotto riccio de pistacho.",
+  "prueba": [
+   "cannolo",
+   "cassata",
+   "frutta-martorana"
+  ],
+  "precio": "€",
+  "precio_txt": "Cannolo: 4,50 € y 6 € según dos reseñas de Wanderlog (en 2021 costaba 2,50 €). Trionfo di gola, 6 € la ración en 2021.",
+  "horario": "lun 10-17:30 · mar 10-17:30 · mié 10-17:30 · jue 10-17:30 · vie 10-17:30 · sáb 10-17:30 · dom 10-17:30",
+  "reservar": "No hace falta",
+  "web": "https://isegretidelchiostro.shop/",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseñas de septiembre y noviembre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Cierra a las 17:30. Suele haber cola. Google y The Infatuation dan el número 33 de la plaza; OpenStreetMap, el 1: es la entrada del monasterio.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/1160327",
+   "https://www.scattidigusto.it/dolci-di-palermo-i-10-piu-antichi-alla-pasticceria-i-segreti-del-chiostro",
+   "https://theinfatuation.com/palermo/guides/best-restaurants-bars-palermo"
+  ]
+ },
+ {
+  "nombre": "Pasticceria Cappello",
+  "tipo": "pasteleria",
+  "zona": "ballaro",
+  "direccion": "Via Colonna Rotta 68, Palermo",
+  "lat": 38.1121405,
+  "lon": 13.3502492,
+  "que_es": "Pastelería de barrio detrás del Palacio Real, que empezó como lechería en los años cuarenta. Es la casa de la setteveli palermitana.",
+  "por_que": "La setteveli de referencia y un cannolo rellenado al momento que 50 Top Italy puso tercero de su lista en 2023.",
+  "que_pedir": "Un trozo de setteveli, un cannolo y, para desayunar, iris o cruasán de ricotta.",
+  "prueba": [
+   "setteveli",
+   "cannolo",
+   "iris"
+  ],
+  "precio": "€",
+  "precio_txt": "Dulces a 1,50-2 € según una reseña de Wanderlog.",
+  "horario": "lun 7-22 · mar 7-22 · mié cerrado · jue 7-22 · vie 7-22 · sáb 7-22 · dom 7-22",
+  "reservar": "No hace falta",
+  "web": "https://www.pasticceriacappello.it/",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseñas hasta octubre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Cierra los miércoles. La cassata la tienen sobre todo en Navidad, según Scatti di Gusto (2024). La paternidad de la setteveli se la disputan varios pasteleros.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/338419",
+   "https://www.scattidigusto.it/locali/pasticcerie-a-palermo-cannoli-e-cassate-migliori/",
+   "https://www.palermolive.it/la-top10-dei-migliori-cannoli-ci-sono-5-pasticcerie-di-palermo-ecco-quali/",
+   "https://theinfatuation.com/palermo/guides/best-restaurants-bars-palermo",
+   "https://www.mirasicily.com/sicilian-pastry-guide/"
+  ]
+ },
+ {
+  "nombre": "Pasticceria Costa",
+  "tipo": "pasteleria",
+  "zona": "capo",
+  "direccion": "Via Maqueda 174, Palermo",
+  "lat": 38.1158462,
+  "lon": 13.3612672,
+  "que_es": "Pastelería clásica de Palermo con tienda junto a los Quattro Canti y mesas para sentarse.",
+  "por_que": "Buenos cannoli y cassata en pleno centro y hasta tarde: empató en cabeza en la cata de cannoli de Dissapore.",
+  "que_pedir": "Cannolo y cassata; también iris frita y granita.",
+  "prueba": [
+   "cannolo",
+   "cassata",
+   "frutta-martorana"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 8:30-23:30 · mar 8:30-23:30 · mié 8:30-23:30 · jue 8:30-23:30 · vie 8:30-00 · sáb 8:30-00 · dom 8:30-23:30",
+  "reservar": "No hace falta",
+  "web": "https://www.pasticceriacosta.com/",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseñas hasta octubre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Scatti di Gusto (2024) dice que rellenan los cannoli «casi al momento»; una reseña cuenta que se lo rellenaron delante. Hay quejas sobre el trato. La casa madre está en Via D'Annunzio 15.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/1469381",
+   "https://www.scattidigusto.it/locali/pasticcerie-a-palermo-cannoli-e-cassate-migliori/",
+   "https://www.dissapore.com/locali/palermo-cannoli-siciliani-migliori/",
+   "https://www.dissapore.com/locali/palermo-cassata-migliore/",
+   "https://www.scattidigusto.it/cannoli-siciliani-la-classifica-delle-10-migliori-pasticcerie-in-sicilia"
+  ]
+ },
+ {
+  "nombre": "Sciampagna",
+  "tipo": "pasteleria",
+  "zona": "politeama",
+  "direccion": "Via Riccardo Wagner 8c, Palermo",
+  "lat": 38.1245832,
+  "lon": 13.3580428,
+  "que_es": "La tienda en Palermo de Carmelo Sciampagna, pastelero de Marineo. Pastelería moderna, con sala arriba para desayunar.",
+  "por_que": "Es la única pastelería de la ciudad con Tre Torte del Gambero Rosso en la guía 2027.",
+  "que_pedir": "Cassata en monoporción, cannolo y la bollería del desayuno.",
+  "prueba": [
+   "cassata",
+   "cannolo"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun cerrado · mar 8-19:30 · mié 8-19:30 · jue 8-19:30 · vie 8-19:30 · sáb 8-19:30 · dom 8-19:30",
+  "reservar": "No hace falta",
+  "web": "",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Tre Torte en la guía Gambero Rosso 2027 (dic-2026); reseñas de 2026",
+  "notas": "Google Maps la sitúa en el número 10.",
+  "fuentes": [
+   "https://www.besicilymag.it/2026/12/food/tre-torte-gambero-rosso-2027-pasticcerie-siciliane/",
+   "https://www.scattidigusto.it/locali/pasticcerie-a-palermo-cannoli-e-cassate-migliori/",
+   "https://wanderlog.com/place/details/2636830"
+  ]
+ },
+ {
+  "nombre": "Oscar 1965",
+  "tipo": "pasteleria",
+  "zona": "politeama",
+  "direccion": "Via Mariano Migliaccio 39, Palermo",
+  "lat": 38.128834,
+  "lon": 13.3324534,
+  "que_es": "Pastelería de barrio en la zona de Notarbartolo, lejos del circuito turístico.",
+  "por_que": "Scatti di Gusto llamó «clamorosa» a su cassata en 2024, y la guía Gambero Rosso 2027 le da un premio especial por su vínculo con el territorio.",
+  "que_pedir": "Cassata y cannolo; si queréis algo salado, sus arancine.",
+  "prueba": [
+   "cassata",
+   "cannolo"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 6-21 · mar 6-21 · mié 6-21 · jue 6-21 · vie 6-21 · sáb 6-21 · dom 6-21",
+  "reservar": "No hace falta",
+  "web": "https://www.oscar1965.com/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Premio en la guía Gambero Rosso 2027 (dic-2026); ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Queda lejos del centro: conviene ir en autobús o taxi. OpenStreetMap recoge otro horario (7-22).",
+  "fuentes": [
+   "https://www.scattidigusto.it/locali/pasticcerie-a-palermo-cannoli-e-cassate-migliori/",
+   "https://www.besicilymag.it/2026/12/food/tre-torte-gambero-rosso-2027-pasticcerie-siciliane/",
+   "https://www.dissapore.com/locali/palermo-cannoli-siciliani-migliori/",
+   "https://www.dissapore.com/locali/palermo-cassata-migliore/",
+   "https://wanderlog.com/place/details/1558421"
+  ]
+ },
+ {
+  "nombre": "Antico Caffè Spinnato",
+  "tipo": "pasteleria",
+  "zona": "politeama",
+  "direccion": "Via Principe di Belmonte 107, Palermo",
+  "lat": 38.1238615,
+  "lon": 13.3568186,
+  "que_es": "Café y pastelería de 1860 con terraza en una calle peatonal, cerca del Politeama.",
+  "por_que": "Ganó la cata de cassate de Dissapore en 2017 con un 9,5.",
+  "que_pedir": "Cassata, cannolo o cornetto de ricotta, mejor en la barra.",
+  "prueba": [
+   "cassata",
+   "cannolo"
+  ],
+  "precio": "€€",
+  "precio_txt": "Una reseña cita 26 € por dos sándwiches y dos cafés en mesa.",
+  "horario": "lun 7-01 · mar 7-01 · mié 7-01 · jue 7-01 · vie 7-01 · sáb 7-01 · dom 7-01",
+  "reservar": "No hace falta",
+  "web": "https://www.spinnato.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas hasta octubre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Nota floja en Google (3,8) y quejas por el servicio en mesa. En 2024 Scatti di Gusto encontró la cassata «un poco seca».",
+  "fuentes": [
+   "https://www.dissapore.com/locali/palermo-cassata-migliore/",
+   "https://www.scattidigusto.it/locali/pasticcerie-a-palermo-cannoli-e-cassate-migliori/",
+   "https://wanderlog.com/place/details/483972",
+   "https://www.younipa.it/la-classifica-delle-migliori-pasticcerie-di-palermo/"
+  ]
+ },
+ {
+  "nombre": "Pasticceria Porta Sant'Agata",
+  "tipo": "pasteleria",
+  "zona": "ballaro",
+  "direccion": "Via Pietro Mignosi 10, Palermo",
+  "lat": 38.1103003,
+  "lon": 13.3614062,
+  "que_es": "Pastelería pequeña de barrio en el borde del mercado de Ballarò, con precios de vecino.",
+  "por_que": "Es la que tenéis más a mano, y cuesta bastante menos que las de Via Maqueda según sus clientes.",
+  "que_pedir": "Una bandeja de mignon variados, un cannolo pequeño, una minna di Sant'Agata y, en verano, brioche con helado.",
+  "prueba": [
+   "cannolo",
+   "brioche-gelato"
+  ],
+  "precio": "€",
+  "precio_txt": "Brioche con helado, 2 € (reseña de 2023); bandeja de 10 mignon, 5 € (reseña de 2021).",
+  "horario": "lun cerrado · mar 6:45-21 · mié 6:45-21 · jue 6:45-21 · vie 6:45-21 · sáb 6:45-21 · dom 6:45-21",
+  "reservar": "No hace falta",
+  "web": "https://www.pasticceriaportasantagata.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseña de abril de 2026, que elogia el cannolo; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Google la llama Via Porta Sant'Agata 10. Cuesta encontrarla. No consta si rellenan los cannoli al momento, y no sale en las guías: se basa en reseñas.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/2636806",
+   "https://www.pasticceriaportasantagata.it/"
+  ]
+ },
+ {
+  "nombre": "Pasticceria Massaro",
+  "tipo": "pasteleria",
+  "zona": "ballaro",
+  "direccion": "Via Ernesto Basile 26, Palermo",
+  "lat": 38.1070212,
+  "lon": 13.3540883,
+  "que_es": "Bar-pastelería grande junto a la universidad, lleno de estudiantes desde las seis de la mañana.",
+  "por_que": "Desayuno palermitano sin turistas: iris de ricotta y rosticceria.",
+  "que_pedir": "Iris con ricotta y una arancina.",
+  "prueba": [
+   "iris",
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 6-22 · mar 6-22 · mié 6-22 · jue 6-22 · vie 6-22 · sáb 6-22 · dom 6-22",
+  "reservar": "No hace falta",
+  "web": "",
+  "nota": 1,
+  "verificado": true,
+  "abierto_2026": "ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Los elogios al iris vienen de reseñas antiguas de Tripadvisor; las arancine las cita el Gambero Rosso.",
+  "fuentes": [
+   "https://www.tripadvisor.it/ShowUserReviews-g187890-d3589856-r147510045-Bar_pasticceria_Massaro-Palermo_Province_of_Palermo_Sicily.html",
+   "https://www.gamberorosso.it/rubriche/miniguide/dove-mangiare-arancine-palermo/",
+   "https://www.google.com/maps/search/?api=1&query=Pasticceria+Massaro+via+Ernesto+Basile+Palermo"
+  ]
+ },
+ {
+  "nombre": "Cannoli & Co.",
+  "tipo": "pasteleria",
+  "zona": "capo",
+  "direccion": "Via Maqueda 266, Palermo",
+  "lat": 38.1176559,
+  "lon": 13.3601055,
+  "que_es": "Tienda dedicada a los cannoli en la calle más turística de Palermo.",
+  "por_que": "Los preparan a la vista y abre hasta la noche.",
+  "que_pedir": "El de ricotta clásico, sin complicarse con los sabores.",
+  "prueba": [
+   "cannolo"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 10-23 · mar 10-23 · mié 10-23 · jue 10-23 · vie 10-00 · sáb 10-00 · dom 10-23",
+  "reservar": "No hace falta",
+  "web": "https://www.cannolieco.it/",
+  "nota": 1,
+  "verificado": true,
+  "abierto_2026": "Reseñas hasta septiembre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Muy turístico. Buen plan B si Costa está lleno. No aparece en las catas de la prensa italiana consultadas.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/2062007",
+   "https://www.italia.it/it/sicilia/palermo/dove-mangiare/cannoli-e-co",
+   "https://www.cannolieco.it/"
+  ]
+ },
+ {
+  "nombre": "Pasticceria Scimone",
+  "tipo": "pasteleria",
+  "zona": "capo",
+  "direccion": "Via Imera 8, Palermo",
+  "lat": 38.1179201,
+  "lon": 13.3486626,
+  "que_es": "Pastelería tradicional entre el Capo y la Zisa, con clientela del barrio.",
+  "por_que": "Buen sitio para una cassata o una cassatina sin pagar precio de centro.",
+  "que_pedir": "Cassatina o porción de cassata; en Navidad, buccellati.",
+  "prueba": [
+   "cassata"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 7-20:30 · mar 7-20:30 · mié 7-20:30 · jue 7-20:30 · vie 7-20:30 · sáb 7-20:30 · dom 7-19:30",
+  "reservar": "No hace falta",
+  "web": "https://pasticceriascimone.com/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Web propia con avisos de Navidad de 2026; reseña de octubre de 2026",
+  "notas": "Dissapore la incluyó en su cata de cassate de 2017 (mitad de tabla). Coordenadas de Google Maps.",
+  "fuentes": [
+   "https://www.dissapore.com/locali/palermo-cassata-migliore/",
+   "https://www.gamberorosso.it/attualita/migliori-buccellati-di-palermo/",
+   "https://wanderlog.com/place/details/2002959",
+   "https://pasticceriascimone.com/"
+  ]
+ },
+ {
+  "nombre": "Bar Rosanero",
+  "tipo": "pasteleria",
+  "zona": "kalsa",
+  "direccion": "Piazzetta Porta Reale 6, Palermo",
+  "lat": 38.1143678,
+  "lon": 13.3740135,
+  "que_es": "Bar-pastelería familiar de la Kalsa, cerca del Foro Italico y el Jardín Botánico.",
+  "por_que": "Su cassata quedó segunda en la cata de Dissapore de 2017, por delante de casas mucho más famosas.",
+  "que_pedir": "Cassata o cassatina, y un cannolo de ricotta.",
+  "prueba": [
+   "cassata",
+   "cannolo"
+  ],
+  "precio": "€",
+  "precio_txt": "Cannolo, 2 € según una reseña de Wanderlog.",
+  "horario": "lun cerrado · mar 7-21 · mié 7-21 · jue 7-21 · vie 7-21 · sáb 7-21 · dom 7-21",
+  "reservar": "No hace falta",
+  "web": "http://www.barrosanero.com/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de abril de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "",
+  "fuentes": [
+   "https://www.dissapore.com/locali/palermo-cassata-migliore/",
+   "https://wanderlog.com/place/details/2298409",
+   "https://www.italia.it/it/sicilia/palermo/dove-mangiare/bar-rosanero"
+  ]
+ },
+ {
+  "nombre": "Pasticceria Da Josè",
+  "tipo": "pasteleria",
+  "zona": "kalsa",
+  "direccion": "Via Messina Marine 265, Palermo",
+  "lat": 38.105429,
+  "lon": 13.3884112,
+  "que_es": "Pastelería y heladería familiar desde 1960 en Romagnolo, el paseo marítimo al sureste del centro.",
+  "por_que": "Es la favorita de los que comparan cannoli: empatada en cabeza en Dissapore (2017), séptima de Sicilia en Scatti di Gusto (2021) y novena en 50 Top Italy (2023).",
+  "que_pedir": "Cannolo, y si hace calor un pezzo duro (helado cortado en porción).",
+  "prueba": [
+   "cannolo"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "",
+  "reservar": "No hace falta",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Está fuera del centro (unos 3 km de Ballarò); la zona «kalsa» es solo la más próxima de la lista. Google da 8-20 los lunes; el resto de la semana, sin confirmar. Coordenadas de Google Maps.",
+  "fuentes": [
+   "https://www.dissapore.com/locali/palermo-cannoli-siciliani-migliori/",
+   "https://www.scattidigusto.it/cannoli-siciliani-la-classifica-delle-10-migliori-pasticcerie-in-sicilia",
+   "https://www.palermolive.it/la-top10-dei-migliori-cannoli-ci-sono-5-pasticcerie-di-palermo-ecco-quali/",
+   "https://www.scattidigusto.it/locali/gelaterie-artigianali-palermo-guida-quartieri/",
+   "https://www.google.com/maps/search/?api=1&query=Pasticceria+Da+José+via+Messina+Marine+Palermo"
+  ]
+ },
+ {
+  "nombre": "ExtraBar Petta",
+  "tipo": "pasteleria",
+  "zona": "excursiones",
+  "direccion": "Piazza Vittorio Emanuele 4, Piana degli Albanesi",
+  "lat": 37.9971623,
+  "lon": 13.2836342,
+  "que_es": "Bar-pastelería en la plaza de Piana degli Albanesi, el pueblo de los cannoli, a unos 40 minutos en coche.",
+  "por_que": "Segundo de Sicilia en Scatti di Gusto (2021) y sexto en 50 Top Italy (2023).",
+  "que_pedir": "Un cannolo por cabeza… o a medias: pesa unos 180 g.",
+  "prueba": [
+   "cannolo"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 6-21 · mar cerrado · mié 6-21 · jue 6-20 · vie 6-21 · sáb 6-21 · dom 6-21",
+  "reservar": "No hace falta",
+  "web": "https://www.extrabarpetta.com/",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseñas hasta agosto de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Solo compensa si tenéis coche o vais a Piana de todas formas. Coordenadas de Google Maps. En el mismo pueblo, Pasticceria Di Noto (décima en 50 Top Italy), que cierra los lunes.",
+  "fuentes": [
+   "https://www.scattidigusto.it/cannoli-siciliani-la-classifica-delle-10-migliori-pasticcerie-in-sicilia",
+   "https://www.palermolive.it/la-top10-dei-migliori-cannoli-ci-sono-5-pasticcerie-di-palermo-ecco-quali/",
+   "https://wanderlog.com/place/details/572893"
+  ]
+ },
+ {
+  "nombre": "Pasticceria Palazzolo",
+  "tipo": "pasteleria",
+  "zona": "excursiones",
+  "direccion": "Via Nazionale 123, Cinisi",
+  "lat": 38.1621056,
+  "lon": 13.1026754,
+  "que_es": "Pastelería centenaria (1920) en Cinisi, el pueblo del aeropuerto, con cafetería. Tiene también tienda dentro del aeropuerto.",
+  "por_que": "Tre Torte del Gambero Rosso en las guías 2026 y 2027, y queda junto al aeropuerto.",
+  "que_pedir": "Cassata o cannolo; en la tienda del aeropuerto, dulces para llevar.",
+  "prueba": [
+   "cassata",
+   "cannolo"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "",
+  "reservar": "No hace falta",
+  "web": "https://www.pasticceriapalazzolo.com/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Tre Torte en la guía Gambero Rosso 2027 (dic-2026); ficha de Google Maps activa el 28-dic-2026",
+  "notas": "No he encontrado horario fiable: llamad antes. Coordenadas de Google Maps.",
+  "fuentes": [
+   "https://www.besicilymag.it/2026/12/food/tre-torte-gambero-rosso-2027-pasticcerie-siciliane/",
+   "https://www.younipa.it/la-classifica-delle-migliori-pasticcerie-di-palermo/",
+   "https://www.allfoodsicily.it/la-sicilia-piu-dolce-per-gambero-rosso-ecco-i-premiati-nella-guida-pasticcerie-2026/",
+   "https://www.pasticceriapalazzolo.com/"
+  ]
+ },
+ {
+  "nombre": "Cappadonia Gelati",
+  "tipo": "heladeria",
+  "zona": "capo",
+  "direccion": "Via Vittorio Emanuele 401, Palermo",
+  "lat": 38.1147465,
+  "lon": 13.3589598,
+  "que_es": "La heladería de Antonio Cappadonia, maestro heladero de Cerda, a dos pasos de la Catedral.",
+  "por_que": "La única de Palermo con Tre Coni del Gambero Rosso; en la guía 2027 recibió además un premio a su trayectoria.",
+  "que_pedir": "Un sorbete de fruta de temporada y pistacho, en brioche.",
+  "prueba": [
+   "brioche-gelato"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 10-23 · mar 10-23 · mié 10-23 · jue 10-23 · vie 10-23 · sáb 10-00 · dom 10-23",
+  "reservar": "No hace falta",
+  "web": "https://www.cappadonia.it/",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Premio en la guía Gambero Rosso 2027 (jun-2026); reseñas de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Hace sorbetes, no granita. Hay otra tienda en Piazzetta Bagnasco (cierra los lunes).",
+  "fuentes": [
+   "https://www.gamberorosso.it/notizie/attualita/migliori-gelaterie-italia-2027-tre-coni/",
+   "https://wanderlog.com/place/details/1665542",
+   "https://www.allfoodsicily.it/le-sette-migliori-gelaterie-a-palermo-secondo-gambero-rosso/",
+   "https://www.dissapore.com/locali/granite-a-palermo-le-migliori-del-2019/"
+  ]
+ },
+ {
+  "nombre": "BarConi",
+  "tipo": "heladeria",
+  "zona": "ballaro",
+  "direccion": "Via Benfratelli 7, Palermo",
+  "lat": 38.1123181,
+  "lon": 13.3594964,
+  "que_es": "Heladería social de Moltivolti, llevada por personas migrantes, en Piazza Mediterraneo. El helado es de Cappadonia.",
+  "por_que": "Helado del mejor heladero de la ciudad a cinco minutos de vuestra casa.",
+  "que_pedir": "El sabor «Moltivolti»: crema de cacahuete, arroz inflado y limón.",
+  "prueba": [],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "",
+  "reservar": "No hace falta",
+  "web": "",
+  "nota": 2,
+  "verificado": false,
+  "abierto_2026": "Google Maps la da como «cerrada temporalmente» el 28-dic-2026",
+  "notas": "Seguramente cierre de invierno, pero no he encontrado fecha de reapertura: confirmadlo antes de contar con ella. Tuvo dos conos del Gambero Rosso en 2023.",
+  "fuentes": [
+   "https://www.con-gelato.it/notizie-congelate/gelaterie-e-guide-locali/10-gelaterie-da-provare-palermo/",
+   "https://www.allfoodsicily.it/le-sette-migliori-gelaterie-a-palermo-secondo-gambero-rosso/",
+   "https://www.vita.it/storie-e-persone/barconi-la-gelateria-sociale-senza-confini/",
+   "https://www.google.com/maps/search/?api=1&query=BarConi+via+Benfratelli+Palermo"
+  ]
+ },
+ {
+  "nombre": "Belli Freschi",
+  "tipo": "heladeria",
+  "zona": "ballaro",
+  "direccion": "Piazza del Ponticello 3, Palermo",
+  "lat": 38.1136941,
+  "lon": 13.3619725,
+  "que_es": "Granita sin lácteos y helado artesano en una placita tranquila entre Ballarò y Piazza Bellini. La brioche la hornean ellos.",
+  "por_que": "La granita que The Infatuation recomienda en Palermo, y al lado del mercado.",
+  "que_pedir": "Granita de fruta de temporada (mora, melocotón) con brioche.",
+  "prueba": [
+   "granita",
+   "brioche-gelato"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "",
+  "reservar": "No hace falta",
+  "web": "",
+  "nota": 2,
+  "verificado": false,
+  "abierto_2026": "Google Maps la da como «cerrada temporalmente» el 28-dic-2026; recomendada por The Infatuation en junio de 2025",
+  "notas": "Seguramente cierre de invierno; sin fecha de reapertura confirmada. No confundir con la de San Vito Lo Capo.",
+  "fuentes": [
+   "https://theinfatuation.com/palermo/reviews/belli-freschi",
+   "https://theinfatuation.com/palermo/guides/best-restaurants-bars-palermo",
+   "https://www.google.com/maps/search/?api=1&query=Belli+Freschi+Piazza+del+Ponticello+Palermo"
+  ]
+ },
+ {
+  "nombre": "Gelateria Al Cassaro",
+  "tipo": "heladeria",
+  "zona": "kalsa",
+  "direccion": "Via Vittorio Emanuele 214, Palermo",
+  "lat": 38.1166741,
+  "lon": 13.3640826,
+  "que_es": "Heladería del centro, cerca del cruce con Via Roma, abierta en 2013.",
+  "por_que": "Granitas en la selección de Dissapore y brioche sin manteca de cerdo.",
+  "que_pedir": "Granita de moras (gelsi) y brioche.",
+  "prueba": [
+   "granita",
+   "brioche-gelato"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "",
+  "reservar": "No hace falta",
+  "web": "http://www.alcassarogelateria.it/",
+  "nota": 2,
+  "verificado": false,
+  "abierto_2026": "Reseñas hasta septiembre de 2026, pero Google Maps y Wanderlog la dan como «cerrada temporalmente» en diciembre",
+  "notas": "Parece un cierre de invierno; sin fecha de reapertura confirmada.",
+  "fuentes": [
+   "https://www.dissapore.com/locali/granite-a-palermo-le-migliori-del-2019/",
+   "https://www.scattidigusto.it/locali/gelaterie-artigianali-palermo-guida-quartieri/",
+   "https://wanderlog.com/place/details/1555498"
+  ]
+ },
+ {
+  "nombre": "Antica Gelateria Ilardo",
+  "tipo": "heladeria",
+  "zona": "kalsa",
+  "direccion": "Foro Italico Umberto I 11/12, Palermo",
+  "lat": 38.1170817,
+  "lon": 13.3729885,
+  "que_es": "La heladería histórica del paseo marítimo, abierta hacia 1860, con terraza.",
+  "por_que": "Conserva los helados antiguos de Palermo, los pezzi duri, y la granita rascada de bar.",
+  "que_pedir": "Un giardinetto (pezzo duro) o granita de limón.",
+  "prueba": [
+   "granita"
+  ],
+  "precio": "€",
+  "precio_txt": "Tarrina grande de tres bolas, 4 € según una reseña de Wanderlog.",
+  "horario": "",
+  "reservar": "No hace falta",
+  "web": "https://www.anticagelateriailardo.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseña de mayo de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Horarios contradictorios: su web dice 11-20 todos los días; Google, 11-02 los lunes; Wanderlog, lunes cerrado. Nota media floja en Google (3,9); también sirve comidas.",
+  "fuentes": [
+   "https://www.dissapore.com/locali/granite-a-palermo-le-migliori-del-2019/",
+   "https://www.scattidigusto.it/locali/gelaterie-artigianali-palermo-guida-quartieri/",
+   "https://www.palermolive.it/gelati-e-granite-a-palermo-le-10-migliori-proposte-della-citta/",
+   "https://wanderlog.com/place/details/3390466",
+   "https://www.anticagelateriailardo.it/"
+  ]
+ },
+ {
+  "nombre": "Gelateria Da Ciccio (Adelfio)",
+  "tipo": "heladeria",
+  "zona": "ballaro",
+  "direccion": "Corso dei Mille 73, Palermo",
+  "lat": 38.1107948,
+  "lon": 13.3687248,
+  "que_es": "Heladería popular detrás de la estación, de la misma familia desde los años treinta.",
+  "por_que": "Brioche con helado de barrio, abierta desde primera hora y también en invierno.",
+  "que_pedir": "Brioche con helado o con granita.",
+  "prueba": [
+   "brioche-gelato",
+   "granita"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 7-22 · mar 7-22 · mié 7-22 · jue 7-22 · vie 7-20 · sáb 7-22 · dom 7-22",
+  "reservar": "No hace falta",
+  "web": "https://gelateriadaciccio.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas hasta octubre de 2026",
+  "notas": "El cierre a las 20 los viernes parece raro: comprobadlo. OpenStreetMap dice 7-24. Enfrente está Da Carlo (n.º 72), que cierra los lunes.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/1484623",
+   "https://www.palermolive.it/gelati-e-granite-a-palermo-le-10-migliori-proposte-della-citta/"
+  ]
+ },
+ {
+  "nombre": "Q-Tuppo",
+  "tipo": "heladeria",
+  "zona": "ballaro",
+  "direccion": "Corso Calatafimi 9, Palermo",
+  "lat": 38.1121131,
+  "lon": 13.3522974,
+  "que_es": "Local pequeño pasado Porta Nuova, dedicado a la granita al estilo de Messina con su brioche.",
+  "por_que": "Granita cremosa y brioche templada junto al Palacio Real, también en invierno.",
+  "que_pedir": "Granita de almendra o de fruta de temporada, con nata y brioche.",
+  "prueba": [
+   "granita"
+  ],
+  "precio": "€",
+  "precio_txt": "Una reseña de Wanderlog cita unos 3,50 € la granita y 1,50 € la brioche.",
+  "horario": "lun 10:30-18 · mar cerrado · mié 10:30-18 · jue 10:30-18 · vie 10:30-18 · sáb 10:30-18 · dom 10:30-18",
+  "reservar": "No hace falta",
+  "web": "https://qtuppostore.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas hasta octubre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Horario de invierno; otro directorio daba cierre a medianoche en 2025.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/6841388",
+   "https://www.palermolive.it/gelati-e-granite-a-palermo-le-10-migliori-proposte-della-citta/",
+   "https://trova-aperto.it/palermo/q-tuppo-2652576"
+  ]
+ },
+ {
+  "nombre": "Don Peppinu",
+  "tipo": "heladeria",
+  "zona": "capo",
+  "direccion": "Via Maqueda 459, Palermo",
+  "lat": 38.1208541,
+  "lon": 13.3583295,
+  "que_es": "Tienda en Palermo de una cadena siciliana de heladerías, frente al Teatro Massimo. Abrió en junio de 2026.",
+  "por_que": "Helado hecho en la propia tienda, con un pistacho muy intenso (20 % de pistacho).",
+  "que_pedir": "El «Doppiu Pistacchio».",
+  "prueba": [],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "",
+  "reservar": "No hace falta",
+  "web": "https://donpeppinu.it/",
+  "nota": 1,
+  "verificado": true,
+  "abierto_2026": "Apertura contada por el Gambero Rosso el 24-jun-2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Google da 10-23:30 los lunes; el resto, sin confirmar. Coordenadas de Google Maps.",
+  "fuentes": [
+   "https://www.gamberorosso.it/notizie/attualita/don-peppinu-apre-palermo/",
+   "https://www.google.com/maps/search/?api=1&query=Don+Peppinu+via+Maqueda+459+Palermo"
+  ]
+ },
+ {
+  "nombre": "Bar Galatea",
+  "tipo": "heladeria",
+  "zona": "mondello",
+  "direccion": "Viale Galatea 57, Palermo",
+  "lat": 38.1985039,
+  "lon": 13.318618,
+  "que_es": "Bar-heladería de la familia Lo Monaco en Mondello, abierto desde 1968.",
+  "por_que": "La brioche con helado de los que van a la playa de Mondello, disponible todo el año.",
+  "que_pedir": "Brioche con helado, o granita de limón o de café.",
+  "prueba": [
+   "brioche-gelato",
+   "granita"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 6-22:30 · mar 6-22:30 · mié 6-22:30 · jue 6-22:30 · vie 6-22:30 · sáb 6-22:30 · dom 6-22:30",
+  "reservar": "No hace falta",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseña de marzo de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Google la sitúa en Via Carbone 3 (la esquina).",
+  "fuentes": [
+   "https://www.con-gelato.it/notizie-congelate/gelaterie-e-guide-locali/10-gelaterie-da-provare-palermo/",
+   "https://www.allfoodsicily.it/le-sette-migliori-gelaterie-a-palermo-secondo-gambero-rosso/",
+   "https://www.scattidigusto.it/locali/gelaterie-artigianali-palermo-guida-quartieri/",
+   "https://wanderlog.com/place/details/3783239"
+  ]
+ },
+ {
+  "nombre": "Bar Marocco",
+  "tipo": "cafe",
+  "zona": "capo",
+  "direccion": "Via Vittorio Emanuele 494, Palermo",
+  "lat": 38.1134211,
+  "lon": 13.3560586,
+  "que_es": "Bar de toda la vida frente a la Catedral, de 1936 según Mapstr.",
+  "por_que": "Iris frita gigante para desayunar mirando la Catedral.",
+  "que_pedir": "Iris frita de ricotta y chocolate; por la tarde, brioche con helado.",
+  "prueba": [
+   "iris",
+   "brioche-gelato"
+  ],
+  "precio": "€",
+  "precio_txt": "Brioche con Nutella, 2 €; salada, 3 € (reseña de Wanderlog).",
+  "horario": "lun 6-20 · mar 6-20 · mié 6-20 · jue 6-20 · vie 6-20 · sáb 6-20 · dom 6-20",
+  "reservar": "No hace falta",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas hasta octubre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "La granita recibe opiniones dispares.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/1259893",
+   "https://mapstr.com/place/buAz2PHLTdg",
+   "https://www.con-gelato.it/notizie-congelate/gelaterie-e-guide-locali/10-gelaterie-da-provare-palermo/"
+  ]
+ },
+ {
+  "nombre": "Bar Vabres",
+  "tipo": "cafe",
+  "zona": "ballaro",
+  "direccion": "Via Michele Cipolla 83, Palermo",
+  "lat": 38.1100239,
+  "lon": 13.3713716,
+  "que_es": "Bar-pastelería familiar de 1969 detrás de la estación. Alessio, la tercera generación, se ocupa del café de especialidad.",
+  "por_que": "El mejor sitio para juntar buen café, cornetto de ricotta y arancine en la misma barra.",
+  "que_pedir": "Espresso o filtro, cornetto de ricotta y una arancina.",
+  "prueba": [
+   "cafe",
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 6:30-20:15 · mar 6:30-20:15 · mié 6:30-20:15 · jue 6:30-20:15 · vie 6:30-20:15 · sáb 7-21 · dom 7-14",
+  "reservar": "No hace falta",
+  "web": "http://www.pasticceriavabres.com/",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Guía de Sprudge de marzo de 2026; reseñas de noviembre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "",
+  "fuentes": [
+   "https://sprudge.com/the-sprudge-guide-to-coffee-in-palermo-sicily-801553.html",
+   "https://wanderlog.com/place/details/1109845",
+   "https://specialtyatlas.com/cities/palermo/"
+  ]
+ },
+ {
+  "nombre": "Casa Stagnitta / Ideal Caffè Stagnitta",
+  "tipo": "cafe",
+  "zona": "capo",
+  "direccion": "Discesa dei Giudici 42-46, Palermo",
+  "lat": 38.1152138,
+  "lon": 13.3632584,
+  "que_es": "Tostadero centenario (1922) junto a Piazza Bellini y, en la puerta de al lado, su cafetería.",
+  "por_que": "Café tostado a la vista en el centro histórico, y granita de café.",
+  "que_pedir": "Granita de café con nata y brioche; para desayunar, iris.",
+  "prueba": [
+   "cafe",
+   "granita",
+   "iris"
+  ],
+  "precio": "€",
+  "precio_txt": "En el tostadero, espresso a 2,50 € y monorígenes a 6-11 € según una reseña de Wanderlog.",
+  "horario": "lun 7-18 · mar 7-18 · mié 7-18 · jue 7-18 · vie 7-18 · sáb 7-18 · dom cerrado",
+  "reservar": "No hace falta",
+  "web": "https://www.casastagnitta.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Guía de Sprudge de marzo de 2026; reseñas de noviembre de 2026",
+  "notas": "Horario de la cafetería según su web. El tostadero (n.º 42) cierra a las 19, salvo los miércoles a las 17. Preguntad el precio antes de pedir en el tostadero. Coordenadas de Google Maps.",
+  "fuentes": [
+   "https://sprudge.com/the-sprudge-guide-to-coffee-in-palermo-sicily-801553.html",
+   "https://www.scattidigusto.it/locali/gelaterie-artigianali-palermo-guida-quartieri/",
+   "https://www.dissapore.com/locali/granite-a-palermo-le-migliori-del-2019/",
+   "https://theinfatuation.com/palermo/guides/best-restaurants-bars-palermo",
+   "https://www.casastagnitta.it/",
+   "https://wanderlog.com/place/details/8099721"
+  ]
+ },
+ {
+  "nombre": "Morettino Caffè Palermo",
+  "tipo": "cafe",
+  "zona": "capo",
+  "direccion": "Via Vittorio Emanuele 308, Palermo",
+  "lat": 38.1156351,
+  "lon": 13.3616744,
+  "que_es": "La cafetería de la marca palermitana Morettino junto a los Quattro Canti, en un palacio de finales del XIX.",
+  "por_que": "Buen café en la esquina más transitada de Palermo; el Gambero Rosso la premia por primera vez en su guía de bares 2027.",
+  "que_pedir": "Espresso o café filtrado.",
+  "prueba": [
+   "cafe"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 8-20 · mar 8-20 · mié 8-20 · jue 8-20 · vie 8-20 · sáb 8-20 · dom 8-20",
+  "reservar": "No hace falta",
+  "web": "https://morettinocaffepalermo.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Tre Tazzine en la guía Bar d'Italia 2027 (sept-2026); ficha de Google Maps activa el 28-dic-2026",
+  "notas": "Tienen otro local con vistas al puerto, Morettino Lab (Via Filippo Patti 30), 8:30-21 y hasta las 23 viernes y sábados.",
+  "fuentes": [
+   "https://www.lasicilia.it/news/gusto/3077576/migliori-bar-d-italia-la-sicilia-sale-sul-podio-due-new-entry-a-palermo.html",
+   "https://sudpress.it/destinazione-news/post/634825/tre-tazzine-del-gambero-rosso-a-due-locali-morettino-di-palermo",
+   "https://morettinocaffepalermo.it/"
+  ]
+ },
+ {
+  "nombre": "Vago Rizzuto",
+  "tipo": "cafe",
+  "zona": "kalsa",
+  "direccion": "Via Giovanni Meli 82, Palermo",
+  "lat": 38.1191927,
+  "lon": 13.3629865,
+  "que_es": "Café de especialidad diminuto junto a San Domenico, en la Vucciria.",
+  "por_que": "El sitio del centro para un V60 o un cold brew.",
+  "que_pedir": "Filtro o cold brew.",
+  "prueba": [
+   "cafe"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 8-18 · mar 8-18 · mié cerrado · jue 8-18 · vie 8-18 · sáb 8-18 · dom 8-18",
+  "reservar": "No hace falta",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Guía de Sprudge de marzo de 2026; reseñas hasta octubre de 2026; ficha de Google Maps activa el 28-dic-2026",
+  "notas": "European Coffee Trip da otro horario (abierto también los miércoles).",
+  "fuentes": [
+   "https://sprudge.com/the-sprudge-guide-to-coffee-in-palermo-sicily-801553.html",
+   "https://wanderlog.com/place/details/1659183",
+   "https://specialtyatlas.com/cities/palermo/"
+  ]
+ }
+]

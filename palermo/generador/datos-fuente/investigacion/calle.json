@@ -1,0 +1,960 @@
+[
+ {
+  "nombre": "Mercado de Ballarò",
+  "tipo": "mercado",
+  "zona": "ballaro",
+  "direccion": "Piazza Ballarò, Via Ballarò y Piazza del Carmine, Palermo",
+  "lat": 38.1113556,
+  "lon": 13.3615778,
+  "que_es": "El mercado de vuestro barrio, y el más grande y diario de los cuatro: fruta, pescado, especias y puestos de fritos entre la compra de los vecinos.",
+  "por_que": "Lo tenéis al lado de casa y funciona todos los días, también el domingo por la mañana.",
+  "que_pedir": "Pane e panelle con crocchè, sfincione y frittola por la mañana. La stigghiola, a la brasa, sale hacia la tarde-noche.",
+  "prueba": [
+   "pane-panelle",
+   "sfincione",
+   "frittola",
+   "stigghiola"
+  ],
+  "precio": "€",
+  "precio_txt": "Bocados sueltos: 2-3 € la pieza a finales de 2026 (Tavolata, nov-2026). Los platos de pescado cuestan más y van según peso y puesto.",
+  "horario": "lun 7:30-20 · mar 7:30-20 · mié 7:30-20 · jue 7:30-20 · vie 7:30-20 · sáb 7:30-20 · dom 7:30-13",
+  "reservar": "No",
+  "web": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=24&id=279",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Portal turístico del Ayuntamiento y guías actualizadas entre octubre y diciembre de 2026.",
+  "notas": "VIDA DE VERDAD: de 9 a 13, de lunes a sábado; el sábado por la mañana es el momento más lleno. El horario oficial llega a las 20, pero muchos puestos recogen a media tarde. Domingo: solo por la mañana (el Ayuntamiento no da hora de cierre; las 13 salen de Italia.it según una guía). De jueves a domingo por la noche hay puestos y mesas en Piazza del Carmine, sobre todo en primavera y verano. OJO: el 13-14 de noviembre de 2026 la policía sancionó allí dos locales de comida sin licencia y tres pescaderías con pescado sin trazabilidad; no se publican los nombres.",
+  "fuentes": [
+   "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=24&id=279",
+   "https://palermo-food-tour.com/palermo-street-food-markets.html",
+   "https://palermostreetfoodtours.com/guides/palermo-street-food-markets/",
+   "https://www.treffpunkt-sizilien.de/en/markets-weekly-markets-in-sicily/ballaro-market-in-palermo/",
+   "https://tavolata.org/ballaro-market-palermo-what-to-eat/",
+   "https://www.portamaqueda.it/en/capo-ballaro-markets-palermo/",
+   "https://www.monrealepress.it/2026/11/14/controlli-a-ballaro-sequestrati-oltre-400-chili-di-alimenti-un-arresto-e-un-poliziotto-ferito/"
+  ]
+ },
+ {
+  "nombre": "Mercado del Capo",
+  "tipo": "mercado",
+  "zona": "capo",
+  "direccion": "Via Porta Carini y Via Cappuccinelle, Palermo",
+  "lat": 38.1186189,
+  "lon": 13.3540701,
+  "que_es": "Mercado de calle estrecha, detrás del Teatro Massimo, que arranca en la puerta de Porta Carini. Más compacto que Ballarò.",
+  "por_que": "Es el mejor para comer fritos y pescado a mediodía sin alejaros del centro monumental.",
+  "que_pedir": "Panelle y crocchè recién fritos, verduras rebozadas y pescado frito.",
+  "prueba": [
+   "pane-panelle"
+  ],
+  "precio": "€",
+  "precio_txt": "Panelle, cazzilli o pane con la milza desde 3 € (Travel365, sept-2026).",
+  "horario": "lun 7-14 · mar 7-14 · mié 7-14 · jue 7-14 · vie 7-14 · sáb 7-14 · dom cerrado",
+  "reservar": "No",
+  "web": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=24&id=281",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Guías actualizadas entre junio y diciembre de 2026.",
+  "notas": "VIDA DE VERDAD: de 8 a 13, de lunes a sábado; el sábado es el día más lleno. Los fritos están en su punto hacia las 12. HORARIO DISCUTIDO: el Ayuntamiento dice «todos los días, mañana y tarde», sin horas; las guías locales dicen que cierra entre las 14 y las 15 y que el domingo está cerrado o a medias. Hemos puesto lo prudente. El Panificio Morello, el del mosaico modernista de la «Pupa del Capo», está cerrado y el mosaico no está en la fachada.",
+  "fuentes": [
+   "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=24&id=281",
+   "https://www.portamaqueda.it/en/capo-ballaro-markets-palermo/",
+   "https://www.mirasicily.com/palermo-markets-guide/",
+   "https://palermostreetfoodtours.com/guides/palermo-street-food-markets/",
+   "https://palermostreetfoodtours.com/guides/palermo-markets-sunday/",
+   "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm",
+   "https://www.palermoviva.it/la-pupa-del-capo/"
+  ]
+ },
+ {
+  "nombre": "La Vucciria",
+  "tipo": "mercado",
+  "zona": "kalsa",
+  "direccion": "Piazza Caracciolo, Palermo",
+  "lat": 38.1173828,
+  "lon": 13.3637039,
+  "que_es": "Fue el gran mercado de Palermo. De día quedan pocos puestos; de noche es una plaza con brasas, fritos, cerveza y música.",
+  "por_que": "Es el plan de noche: brasas, pane ca' meusa y una copa barata en la Taverna Azzurra.",
+  "que_pedir": "Stigghiola a la brasa, pane ca' meusa y, si está el puesto, pulpo.",
+  "prueba": [
+   "stigghiola",
+   "pane-meusa"
+  ],
+  "precio": "€",
+  "precio_txt": "Cerveza, unos 2 € (Mirasicily, 2026). Preguntad siempre el precio de la brasa y del pescado antes de pedir.",
+  "horario": "",
+  "reservar": "No",
+  "web": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=24&id=280",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Guías de septiembre a diciembre de 2026 y zona peatonal prorrogada por el Ayuntamiento hasta el 31-12-2026.",
+  "notas": "VIDA DE VERDAD: desde las 21, sobre todo de jueves a sábado; para cenar con menos gente, entre las 19 y las 21. De día, casi nada a partir de la una. El Ayuntamiento dice «todos los días, mañana y tarde», pero eso no refleja lo que os vais a encontrar, por eso el horario va vacío. En las reseñas hay quejas de puestos sin precios a la vista y de cobros más altos a turistas. Hay un puesto de pulpo cocido, «Polpo Bollito da Sergio», que en su Facebook anuncia de martes a sábado desde las 16; no hemos podido confirmar que siga en 2026.",
+  "fuentes": [
+   "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=24&id=280",
+   "https://www.mirasicily.com/palermo-markets-guide/",
+   "https://palermostreetfoodtours.com/guides/palermo-street-food-markets/",
+   "https://palermo-food-tour.com/palermo-street-food-markets.html",
+   "https://findeatlocal.com/palermo-street-food-glossary/",
+   "https://www.comune.palermo.it/novita/mobilit-area-pedonale-mercato-vucciria-proroga-al-31-dicembre-26/",
+   "https://www.facebook.com/sergiolopresti70/"
+  ]
+ },
+ {
+  "nombre": "Mercado de Borgo Vecchio",
+  "tipo": "mercado",
+  "zona": "politeama",
+  "direccion": "Via Principe di Scordia, Via Scinà, Via Ximenes y Piazzetta Nascè, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "El mercado de barrio cerca del Politeama y del puerto, el menos turístico de los cuatro.",
+  "por_que": "Para ver un mercado de vecinos; solo compensa si ya andáis por el Politeama.",
+  "que_pedir": "De día, la compra. Por la tarde-noche, pescado y carne a la brasa si están los puestos encendidos.",
+  "prueba": [
+   "stigghiola"
+  ],
+  "precio": "€",
+  "precio_txt": "",
+  "horario": "lun 7-14 · mar 7-14 · mié 7-14 · jue 7-14 · vie 7-14 · sáb 7-14 · dom cerrado",
+  "reservar": "No",
+  "web": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=24&id=282",
+  "nota": 1,
+  "verificado": false,
+  "abierto_2026": "Aparece como activo en guías de octubre y diciembre de 2026, pero las fuentes no coinciden en cuándo.",
+  "notas": "VIDA DE VERDAD: hay contradicción. El Ayuntamiento lo da como mercado de mañana («aperto la mattina», sin horas); varias guías dicen que lo bueno es la noche, sobre todo el fin de semana. Las 7-14 de lunes a sábado salen de una sola guía. No hay horario nocturno fiable: no vayáis expresamente de noche sin preguntar antes. No hemos encontrado ningún puesto con nombre que se pueda confirmar en 2026. No está en OSM con su nombre.",
+  "fuentes": [
+   "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=24&id=282",
+   "https://palermostreetfoodtours.com/guides/palermo-street-food-markets/",
+   "https://www.mirasicily.com/palermo-markets-guide/",
+   "https://palermo-food-tour.com/palermo-street-food-markets.html",
+   "https://katieparla.com/?p=56319"
+  ]
+ },
+ {
+  "nombre": "Forno Storico Pietro Marino",
+  "tipo": "panificio",
+  "zona": "ballaro",
+  "direccion": "Via Albergheria 10, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Horno de barrio en vuestra misma calle, dentro del mercado de Ballarò. Sfincione, pane cunzato y arancine.",
+  "por_que": "El sfincione está a un paso de casa y lo recomienda Katie Parla.",
+  "que_pedir": "Sfincione, también el blanco con ricotta y cebolla caramelizada, si ese día lo hay. Os lo calientan.",
+  "prueba": [
+   "sfincione",
+   "pane-cunzatu",
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "Porción de sfincione caliente, 1,50 € según una reseña (Restaurant Guru). Entre 1 y 10 € por persona.",
+  "horario": "lun 7:30-20 · mar 7:30-20 · mié 7:30-20 · jue 7:30-20 · vie 7:30-20 · sáb 7:30-20 · dom 10:30-13",
+  "reservar": "No",
+  "web": "",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseña de Tripadvisor de enero de 2026; Restaurant Guru recoge reseñas recientes; sale en la lista de pane cunzato de Sluurpy actualizada en agosto de 2026.",
+  "notas": "Coordenadas: no está en OSM. El cierre varía entre las 20 y las 20:30. El domingo cada fuente dice una cosa (10:30-13, 7:30-14 u 8-15); 10:30-13 es la franja en la que casi todas coinciden.",
+  "fuentes": [
+   "https://katieparla.com/?p=56319",
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d24111028-Reviews-Forno_Storico_Pietro_Marino-Palermo_Province_of_Palermo_Sicily.html",
+   "https://restaurantguru.com/Marino-Pietro-Palermo",
+   "https://www.sluurpy.it/palermo/ristorante/8605977/forno-storico-pietro-marino",
+   "https://whereisthemarket.com/2025/03/28/a-market-lovers-guide-to-palermo-sicily/"
+  ]
+ },
+ {
+  "nombre": "Antonello Street Food – Specialità Arancine",
+  "tipo": "calle",
+  "zona": "ballaro",
+  "direccion": "Via Porta di Castro 62, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Puesto pequeño con unas mesas detrás, dedicado a las arancine.",
+  "por_que": "4,9 sobre 5 en Google con 136 reseñas, varias de 2026, y está muy cerca de casa.",
+  "que_pedir": "Arancina recién frita; preguntad qué rellenos hay ese día.",
+  "prueba": [
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "Sin lista de precios publicada; las reseñas lo describen como muy barato.",
+  "horario": "lun 8-16 · mar 8-16 · mié 8-16 · jue 8-16 · vie 8-16 · sáb 8-16 · dom 8-16",
+  "reservar": "No",
+  "web": "",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de junio, agosto y octubre de 2026 recogidas en Wanderlog.",
+  "notas": "Coordenadas: no está en OSM. Wanderlog lo sitúa en 38.111895, 13.358914. Yandex pone el número 54 en vez del 62.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/7712397/antonello-street-food-specialit%C3%A0-arancine",
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d28001134-Reviews-Antonello_Street_Food-Palermo_Province_of_Palermo_Sicily.html",
+   "https://mymenuweb.com/it/restaurants/999236/"
+  ]
+ },
+ {
+  "nombre": "Frittola di Ballarò",
+  "tipo": "calle",
+  "zona": "ballaro",
+  "direccion": "Via Nino Martoglio 2, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Puesto matinal de frittola: recortes de ternera hervidos y dorados en manteca, servidos calientes en papel o en pan.",
+  "por_que": "Es el puesto de frittola del barrio con ubicación y horario concretos.",
+  "que_pedir": "Frittola en papel con limón, sal y pimienta, o dentro del pan.",
+  "prueba": [
+   "frittola"
+  ],
+  "precio": "€",
+  "precio_txt": "Preguntad antes: en las reseñas hay opiniones divididas sobre la claridad de los precios.",
+  "horario": "lun 8:30-13 · mar 8:30-13 · mié 8:30-13 · jue 8:30-13 · vie 8:30-13 · sáb 8-13 · dom 6:30-11:30",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": false,
+  "abierto_2026": "Sigue listado como abierto en Wanderlog, con 59 reseñas en Google, pero no hemos visto ninguna con fecha de 2026.",
+  "notas": "Coordenadas: no está en OSM. Wanderlog lo sitúa en 38.11072, 13.362297. Solo por la mañana. 4,0 en Google, con 11 reseñas de una estrella. Es casquería grasa: mejor compartir una ración.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/7219193/frittola-di-ballar%C3%B2",
+   "https://doeatbetterexperience.com/blog/palermo-street-food-market-guide/",
+   "https://katieparla.com/?p=56319"
+  ]
+ },
+ {
+  "nombre": "Al Chioschetto Pani ca' Meusa",
+  "tipo": "calle",
+  "zona": "ballaro",
+  "direccion": "Corso dei Mille 200, Palermo",
+  "lat": 38.1090947,
+  "lon": 13.3708037,
+  "que_es": "Quiosco diminuto cerca de la estación, dedicado al bocadillo de bazo, con unas mesas fuera.",
+  "por_que": "Para muchos palermitanos es el mejor pane ca' meusa, y sale en la guía de Gambero Rosso.",
+  "que_pedir": "Pane ca' meusa «schietto» (con limón) o «maritato» (con ricotta y caciocavallo). Si dudáis, pedid el tamaño medio.",
+  "prueba": [
+   "pane-meusa"
+  ],
+  "precio": "€",
+  "precio_txt": "El bocadillo medio, 3 € (reseña de mayo de 2024). Precio de 2026 sin confirmar.",
+  "horario": "lun 7-21 · mar 7-21 · mié 7-21 · jue cerrado · vie 7-21 · sáb 7-22:30 · dom cerrado",
+  "reservar": "No",
+  "web": "",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de mayo y junio de 2026 en Wanderlog.",
+  "notas": "Número 200 en OSM y 202 en otras fichas. Tripadvisor lo da abierto el jueves; Wanderlog y otra ficha, cerrado. El domingo cierra según casi todas. Teléfono en varias fichas: +39 091 617 3719.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/6856239/al-chioschetto-pani-ca-meusa",
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d8861695-Reviews-Il_Chioschetto_Pani_ca_meusa_street_food-Palermo_Province_of_Palermo_Sicily.html",
+   "https://www.gamberorosso.it/notizie/i-migliori-pani-ca-meusa-di-palermo",
+   "https://italysegreta.com/it/palermo-a-tavola/"
+  ]
+ },
+ {
+  "nombre": "Nino u' Ballerino (Corso Calatafimi)",
+  "tipo": "calle",
+  "zona": "ballaro",
+  "direccion": "Corso Calatafimi (junto a Porta Nuova), Palermo",
+  "lat": 38.111607,
+  "lon": 13.3517347,
+  "que_es": "Local grande de comida callejera de una familia de meusari, premiada por Gambero Rosso como street chef.",
+  "por_que": "Es la forma más fácil de probar la meusa cerca del Palacio Real, y abre todos los días hasta tarde.",
+  "que_pedir": "Pane ca' meusa, y arancina para quien no quiera casquería.",
+  "prueba": [
+   "pane-meusa",
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "Bocadillo de bazo desde 3 € (Travel365, sept-2026); arancina, 2,50 € (reseña de 2025). Precios vistos para la otra sede.",
+  "horario": "lun 7-24 · mar 7-24 · mié 7-24 · jue 7-24 · vie 7-24 · sáb 7-24 · dom 7-24",
+  "reservar": "No",
+  "web": "https://ninouballerino.it",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de junio, julio y septiembre de 2026 en Wanderlog.",
+  "notas": "La sede histórica está en Corso Finocchiaro Aprile 76/78 (OSM 38.1186953, 13.3490798), todos los días de 7 a 23:30, martes hasta las 23, con reseñas de octubre de 2026. En Corso Calatafimi hay quejas por el sistema de pedido y la lentitud.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/4196412/nino-u-ballerino-popular-street-food",
+   "https://wanderlog.com/place/details/469772/nino-u-ballerino",
+   "https://www.balarm.it/news/magazine/gambero-rosso-premia-lo-street-chef-nino-u-ballerino-16601",
+   "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm",
+   "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/"
+  ]
+ },
+ {
+  "nombre": "Sfrigola (Porta Nuova)",
+  "tipo": "calle",
+  "zona": "ballaro",
+  "direccion": "Corso Calatafimi 11, Palermo",
+  "lat": 38.1120881,
+  "lon": 13.3522223,
+  "que_es": "Arancineria moderna que fríe al momento.",
+  "por_que": "Empatada en el primer puesto de la cata de arancine de carne de All Food Sicily (diciembre de 2025).",
+  "que_pedir": "Arancina de carne, la de la cata, o la de mantequilla; tienen opciones vegetarianas y veganas.",
+  "prueba": [
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "3 € la de carne en la cata de dic-2025; las especiales, 3,50 € en Just Eat.",
+  "horario": "lun 11-22 · mar 11-22 · mié 11-22 · jue 11-22 · vie 11-22 · sáb 11-22 · dom 11-22",
+  "reservar": "No",
+  "web": "https://www.sfrigola.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Travellers' Choice 2026 de Tripadvisor y cata de diciembre de 2025.",
+  "notas": "Otras fichas la dan abierta desde las 10 y el sábado hasta las 23. Puede haber cola, porque fríen al pedir. Hay quien las encuentra pequeñas para el precio. Otra sede en Via Maqueda 223 (OSM: 38.1162158, 13.3612061).",
+  "fuentes": [
+   "https://www.allfoodsicily.it/arancine-alla-carne-ecco-le-15-migliori-a-palermo/",
+   "https://www.tripadvisor.ca/Restaurant_Review-g187890-d12817021-Reviews-Sfrigola_Porta_Nuova_Palermo-Palermo_Province_of_Palermo_Sicily.html",
+   "https://www.justeat.it/restaurants-sfrigola-corso-calatafimi-palermo/menu",
+   "https://www.palermotoday.it/cibo/mappe/dove-mangiare-arancine-palermo.html"
+  ]
+ },
+ {
+  "nombre": "Bar Santoro",
+  "tipo": "calle",
+  "zona": "ballaro",
+  "direccion": "Piazza Indipendenza 25, Palermo",
+  "lat": 38.1111071,
+  "lon": 13.3508826,
+  "que_es": "Bar de toda la vida frente al Palacio Real, con mostrador de rosticceria y arancine.",
+  "por_que": "Arancina bien puntuada justo al salir de la Capilla Palatina.",
+  "que_pedir": "Arancina de carne en la barra.",
+  "prueba": [
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "2,30 € la arancina de carne (All Food Sicily, dic-2025).",
+  "horario": "lun 7-20 · mar 7-20 · mié 7-20 · jue 7-20 · vie 7-20 · sáb 7-20 · dom 7-20",
+  "reservar": "No",
+  "web": "",
+  "nota": 1,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de junio a noviembre de 2026 en Wanderlog.",
+  "notas": "Tercer puesto, compartido, en la cata de All Food Sicily. La nota general es floja (3,9 en Google) por el servicio. Tripadvisor alarga el cierre hasta las 23.",
+  "fuentes": [
+   "https://www.allfoodsicily.it/arancine-alla-carne-ecco-le-15-migliori-a-palermo/",
+   "https://wanderlog.com/place/details/3262152/bar-santoro-di-piero-santoro",
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d3155728-Reviews-Bar_Santoro-Palermo_Province_of_Palermo_Sicily.html"
+  ]
+ },
+ {
+  "nombre": "Dainotti's (Da Arianna)",
+  "tipo": "calle",
+  "zona": "capo",
+  "direccion": "Via Porta Carini 51, Palermo",
+  "lat": 38.1185428,
+  "lon": 13.3542022,
+  "que_es": "La friggitoria de Arianna Dainotti en pleno mercado del Capo, ganadora en 2019 del «4 Ristoranti» de Alessandro Borghese dedicado al street food.",
+  "por_que": "Es el sitio con nombre del Capo para comer fritos sentados.",
+  "que_pedir": "Panelle, arancina y verduras fritas, pidiendo que estén recién hechas.",
+  "prueba": [
+   "pane-panelle",
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "Sin precios publicados; preguntad antes de pedir.",
+  "horario": "lun 8-16 · mar 8-16 · mié 8-16 · jue 8-16 / 20-23 · vie 8-16 / 20-23 · sáb 8-16 / 20-23 · dom 8-16 / 20-23",
+  "reservar": "No",
+  "web": "",
+  "nota": 1,
+  "verificado": false,
+  "abierto_2026": "Abierto en Wanderlog, donde el número de reseñas de Google sigue subiendo; no hemos visto ninguna fechada en 2026.",
+  "notas": "Opiniones partidas: 4,2 en Google y 3,5 en Tripadvisor. Algunas se quejan de raciones pequeñas para el precio, de precios sin exponer y de pescado recalentado. Aceptan tarjeta. El horario de domingo choca con que el mercado esté a medio gas.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/996469/dainottis-da-arianna",
+   "https://wanderlog.com/place/details/1578548/dainottis-da-arianna",
+   "https://www.palermotoday.it/attualita/migliore-street-food-4-ristoranti-alessandro-borghese.html",
+   "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/"
+  ]
+ },
+ {
+  "nombre": "Panelle e Crocchè – No Zu Totò",
+  "tipo": "calle",
+  "zona": "capo",
+  "direccion": "Via dei Candelai 3/5, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Friggitoria minúscula a un paso de Via Maqueda y los Quattro Canti.",
+  "por_que": "Panelle fritas al momento y baratas en una zona donde lo fácil es pagar de más.",
+  "que_pedir": "Pane con panelle e crocchè.",
+  "prueba": [
+   "pane-panelle",
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "Barato; una reseña sin fecha habla de 3 panelle y 3 crocchè por 2 €.",
+  "horario": "lun 9-16 · mar 9-16 · mié 9-16 · jue 9-16 · vie 9-16 · sáb 9-16 · dom cerrado",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de abril y mayo de 2026.",
+  "notas": "Coordenadas: no está en OSM. Wanderlog lo sitúa en 38.117218, 13.360189. Hemos puesto el tramo en el que coinciden todas las fuentes: unas añaden noche (18-21 o 19-22) y otras lo dan abierto de 9 a 17 también en domingo.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/3703589/panelle-e-crocch%C3%A9-street-food-no-zu-tot%C3%B2",
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d17439406-Reviews-Panelle_e_Crocche_Street_Food_no_Zu_toto-Palermo_Province_of_Palermo_Sicily.html",
+   "https://www.eatingeurope.com/blog/palermo-street-food/"
+  ]
+ },
+ {
+  "nombre": "Ke Palle – Arancine d'Autore",
+  "tipo": "calle",
+  "zona": "capo",
+  "direccion": "Via Maqueda 270, Palermo",
+  "lat": 38.11769,
+  "lon": 13.3600809,
+  "que_es": "Arancineria céntrica con muchos rellenos, clásicos e inventados, incluidos vegetarianos y veganos.",
+  "por_que": "Turística por la calle en la que está, pero empató en el primer puesto en la cata de All Food Sicily.",
+  "que_pedir": "Arancina de carne o de mantequilla, recién frita.",
+  "prueba": [
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "3,50 € la de carne (dic-2025); entre 3,50 y 5,50 € en una guía de dic-2026. Es de las caras.",
+  "horario": "lun 10-22 · mar 10-22 · mié 10-22 · jue 10-22 · vie 10-22 · sáb 10-22 · dom 10-22",
+  "reservar": "No",
+  "web": "https://www.kepalle.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Web propia con publicaciones de junio de 2026 y guía actualizada en diciembre de 2026.",
+  "notas": "Algunos clientes las recibieron tibias: preguntad si la fríen al momento. Otras fichas alargan el cierre hasta las 23 o medianoche.",
+  "fuentes": [
+   "https://www.kepalle.it/i-nostri-locali/",
+   "https://www.allfoodsicily.it/arancine-alla-carne-ecco-le-15-migliori-a-palermo/",
+   "https://pastaandpanda.com/palermo-street-food/",
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d5809805-Reviews-Ke_Palle_Arancine_D_Autore-Palermo_Province_of_Palermo_Sicily.html"
+  ]
+ },
+ {
+  "nombre": "Basile – Focacceria del Massimo",
+  "tipo": "calle",
+  "zona": "capo",
+  "direccion": "Via Bara all'Olivella 76, Palermo",
+  "lat": 38.120561,
+  "lon": 13.3586455,
+  "que_es": "Comedor popular de mediodía junto al Teatro Massimo: pedís en el mostrador, pagáis y esperáis a que os llamen.",
+  "por_que": "Comida de diario a precio de barrio en plena zona monumental.",
+  "que_pedir": "Arancina frita al pedir, panelle, pane ca' meusa o la pasta del día.",
+  "prueba": [
+   "arancina",
+   "pane-panelle",
+   "pane-meusa",
+   "anelletti"
+  ],
+  "precio": "€",
+  "precio_txt": "Pasta del día, unos 4 € (nov-2025); anelletti al horno, 4,50 € (dic-2024).",
+  "horario": "lun 12-15:30 · mar 12-15:30 · mié 12-15:30 · jue 12-15:30 · vie 12-15:30 · sáb 12-15:30 · dom cerrado",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Tripadvisor de mayo y agosto de 2026, y Culinary Backstreets (octubre de 2026).",
+  "notas": "Solo mediodía. Mejor evitar la hora punta, que se llena.",
+  "fuentes": [
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d2480155-Reviews-Focacceria_Basile-Palermo_Province_of_Palermo_Sicily.html",
+   "https://culinarybackstreets.com/stories/round-ups/palermo/palermo-one-street-snack-at-a-time",
+   "https://www.paginegialle.it/palermo-pa/focacceria-basile"
+  ]
+ },
+ {
+  "nombre": "Friggitoria Chiluzzo",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Piazza della Kalsa 11, Palermo",
+  "lat": 38.1163042,
+  "lon": 13.373051,
+  "que_es": "Friggitoria de barrio, desde 1943 según su web, con cola de palermitanos a mediodía.",
+  "por_que": "El pane e panelle de referencia: Gambero Rosso, Dissapore, Italy Segreta y 4,7 en Google con más de 1.300 reseñas.",
+  "que_pedir": "Pane con panelle e crocchè.",
+  "prueba": [
+   "pane-panelle",
+   "arancina",
+   "pane-meusa"
+  ],
+  "precio": "€",
+  "precio_txt": "En su web: panelle, 1,50 €; crocchè, 1,50 €; pane con panelle e crocchè, 2 €; pane ca' meusa, 2,50 €. La página no lleva fecha.",
+  "horario": "lun 8-16 · mar 8-16 · mié 8-16 · jue 8-16 · vie 8-16 · sáb 8-16 · dom cerrado",
+  "reservar": "No",
+  "web": "https://friggitoriachiluzzo.web.app/",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "En una guía actualizada en diciembre de 2026 y en Wanderlog, con más de 1.380 reseñas; ninguna de las que hemos visto lleva fecha de 2026.",
+  "notas": "Se coge número. Pocos asientos y pago en efectivo. Su web dice que cierra a las 17, pero varias fichas dicen a las 16: llegad antes. OJO: un blog lo sitúa por error en Piazza Ballarò; está en la Kalsa.",
+  "fuentes": [
+   "https://www.gamberorosso.it/notizie/classifiche/pane-panelle-migliori-panini-palermo/",
+   "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/",
+   "https://italysegreta.com/it/palermo-a-tavola/",
+   "https://pastaandpanda.com/palermo-street-food/",
+   "https://wanderlog.com/place/details/1099352/friggitoria-chiluzzo",
+   "https://friggitoriachiluzzo.web.app/"
+  ]
+ },
+ {
+  "nombre": "Pani ca' Meusa Porta Carbone",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Via Cala 62, Palermo",
+  "lat": 38.1187498,
+  "lon": 13.3684937,
+  "que_es": "Mostrador histórico frente al puerto viejo, dedicado al bocadillo de bazo.",
+  "por_que": "El pane ca' meusa más citado: Gambero Rosso, Dissapore, Scatti di Gusto y Katie Parla.",
+  "que_pedir": "Pane ca' meusa con caciocavallo y limón, y una cerveza.",
+  "prueba": [
+   "pane-meusa"
+  ],
+  "precio": "€",
+  "precio_txt": "3-3,50 € el bocadillo, según reseñas; Gambero Rosso calcula unos 10 € por persona.",
+  "horario": "lun 8-22 · mar 8-22 · mié 8-22 · jue 8-22 · vie 8-22 · sáb 8-22 · dom 11-22",
+  "reservar": "No",
+  "web": "",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseñas de febrero, mayo, junio y octubre de 2026.",
+  "notas": "Horario prudente: es el tramo común de varias fichas; Google lo alarga hasta las 23 y el sábado hasta medianoche. Está junto a una carretera ruidosa. En las noches de fin de semana hay mucha cola.",
+  "fuentes": [
+   "https://www.gamberorosso.it/notizie/i-migliori-pani-ca-meusa-di-palermo",
+   "https://wanderlog.com/place/details/1135927/porta-carbone",
+   "https://katieparla.com/?p=56319",
+   "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/",
+   "https://www.scattidigusto.it/diario-di-sicilia-3-street-food-a-palermo",
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d2484035-Reviews-Pani_Ca_Meusa_Porta_Carbone-Palermo_Province_of_Palermo_Sicily.html"
+  ]
+ },
+ {
+  "nombre": "'Nni Franco u' Vastiddaru",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Via Vittorio Emanuele 102 (esquina Piazza Marina), Palermo",
+  "lat": 38.1178795,
+  "lon": 13.3671013,
+  "que_es": "Clásico con terraza en la esquina de Piazza Marina, abierto hasta la madrugada.",
+  "por_que": "Cuando los demás cierran, aquí seguís teniendo panelle y meusa.",
+  "que_pedir": "Pane con panelle o pane ca' meusa. Saltaos los platos de cocina.",
+  "prueba": [
+   "pane-panelle",
+   "pane-meusa"
+  ],
+  "precio": "€",
+  "precio_txt": "Bocadillo, unos 3 €; dos personas, unos 10 €. Un cliente cuenta 1 € por persona por sentarse.",
+  "horario": "lun 9-1 · mar 9-23 · mié 9-1 · jue 9-1 · vie 9-1 · sáb 9-1 · dom 9-1",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de mayo, julio, agosto y noviembre de 2026.",
+  "notas": "Mucho turista y servicio irregular: una reseña de julio de 2026 cuenta 80 minutos de espera por una pasta.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/1053269/nni-franco-u-vastiddaru",
+   "https://culinarybackstreets.com/stories/round-ups/palermo/palermo-one-street-snack-at-a-time",
+   "https://www.gamberorosso.it/notizie/classifiche/pane-panelle-migliori-panini-palermo/",
+   "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/",
+   "https://katieparla.com/?p=56319"
+  ]
+ },
+ {
+  "nombre": "Mica Panelle",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Via Vittorio Emanuele 126, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Local joven de comida callejera entre la Vucciria y Piazza Marina.",
+  "por_que": "4,8 en Google con 584 reseñas, y hay clientes que las ponen entre las mejores panelle de Palermo.",
+  "que_pedir": "Panelle y crocchè recién hechos.",
+  "prueba": [
+   "pane-panelle",
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "Sin lista de precios. Mirad bien los «platos para 2»: una ficha avisa de que pueden costar el doble, porque van por persona.",
+  "horario": "lun 9-22 · mar 9-22 · mié 9-22 · jue 9-22 · vie 9-22 · sáb 9-22 · dom 9-22",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de abril a septiembre de 2026.",
+  "notas": "Coordenadas: no está en OSM. Wanderlog lo sitúa en 38.117593, 13.366337. Clientela sobre todo extranjera; no lo hemos visto en guías italianas.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/9991181/mica-panelle"
+  ]
+ },
+ {
+  "nombre": "Rocky Basile (pane ca' meusa de la Vucciria)",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Via Vittorio Emanuele 211-213, esquina Via Pannieri, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "El puesto de Rocky, el «rey de la Vucciria», meusaro que heredó el puesto de su padre.",
+  "por_que": "Es el personaje de la Vucciria y el bazo de la noche.",
+  "que_pedir": "Pane ca' meusa.",
+  "prueba": [
+   "pane-meusa"
+  ],
+  "precio": "€",
+  "precio_txt": "Desde 2 € (Travel365, sept-2026); otra guía dice 3 €. Preguntad antes.",
+  "horario": "",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseña de Tripadvisor de junio de 2026 y guía de mercados actualizada en octubre de 2026.",
+  "notas": "Puesto móvil: las fichas dan de 11:30 a 4 de la madrugada, pero no coinciden en el domingo ni en la hora de empezar, y una guía aconseja ir después de las 21. Por eso el horario va vacío. En Tripadvisor hay quejas de precio alto (una de 2026) y dos antiguas de cobro de más a turistas.",
+  "fuentes": [
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d4401496-Reviews-Rocky_Basile-Palermo_Province_of_Palermo_Sicily.html",
+   "https://www.balarm.it/news/rocky-la-vita-da-film-del-re-della-vucciria-guttuso-mi-chiedeva-un-assaggino-di-milza-122956",
+   "https://www.cibotoday.it/mappe/pani-ca-meusa-palermo.html",
+   "https://palermostreetfoodtours.com/guides/palermo-street-food-markets/",
+   "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+  ]
+ },
+ {
+  "nombre": "Panificio Pietro Bonaccorso",
+  "tipo": "panificio",
+  "zona": "kalsa",
+  "direccion": "Discesa Maccheronai 29, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Horno de la Vucciria, en la bajada desde Via Roma.",
+  "por_que": "El sfincione mejor citado de la Vucciria, que según una guía hornean tres veces al día.",
+  "que_pedir": "Sfincione caliente; si no está recién hecho, que os lo calienten.",
+  "prueba": [
+   "sfincione"
+  ],
+  "precio": "€",
+  "precio_txt": "Porción entre 1,10 y 1,50 €, según guías anteriores a 2026.",
+  "horario": "lun 7-20:30 · mar 7-20:30 · mié 7-20:30 · jue 7-20:30 · vie 7-20:30 · sáb 7-20:30 · dom cerrado",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": false,
+  "abierto_2026": "Sin prueba de 2026: sigue listado como abierto, pero la reseña más reciente que hemos visto es de diciembre de 2023.",
+  "notas": "Coordenadas: no está en OSM. Wanderlog lo sitúa en 38.117831, 13.363286. Teléfono: +39 091 586384.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/7611380/panificio-pietro-bonaccorso",
+   "https://authenticfoodquest.com/best-street-food-in-palermo-sicily/",
+   "https://www.uomosenzatonno.com/2017/07/24/scrivo-un-libro-palermo-perlustro-la-zona-cibo-biliciaro-cose-gurme/"
+  ]
+ },
+ {
+  "nombre": "Panificio Velardi",
+  "tipo": "panificio",
+  "zona": "kalsa",
+  "direccion": "Via Vittorio Emanuele 159-161, Palermo",
+  "lat": 38.1173938,
+  "lon": 13.3654326,
+  "que_es": "Horno de barrio en el Cassaro, entre la Vucciria y Piazza Marina.",
+  "por_que": "Bocadillos con buen pan y a precio de vecino en una calle muy turística.",
+  "que_pedir": "Pane cunzato, o el bocadillo que os monten en el momento.",
+  "prueba": [
+   "pane-cunzatu"
+  ],
+  "precio": "€",
+  "precio_txt": "Barato: una reseña cita 0,50 € por una pieza caliente. Precio del pane cunzato sin confirmar.",
+  "horario": "lun 8:30-20:30 · mar 8:30-20:30 · mié 8:30-20:30 · jue 8:30-20:30 · vie 8:30-20:30 · sáb 8:30-20:30 · dom 8:30-14",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de abril, mayo, agosto y octubre de 2026.",
+  "notas": "El pane cunzato lo elogia una reseña de Restaurant Guru sin fecha; las de 2026 hablan de los bocadillos en general. OSM pone 9-20 y cerrado los festivos.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/2485819/panificio-velardi",
+   "https://restaurantguru.it/Panificio-Velardi-Palermo",
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d8119509-Reviews-Panificio_Velardi_Bakery-Palermo_Province_of_Palermo_Sicily.html"
+  ]
+ },
+ {
+  "nombre": "Al Tentacolo",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Piazza Caracciolo 1, Palermo",
+  "lat": 38.1173763,
+  "lon": 13.3638554,
+  "que_es": "Puesto-restaurante de pescado en plena plaza de la Vucciria: frituras, ostras y pulpo.",
+  "por_que": "Es la opción de pulpo del centro que hemos podido localizar con dirección y teléfono.",
+  "que_pedir": "Pulpo a la plancha y fritura, preguntando antes el precio del plato.",
+  "prueba": [
+   "polpo"
+  ],
+  "precio": "€€",
+  "precio_txt": "Algo caro para lo que es, por la ubicación, según Wanderlog. Sin precios publicados.",
+  "horario": "lun cerrado · mar 11-24 · mié 11-24 · jue 11-24 · vie 11-24 · sáb 11-24 · dom cerrado",
+  "reservar": "No",
+  "web": "https://www.facebook.com/altentacolo",
+  "nota": 1,
+  "verificado": false,
+  "abierto_2026": "Listado como abierto, con 623 reseñas en Google, pero sin ninguna fechada en 2026 a la vista.",
+  "notas": "El pulpo que consta es a la plancha, no el cocido de los polpari. Puede cerrar un rato por la tarde. En OSM figura como «Il Tentacolo». Teléfono: +39 328 888 0252.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/5148183/al-tentacolo"
+  ]
+ },
+ {
+  "nombre": "Pani ca' meusa ru zio Totò e a zia Giacomina",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Via Alloro 57, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Un hueco en la pared de la Kalsa con una mesa fuera, que solo abre el fin de semana.",
+  "por_que": "Meusa familiar sin colas de turistas, recomendada por Culinary Backstreets en octubre de 2026.",
+  "que_pedir": "Pane ca' meusa; también panelle y cazzilli.",
+  "prueba": [
+   "pane-meusa",
+   "pane-panelle"
+  ],
+  "precio": "€",
+  "precio_txt": "Entre 1 y 10 € por persona.",
+  "horario": "lun cerrado · mar cerrado · mié cerrado · jue cerrado · vie cerrado · sáb 7:30-14:30 / 16:30-21:30 · dom 6:40-12:30",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Culinary Backstreets (1 de octubre de 2026) y reseñas recientes en Restaurant Guru.",
+  "notas": "Coordenadas: no está en OSM. Su Facebook dice Via Alloro 55 y que abre solo sábados, domingos, festivos y vísperas. Las horas salen de un único directorio: llamad antes, +39 320 442 4271.",
+  "fuentes": [
+   "https://culinarybackstreets.com/stories/round-ups/palermo/palermo-one-street-snack-at-a-time",
+   "https://restaurantguru.com/Pani-ca-meusa-ru-zio-Toto-e-a-zia-Giacomina-Palermo",
+   "https://www.facebook.com/p/Pani-Ca-Meusa-Nn%C3%B3-Z%C3%B9-Tot%C3%B2-100035902362706/",
+   "https://pani-ca-meusa-ru-zio-toto-e-a-zia-giacomina.restaurants-world.net/"
+  ]
+ },
+ {
+  "nombre": "Bar Touring",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Via Lincoln 15, Palermo",
+  "lat": 38.1144907,
+  "lon": 13.3744391,
+  "que_es": "Bar junto al Jardín Botánico, famoso por la «arancina bomba» de unos 400 gramos.",
+  "por_que": "Una sola arancina os hace de comida, y abre desde las cuatro de la madrugada.",
+  "que_pedir": "Arancina bomba de carne; una para dos si vais de ruta.",
+  "prueba": [
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "Precio de 2026 sin confirmar: las fuentes van de 1,70 € (antigua) a 3,50-6 €.",
+  "horario": "lun 4-22 · mar 4-22 · mié 4-22 · jue 4-22 · vie 4-22 · sáb 4-22 · dom 4-22",
+  "reservar": "No",
+  "web": "https://bar-touring.torvimenu.com/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de agosto, septiembre, octubre y noviembre de 2026.",
+  "notas": "Su carta en internet y OSM dicen que cierra a medianoche; Wanderlog, a las 22.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/1578550/bar-touring",
+   "https://bar-touring.torvimenu.com/",
+   "https://pastaandpanda.com/palermo-street-food/",
+   "https://www.palermotoday.it/cibo/location/bar-touring.html"
+  ]
+ },
+ {
+  "nombre": "Antica Focacceria San Francesco",
+  "tipo": "calle",
+  "zona": "kalsa",
+  "direccion": "Via Alessandro Paternostro 58, Palermo",
+  "lat": 38.1163329,
+  "lon": 13.3661444,
+  "que_es": "La focacceria más famosa de la ciudad, de 1834, con mostrador abajo y servicio de mesa.",
+  "por_que": "Por la sala y la historia; por la comida, hay sitios mejores.",
+  "que_pedir": "En el mostrador: focaccia con milza o pane e panelle. No os sentéis a comer de carta.",
+  "prueba": [
+   "pane-meusa",
+   "pane-panelle",
+   "sfincione"
+  ],
+  "precio": "€",
+  "precio_txt": "Carta consultada el 15-12-2026: pane e panelle, 3,50 €; arancina de ragú, 3 €; focaccia con milza y limón, 4 €; cannolo, 4 €.",
+  "horario": "lun 11-23 · mar 11-23 · mié 11-23 · jue 11-23 · vie 11-23 · sáb 11-23 · dom 11-23",
+  "reservar": "No",
+  "web": "https://anticafocacceria.it",
+  "nota": 1,
+  "verificado": true,
+  "abierto_2026": "Carta consultada en diciembre de 2026 por palermoinvacanza.it.",
+  "notas": "Plan B. Es una cadena desde hace años; Spoon Brands compró la mayoría en julio de 2025. Hay otra sede en Via Maqueda 298. 3,9 en Google y 3,5 en Tripadvisor; Katie Parla la considera sobrevalorada. El horario es el de OSM.",
+  "fuentes": [
+   "https://palermoinvacanza.it/blog/dove-mangiare-a-palermo-spendendo-poco",
+   "https://anticafocacceria.it",
+   "https://katieparla.com/?p=56319",
+   "https://www.gamberorosso.it/luoghi/locali/trattoria/antica-focacceria-san-francesco",
+   "https://www.blogsicilia.it/comunicati-stampa/a-circa-200-anni-dalla-sua-fondazione-antica-focacceria-s-francesco-fa-il-bis-a-palermo-e-apre-anche-una-gelateria/1249662/"
+  ]
+ },
+ {
+  "nombre": "I Cuochini",
+  "tipo": "calle",
+  "zona": "politeama",
+  "direccion": "Via Ruggero Settimo 68, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Rosticceria histórica, casi escondida, con piezas en miniatura fritas y al horno.",
+  "por_que": "Podéis probar seis o siete cosas distintas por muy poco dinero.",
+  "que_pedir": "Panzerotti, arancinette, crocchè di latte y mini calzoni: un surtido para los dos.",
+  "prueba": [
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "En torno a 1 € la pieza, según reseñas recogidas en 2026.",
+  "horario": "lun 8:30-14:30 · mar 8:30-14:30 · mié 8:30-14:30 · jue 8:30-14:30 · vie 8:30-14:30 · sáb 8:30-14:30 · dom cerrado",
+  "reservar": "No",
+  "web": "https://www.icuochini.com/",
+  "nota": 3,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Google de abril, junio y octubre de 2026.",
+  "notas": "Coordenadas: no está en OSM. Wanderlog lo sitúa en 38.123641, 13.35616. Solo por la mañana; id temprano. Algunas fichas hablan de tardes sueltas o de sábado por la tarde, pero su web no lo recoge.",
+  "fuentes": [
+   "https://www.icuochini.com/en/i-cuochini-historic-palermitan-rotisserie/",
+   "https://wanderlog.com/place/details/1099222/i-cuochini",
+   "https://italysegreta.com/it/palermo-a-tavola/",
+   "https://pastaandpanda.com/palermo-street-food/"
+  ]
+ },
+ {
+  "nombre": "Panificio Graziano",
+  "tipo": "panificio",
+  "zona": "politeama",
+  "direccion": "Via del Granatiere 11/13, Palermo",
+  "lat": 38.1444086,
+  "lon": 13.3439039,
+  "que_es": "Horno de 1957, lejos del centro, con fama de hacer el mejor sfincione de la ciudad.",
+  "por_que": "Es el nombre que se repite en casi todas las listas de sfincione.",
+  "que_pedir": "Sfincione; cuanto más temprano, mejor.",
+  "prueba": [
+   "sfincione"
+  ],
+  "precio": "€",
+  "precio_txt": "Entre 1 y 10 € por persona. Precio de la porción sin confirmar.",
+  "horario": "lun 7-15 / 16:30-21:30 · mar 7-15 / 16:30-21:30 · mié 7-15 / 16:30-21:30 · jue 7-15 / 16:30-21:30 · vie 7-15 / 16:30-21:30 · sáb 7-15 / 16:30-21:30 · dom cerrado",
+  "reservar": "No",
+  "web": "https://www.grazianopalermo.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de Tripadvisor de noviembre y diciembre de 2026.",
+  "notas": "No es un 3 porque las reseñas de finales de 2026 son muy desiguales: varias de una y dos estrellas por calidad y por pedidos anulados. Hay que ir en autobús o taxi. Su web no respondía el día de la consulta. OSM: 8-15:30 / 16:30-20:30.",
+  "fuentes": [
+   "https://www.tripadvisor.com/Restaurant_Review-g187890-d3203793-Reviews-Panificio_Graziano-Palermo_Province_of_Palermo_Sicily.html",
+   "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/",
+   "https://italysegreta.com/it/palermo-a-tavola/",
+   "https://www.50toppizza.it/referenza/panificio-graziano-2/",
+   "https://www.eatingeurope.com/blog/palermo-street-food/"
+  ]
+ },
+ {
+  "nombre": "Panificio Ottavio Guccione",
+  "tipo": "panificio",
+  "zona": "politeama",
+  "direccion": "Via Giuseppe Pipitone Federico 63, Palermo",
+  "lat": 38.1359393,
+  "lon": 13.345403,
+  "que_es": "Panadería de masa madre y trigos antiguos sicilianos.",
+  "por_que": "Tre Pani, la nota máxima, en la guía de panaderías 2027 de Gambero Rosso, publicada en junio de 2026.",
+  "que_pedir": "Pan de trigo duro, sfincione y pizza en pala.",
+  "prueba": [
+   "sfincione"
+  ],
+  "precio": "€",
+  "precio_txt": "Porción de sfincione, unos 2 € (Do Eat Better, sin fecha).",
+  "horario": "lun 7-14 / 16-20:30 · mar 7-14 / 16-20:30 · mié 7-14 / 16-20:30 · jue 7-14 / 16-20:30 · vie 7-14 / 16-20:30 · sáb 7-14 / 16-20:30 · dom cerrado",
+  "reservar": "No",
+  "web": "https://www.panificioguccione.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "All Food Sicily, 20 de junio de 2026: único Tre Pani de Palermo.",
+  "notas": "Fuera del centro, por la zona de Via Libertà: compensa si os interesa el pan de verdad. Horario de su web, visto a través del buscador.",
+  "fuentes": [
+   "https://www.allfoodsicily.it/panifici-gambero-rosso-sicilia/",
+   "https://panificioottavioguccione.it/",
+   "https://www.panificioguccione.it/",
+   "https://www.palermolive.it/sfincione-sei-panifici-da-provare-assolutamente-a-palermo-e-dintorni/",
+   "https://doeatbetterexperience.com/it/blog/guida-sfincione-palermo/"
+  ]
+ },
+ {
+  "nombre": "Stigghiolaro de Monte Pellegrino",
+  "tipo": "calle",
+  "zona": "politeama",
+  "direccion": "Via Ammiraglio Gustavo Nicastro, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Una carpa con brasa de carbón al pie del Monte Pellegrino.",
+  "por_que": "Stigghiola de barrio: 4,9 en Google con 318 reseñas.",
+  "que_pedir": "Stigghiola con limón y sal; también salchicha y panceta a la brasa.",
+  "prueba": [
+   "stigghiola"
+  ],
+  "precio": "€",
+  "precio_txt": "Sin precio propio. Orientación general: 2,50-4 € por pincho.",
+  "horario": "lun 14-22 · mar 14-22 · mié 14-22 · jue 14-22 · vie 14-22 · sáb 14-22 · dom 14-22",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseña de Google del 1 de enero de 2026 y ficha activa.",
+  "notas": "Coordenadas: no está en OSM. Wanderlog lo sitúa en 38.148425, 13.358077. Lejos del centro: id en taxi. Un cliente lo encontró cerrado un viernes de octubre de 2025 a las 18, aunque el horario decía que abría. Algunas guías lo llaman «Totò» y lo ponen en Piazza Indipendenza; no lo hemos podido confirmar.",
+  "fuentes": [
+   "https://wanderlog.com/place/details/9991183/stigghiolaro",
+   "https://restaurantguru.com/Stigghiolaro-Palermo",
+   "https://www.eatingeurope.com/blog/palermo-street-food/"
+  ]
+ },
+ {
+  "nombre": "Il Massimo dello Street Food",
+  "tipo": "calle",
+  "zona": "politeama",
+  "direccion": "Via Filippo Paruta 5/7, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Friggitoria popular, fuera del recorrido turístico.",
+  "por_que": "Campeón regional de Sicilia en la guía Street Food 2026 de Gambero Rosso.",
+  "que_pedir": "Panelle, cazzilli y arancina.",
+  "prueba": [
+   "pane-panelle",
+   "arancina"
+  ],
+  "precio": "€",
+  "precio_txt": "Sin precios publicados.",
+  "horario": "lun 9-23 · mar 9-23 · mié 9-23 · jue 9-23 · vie 9-23 · sáb 9-23 · dom 9-23",
+  "reservar": "No",
+  "web": "https://www.streetfoodapalermo.it/",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Su web, con contactos actualizados en mayo de 2026, y la guía 2026 de Gambero Rosso.",
+  "notas": "Coordenadas: no está en OSM. Está hacia el oeste, más allá de la Zisa: no compensa ir a pie. No confundir con la Focacceria del Massimo (Basile). Otra sede en Viale Regione Siciliana 683, que cierra los domingos. Las reseñas que hemos leído son de esa segunda sede.",
+  "fuentes": [
+   "https://www.streetfoodapalermo.it/contatti/",
+   "https://www.gamberorosso.it/notizie/rubriche/classifiche/nuova-guida-street-food-2026/",
+   "https://www.gamberorosso.it/luoghi/locali/pausa-gourmet/il-massimo-dello-street-food/",
+   "https://www.scattidigusto.it/street-food-italia-migliori-locali-e-food-truck-gambero-rosso",
+   "https://wanderlog.com/place/details/12806051/il-massimo-dello-street-food"
+  ]
+ },
+ {
+  "nombre": "Antichi Sapori Palermitani",
+  "tipo": "calle",
+  "zona": "mondello",
+  "direccion": "Via Messina Marine 683, Palermo",
+  "lat": null,
+  "lon": null,
+  "que_es": "Local sencillo en la costa este, camino de Villabate, con la casquería palermitana al completo.",
+  "por_que": "Es de los pocos sitios con nombre donde consta el caldume (quarume), además de la stigghiola.",
+  "que_pedir": "Stigghiola, caldume y pane ca' meusa.",
+  "prueba": [
+   "stigghiola",
+   "quarume",
+   "pane-meusa"
+  ],
+  "precio": "€",
+  "precio_txt": "Barato, según las reseñas; sin precios concretos.",
+  "horario": "lun 9-21:30 · mar 9-21:30 · mié 9-21:30 · jue 9-21:30 · vie 9-21:30 · sáb 9-22 · dom cerrado",
+  "reservar": "No",
+  "web": "",
+  "nota": 2,
+  "verificado": true,
+  "abierto_2026": "Reseñas de enero de 2026 (Google) y de abril de 2026 (Tripadvisor).",
+  "notas": "Coordenadas: no está en OSM. Wanderlog lo sitúa en 38.097416, 13.417297. Va en la zona «mondello» por ser costa, pero está en el extremo contrario, al sureste. Lejos: taxi o coche. Domingo dudoso: Tripadvisor lo da abierto y Google cerrado.",
+  "fuentes": [
+   "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/",
+   "https://wanderlog.com/place/details/3555591/antichi-sapori-palermitani",
+   "https://www.tripadvisor.co.uk/Restaurant_Review-g187890-d2271673-Reviews-Antichi_Sapori_Palermitani-Palermo_Province_of_Palermo_Sicily.html",
+   "https://www.sluurpy.it/palermo/stigghiola"
+  ]
+ }
+]

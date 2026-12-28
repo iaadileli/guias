@@ -1,0 +1,81 @@
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="fechas">Para Antonio y Álvaro</div>
+    <h1>Palermo a bocados</h1>
+    <p class="sub">Una ciudad que se come de pie, por la calle y a cualquier hora. Y dormís al lado
+    de Ballarò, su mercado más vivo: bajáis a la calle y ya estáis comiendo.</p>
+  </div>
+</header>
+
+<nav class="sans"><div class="nav-inner"><div class="wrap">
+  <a href="#ruta">Empezar</a>
+  <a href="#probar">Qué probar</a>
+  <a href="#comer">Los mejores</a>
+  <a href="#callejera">Ruta callejera</a>
+  <a href="#mapa">Mapa</a>
+  <a href="#ballaro">Ballarò</a>
+  <a href="#capo">Capo y Catedral</a>
+  <a href="#kalsa">Kalsa y Vucciria</a>
+  <a href="#politeama">Politeama</a>
+  <a href="#mondello">Mondello</a>
+  <a href="#excursiones">Excursiones</a>
+  <a href="#frases">Frases</a>
+  <a href="#practico">Práctico</a>
+</div>
+  <div class="buscador sans">
+    <span class="lupa">🔍</span>
+    <input id="buscar" type="search" placeholder="Buscar…" aria-label="Buscar en la guía" autocomplete="off">
+    <div class="resultados" id="resultados"></div>
+  </div>
+  <button id="tema" class="tema-btn sans" aria-label="Cambiar a modo oscuro">☾</button>
+  <button id="menuBtn" class="menu-btn" onclick="toggleMenuInfo(event)" aria-label="Menú de información práctica" aria-expanded="false">
+    <span class="bars">☰</span><span>Info</span>
+  </button>
+  <div class="menu-panel" id="menuInfo">
+    <button id="temaMenu" class="tema-en-menu">☾ Modo oscuro</button>
+    <div class="cab">Sobre la marcha</div>
+    <a href="#cerca" onclick="event.preventDefault();cerrarMenuInfo();abrirCerca()">📍 ¿Qué tengo cerca? (GPS)</a>
+    <a href="#probar" onclick="cerrarMenuInfo()">🍋 Qué hay que probar</a>
+    <a href="#comer" onclick="cerrarMenuInfo()">🏆 Los mejores de cada cosa</a>
+    <a href="#abre" onclick="cerrarMenuInfo()">🗓️ Qué restaurantes abren cada día</a>
+    <a href="#frases" onclick="cerrarMenuInfo()">🗣️ Frases para pedir</a>
+    <a href="#tiempo" onclick="cerrarMenuInfo()">🌡️ El tiempo</a>
+    <div class="cab cab2">Antes de salir</div>
+    <a href="#transporte" onclick="cerrarMenuInfo()">🚆 Del aeropuerto a casa, y moverse</a>
+    <a href="#practico" onclick="cerrarMenuInfo()">🧭 Guía práctica</a>
+    <a href="#offline" onclick="cerrarMenuInfo()">📥 Guardarla en el móvil</a>
+  </div>
+</div></nav>
+
+<main>
+
+<section class="resumen" id="ruta">
+  <div class="kicker">Por dónde empezar</div>
+  <h2>Dormís encima del mercado</h2>
+  <p class="intro">Via Albergheria está en el barrio de <b>Ballarò</b>, en pleno centro histórico. Casi
+  todo lo que sale aquí queda a menos de media hora andando. No hay agenda: elegid zona, mirad qué
+  se come allí y tirad.</p>
+
+  <div class="claves">
+    <a class="clave" href="#cerca" onclick="event.preventDefault();abrirCerca()"><div class="n">📍</div><div class="t"><b>¿Qué tengo cerca?</b><br>El GPS os ordena los sitios y dice cuáles están abiertos</div></a>
+    <a class="clave" href="#probar"><div class="n">🍋</div><div class="t"><b>Qué hay que probar</b><br>La lista con fotos, para ir tachando</div></a>
+    <a class="clave" href="#callejera"><div class="n">🥙</div><div class="t"><b>Ruta callejera</b><br>Siete paradas desde la puerta de casa</div></a>
+    <a class="clave" href="#comer"><div class="n">🏆</div><div class="t"><b>Los mejores</b><br>Si solo vais a tres de cada cosa</div></a>
+  </div>
+
+  <h3 class="sub-h">Las zonas, en una línea</h3>
+  <ul class="lista-ver">
+    <li><b><a href="#ballaro">Ballarò y el Palacio Real</a></b> — vuestro barrio: el mercado, los fritos y la Capilla Palatina.</li>
+    <li><b><a href="#capo">El Capo, la Catedral y el Massimo</a></b> — el otro gran mercado, los Quattro Canti y los tejados de la Catedral.</li>
+    <li><b><a href="#kalsa">La Kalsa y la Vucciria</a></b> — palacios y oratorios de día; brasas y cerveza en la calle de noche.</li>
+    <li><b><a href="#politeama">Politeama y la Zisa</a></b> — la ciudad del XIX: pastelerías y restaurantes de los propios palermitanos.</li>
+    <li><b><a href="#mondello">Mondello y la costa</a></b> — la playa y el pescado.</li>
+    <li><b><a href="#excursiones">Excursiones</a></b> — Monreale en media mañana; Cefalù en un día.</li>
+  </ul>
+
+  <div class="tip"><b>Tres cosas que os ahorran disgustos:</b> los mercados son de <b>mañana</b> (id antes
+  de la una); el <b>domingo</b> cierra buena parte de los puestos y hornos; y en el pescado <b>al peso</b>,
+  preguntad siempre el total antes de que lo corten.</div>
+</section>
