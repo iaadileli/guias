@@ -222,5 +222,19 @@
   "alt": "Una taza de café expreso visto desde arriba",
   "autor": "David Adam Kess",
   "pagina": "https://commons.wikimedia.org/wiki/File%3A%28A_Donde_Vamos%2C_Quito%29_Espresso%2C_Chocolate.JPG"
+ },
+ "brioche-gelato": {
+  "titulo": "Brioche gelato con panna.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "alt": "Dos brioches abiertos, rellenos de helado y con nata por encima",
+  "autor": "Rollopack",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Brioche_gelato_con_panna.jpg"
+ },
+ "vino-natural": {
+  "titulo": "Italian Syrah from Sicily.jpg",
+  "licencia": "CC BY-SA 2.0",
+  "alt": "Copa de syrah siciliano junto a la botella",
+  "autor": "Davide Restivo",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Italian_Syrah_from_Sicily.jpg"
  }
 }

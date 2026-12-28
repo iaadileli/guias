@@ -109,17 +109,20 @@ FOT = 'generador/datos-fuente/creditos-platos.json'
 fotos = json.load(open(FOT)) if os.path.exists(FOT) else {}
 EMO = {'calle': '🥙', 'comer': '🍝', 'dulce': '🍨', 'bar': '🍷', 'tienda': '🛍️'}
 TIPO = {'calle': 'De pie', 'comer': 'Mesa', 'dulce': 'Dulce y café', 'bar': 'Copas', 'tienda': 'Para llevar'}
+def ico(d): return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">%s</svg>' % d
+IR, TEL, WEB = ico('<path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'), ico('<path d="M6 3h3l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/>'), ico('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/>')
+PIE = ico('<circle cx="13" cy="4" r="1.800"/><path d="M9 21l2.500-6-2-3 1-5 4 1 1.500 3 3 1M11.500 15l3 2 1 4M10.500 7 7 9.500V13"/>')
 def li_sitio(x):
     datos = []
-    if x.get('horario'): datos.append('🕐 ' + esc(C.horario_corto(x['horario'])))
-    else: datos.append('🕐 sin horario fiable: miradlo en Maps')
+    if x.get('horario'): datos.append('<b>Horario</b> ' + esc(C.horario_corto(x['horario'])))
+    else: datos.append('<b>Horario</b> sin horario fiable: miradlo en Maps')
     pr = ' · '.join(t for t in [x.get('precio'), x.get('precio_txt')] if t)
-    if pr: datos.append('💶 ' + esc(pr))
+    if pr: datos.append('<b>Precio</b> ' + esc(pr))
     fx = next((r for r in C.ABRE_COMER if r[1] == x['nombre']), None)
-    if fx: datos.append('🎆 31 dic: %s · 1 ene: %s' % (fx[2] + (' (sin confirmar)' if fx[3] == 0 else ''), fx[4] + (' (sin confirmar)' if fx[5] == 0 else '')))
-    if x.get('reservar') and x['_tipo'] in ('comer', 'bar'): datos.append('📞 ' + esc(x['reservar']))
+    if fx: datos.append('<b>Fiestas</b> 31 dic: %s · 1 ene: %s' % (fx[2] + (' (sin confirmar)' if fx[3] == 0 else ''), fx[4] + (' (sin confirmar)' if fx[5] == 0 else '')))
+    if x.get('reservar') and x['_tipo'] in ('comer', 'bar'): datos.append('<b>Reserva</b> ' + esc(x['reservar']))
     casa = desde_casa(x)
-    if casa: datos.append('🏠 ' + casa)
+    if casa: datos.append('<b>Casa</b> ' + casa)
     if not x.get('verificado', True) and not x.get('_aviso'): x['_aviso'] = 'sin confirmar del todo: miradlo en Maps antes de ir'
     if x.get('_aviso'): datos.append('<b>⚠ %s</b>' % esc(x['_aviso']))
     k = next((k for k in x.get('prueba') or [] if k in fotos), None)
@@ -131,11 +134,11 @@ def li_sitio(x):
          '        <p>%s</p>' % esc(' '.join(t for t in [x.get('que_es'), x.get('por_que')] if t))]
     if x.get('que_pedir'):
         h.append('        <span class="pedir"><b>%s</b> %s</span>' % ('Buscad' if x['_tipo'] == 'tienda' else 'Pedid', esc(x['que_pedir'])))
-    datos.insert(0, '📌 ' + esc((x.get('direccion') or '').replace(', Palermo', '')))
+    datos.insert(0, '<b>Dónde</b> ' + esc((x.get('direccion') or '').replace(', Palermo', '')))
     h.append('        <ul class="s-datos">%s</ul>' % ''.join('<li>%s</li>' % d for d in datos))
-    enl = ['<a href="%s" target="_blank" rel="noopener">📍 Abrir en Maps</a>' % maps(x)]
+    enl = ['<a href="%s" target="_blank" rel="noopener">%s Abrir en Maps</a>' % (maps(x), IR)]
     web = (x.get('web') or '').split(' ')[0]
-    if web.startswith('http'): enl.append('<a href="%s" target="_blank" rel="noopener">🌐 Web</a>' % esc(web))
+    if web.startswith('http'): enl.append('<a href="%s" target="_blank" rel="noopener">%s Web</a>' % (esc(web), WEB))
     h.append('        <div class="s-bot">' + ''.join(enl) + '</div></div></details></li>')
     return '\n'.join(h)
 ORDEN = lambda x: (-(x.get('nota') or 0), x['nombre'])
@@ -152,14 +155,14 @@ def plan_html(x, plegado):
     sub = ' · '.join(t for t in [x.get('precio_eur'), x.get('duracion')] if t)
     h = ['      <p>%s</p>' % esc(' '.join(t for t in [x.get('que_es'), x.get('por_que')] if t))]
     datos = []
-    if x.get('horario'): datos.append('🕐 ' + esc(C.horario_corto(x['horario'])))
-    if sub: datos.append('🎟️ ' + esc(sub))
-    if desde_casa(x): datos.append('🏠 ' + desde_casa(x))
+    if x.get('horario'): datos.append('<b>Horario</b> ' + esc(C.horario_corto(x['horario'])))
+    if sub: datos.append('<b>Entrada</b> ' + esc(sub))
+    if desde_casa(x): datos.append('<b>Casa</b> ' + desde_casa(x))
     h.append('      <ul class="s-datos">%s</ul>' % ''.join('<li>%s</li>' % d for d in datos))
     if x.get('truco'): h.append('      <div class="tip">%s</div>' % esc(x['truco']))
-    enl = ['<a href="%s" target="_blank" rel="noopener">📍 Abrir en Maps</a>' % maps(x)]
+    enl = ['<a href="%s" target="_blank" rel="noopener">%s Abrir en Maps</a>' % (maps(x), IR)]
     web = (x.get('web') or '').split(' ')[0]
-    if web.startswith('http'): enl.append('<a href="%s" target="_blank" rel="noopener">🌐 Web</a>' % esc(web))
+    if web.startswith('http'): enl.append('<a href="%s" target="_blank" rel="noopener">%s Web</a>' % (esc(web), WEB))
     h.append('      <div class="s-bot">%s</div>' % ''.join(enl))
     if plegado:
         return '    <details class="plan-card plan-mas"><summary><h4>%s</h4><small>%s</small></summary>\n%s\n    </details>' % (tit, esc(x.get('duracion') or ''), '\n'.join(h))
@@ -171,7 +174,7 @@ for z, d in C.ZONAS.items():
     if planes[3:]: ver += '  <h3 class="sub-h">Si os sobra tiempo</h3>\n  <div class="planes-mas">\n%s\n  </div>\n' % '\n'.join(plan_html(x, True) for x in planes[3:])
     open(P + 'zonas/%s-ver.html' % z, 'w').write(ver)
     n = sum(1 for x in CALLE + REST + DULCE + BARES if x['_zona'] == z)
-    open(P + 'zonas/%s-comer.html' % z, 'w').write('  <a class="ir-comer sans" href="#sitios" data-zona="%s">🍽️ Dónde comer aquí <span>%d sitios ›</span></a>\n' % (z, n))
+    open(P + 'zonas/%s-comer.html' % z, 'w').write('  <a class="ir-comer sans" href="#sitios" data-zona="%s">Dónde comer aquí <span>%d sitios ›</span></a>\n' % (z, n))
 lejos = lambda x: km(C.CASA, x['_c']) if x['_c'] else 99
 todos = sorted(CALLE + REST + DULCE + BARES + TIENDAS, key=lambda x: (-(x.get('nota') or 0), lejos(x)))
 open(P + 'e-sitios.html', 'w').write('    <ul class="sitios" id="listaSitios">\n' + '\n'.join(map(li_sitio, todos)) + '\n    </ul>\n')
@@ -183,24 +186,35 @@ def lugar(ref, q=None): return maps(POR_NOMBRE[ref]) if ref else 'https://www.go
 def ruta(ps):
     c = ['%.5f,%.5f' % tuple(POR_NOMBRE[p['ref']]['_c'] if p['ref'] else p['c']) for p in ps]
     return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=%s&waypoints=%s' % (c[-1], urllib.parse.quote('|'.join(c[:-1])))
-def parada(p):
-    foto = '<img src="img/%s.jpg" alt="" loading="lazy" width="96" height="96">' % p['f'] if p.get('f') else ''
+def sitio_c(p): return POR_NOMBRE[p['ref']]['_c'] if p['ref'] else p['c']
+def parada(p, dia, j, antes):
     url = lugar(p['ref'], p.get('q'))
+    m = max(1, round(km(antes, sitio_c(p)) * 1.3 * 1000 / 75))
+    tramo = '      <li class="tramo">%s%d min andando%s</li>\n' % (PIE, m, ' desde casa' if j == 1 else ', o taxi' if m > 25 else '') if m >= 2 else ''
+    foto = '<a class="p-foto" href="%s" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/%s.jpg" alt="" loading="lazy"></a>' % (url, p['f']) if p.get('gr') else ''
     x = ''
-    if p.get('sello'): x += '<span class="seguro">✓ %s</span>' % p['sello']
     if p.get('ojo'): x += '<p class="p-ojo">%s</p>' % p['ojo']
-    bot = '<a href="%s" target="_blank" rel="noopener">📍 Maps</a>' % url
-    if p.get('tel'): bot += '<a href="tel:%s">📞 Reservar</a>' % p['tel'].replace(' ', '')
-    return ('      <li class="parada p-%s" data-h="%s"><span class="p-hora">%s</span><div class="p-caja">%s<h4>%s</h4><p>%s</p>%s<div class="s-bot">%s</div></div></li>'
-            % (p['k'], p['h'], p['h'], foto, p['t'], p['x'], x, bot))
+    if p.get('sello'): x += '<span class="seguro">✓ %s</span>' % p['sello']
+    bot = '<a href="%s" target="_blank" rel="noopener">%s Cómo llegar</a>' % (url, IR)
+    if p.get('tel'): bot += '<a href="tel:%s">%s Llamar</a>' % (p['tel'].replace(' ', ''), TEL)
+    return tramo + ('      <li class="parada p-%s%s" id="p%d-%d" data-h="%s"><span class="p-num">%d</span><div class="p-caja">%s<div class="p-txt"><small>%s</small><h4>%s</h4><p>%s</p>%s<div class="p-bot">%s</div></div></div></li>'
+            % (p['k'], ' grande' if p.get('gr') else '', dia, j, p['h'], j, foto, p['h'], p['t'], p['x'], x, bot))
+def paradas(d, i):
+    out, antes = [], C.CASA
+    for j, p in enumerate(d['paradas'], 1): out.append(parada(p, i, j, antes)); antes = sitio_c(p)
+    return '\n'.join(out)
+import mapadia
 tarj, dias = [], []
 for i, d in enumerate(C.DIAS_PLAN, 1):
     pp, corte = d['paradas'], next(j for j, p in enumerate(d['paradas']) if int(p['h'].split(':')[0]) >= 14)
     tarj.append('    <a class="dia-tarj d%d" href="#dia%d" data-fecha="%s"><img src="img/%s.jpg" alt=""><span class="dt-num"><b>%s</b>%s</span><span class="dt-txt"><small>%s</small><b>%s</b><span>%s</span></span></a>'
                 % (i, i, d['fecha'], d['foto'], d['n'], d['mes'], d['sem'], d['tit'], d['corto']))
-    dias.append(('<section id="dia%d" class="etapa-sec dia-sec d%d" data-v="dias" data-t="%s %s" data-dia-fecha="%s">\n  <div class="dia-cab"><img src="img/%s.jpg" alt=""><span class="dt-num"><b>%s</b>%s</span><div><small>%s<span class="clima" data-clima="%s"></span></small><h2>%s</h2></div></div>\n  <p class="intro">%s</p>\n'
-                 '  <div class="rutas sans"><a href="%s" target="_blank" rel="noopener">🚶 Mañana a pie</a><a href="%s" target="_blank" rel="noopener">🌙 Tarde y noche</a></div>\n  <ol class="paradas">\n%s\n  </ol>\n  %s\n</section>\n')
-                % (i, i, d['sem'][:3], d['n'], d['fecha'], d['foto'], d['n'], d['mes'], d['sem'], d['fecha'], d['tit'], d['entrada'], ruta(pp[:corte]), ruta(pp[corte:]), '\n'.join(map(parada, pp)), d['extra'] if d.get('extra') else ''))
+    sig = C.DIAS_PLAN[i] if i < len(C.DIAS_PLAN) else None
+    dias.append(('<section id="dia%d" class="etapa-sec dia-sec d%d" data-v="dias" data-t="%s %s" data-dia-fecha="%s">\n  <div class="dia-cab"><img src="img/%s.jpg" alt=""><span class="dt-num"><b>%s</b>%s</span><div><small>%s<span class="clima" data-clima="%s"></span></small><h2>%s</h2></div></div>\n  <div class="dia-cols">\n  <aside>\n  <p class="intro">%s</p>\n%s'
+                 '  <div class="rutas sans"><a href="%s" target="_blank" rel="noopener">%s Ruta de mañana</a><a href="%s" target="_blank" rel="noopener">%s Ruta de tarde</a></div>\n  </aside>\n  <ol class="paradas">\n%s\n  </ol>\n  </div>\n  %s\n  %s\n</section>\n')
+                % (i, i, d['sem'][:3], d['n'], d['fecha'], d['foto'], d['n'], d['mes'], d['sem'], d['fecha'], d['tit'], d['entrada'],
+                   mapadia.svg(i, [sitio_c(p) for p in pp], C.CASA, [p['t'] for p in pp]), ruta(pp[:corte]), PIE, ruta(pp[corte:]), PIE, paradas(d, i), d.get('extra', ''),
+                   '<a class="dia-sig d%d" href="#dia%d"><span>Al día siguiente</span><b>%s</b></a>' % (i + 1, i + 1, sig['tit']) if sig else ''))
 open(P + 'e-tarjetas.html', 'w').write('\n'.join(tarj) + '\n')
 open(P + 'e-dias.html', 'w').write('\n'.join(dias))
 open(P + 'e-antes.html', 'w').write('\n'.join('    <li data-id="%s"><button type="button" class="an-ok" aria-pressed="false" aria-label="Hecho: %s"></button><div><b>%s</b><p>%s</p></div>%s</li>' % (
@@ -257,18 +271,18 @@ GRUPOS = [('calle', 'En la calle', 'De pie, con las manos y por muy poco dinero.
 FOT = 'generador/datos-fuente/creditos-platos.json'
 fotos = json.load(open(FOT)) if os.path.exists(FOT) else {}
 orden_impr = {k: i for i, k in enumerate(C.IMPRESCINDIBLES)}
-CHIP = {'calle': '🥙 En la calle', 'pasta': '🍝 Pasta', 'segundos': '🐟 Platos', 'dulces': '🍰 Dulces', 'bebida': '🍷 Beber'}
-h = ['  <div class="chips sans" id="chipsProbar"><button class="activo" data-g="impr">⭐ Imprescindibles</button>' +
+CHIP = {'calle': 'En la calle', 'pasta': 'Pasta', 'segundos': 'Platos', 'dulces': 'Dulces', 'bebida': 'Beber'}
+h = ['  <div class="chips sans" id="chipsProbar"><button class="activo" data-g="impr">Imprescindibles</button>' +
      ''.join('<button data-g="%s">%s</button>' % kv for kv in CHIP.items()) + '</div>', '  <div class="probar">']
 for p in sorted(PLATOS, key=lambda p: (orden_impr.get(p['clave'], 99), list(CHIP).index(p['grupo']))):
     k = p['clave']
     en = sorted([x for x in CALLE + REST + DULCE + BARES if k in (x.get('prueba') or [])], key=ORDEN)[:3]
     img = ('<img src="img/platos/%s.jpg" alt="%s" loading="lazy" width="800" height="600">' % (k, html.escape(fotos[k]['alt'])) if k in fotos
-           else '<span class="pr-emo" aria-hidden="true">%s</span>' % CHIP[p['grupo']].split(' ')[0])
+           else '<span class="pr-emo" aria-hidden="true"></span>')
     t = '<p>%s</p>' % esc(p['que_es'])
     if p.get('ojo'): t += '<p class="ojo">⚠ %s</p>' % esc(p['ojo'])
     if en: t += '<p class="donde"><b>Dónde:</b> %s</p>' % ' · '.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (maps(x), esc(x['nombre'])) for x in en)
-    if any(k in j['p'] for j in js): t += '<button type="button" class="pr-gps sans" data-plato="%s">📍 El más cercano</button>' % k
+    if any(k in j['p'] for j in js): t += '<button type="button" class="pr-gps sans" data-plato="%s">El más cercano</button>' % k
     h.append('    <div class="probar-item" data-clave="%s" data-g="%s%s"><details><summary>%s<h4>%s</h4><small>%s%s</small></summary><div class="pr-t">%s</div></details><button type="button" class="pr-ok" aria-pressed="false">＋</button></div>'
              % (k, 'impr ' if k in orden_impr else '', p['grupo'], img, esc(p['nombre']), esc(p.get('nombre_es') or ''), ' · para valientes' if p.get('picante_o_raro') == 2 else '', t))
 h.append('  </div>')

@@ -67,7 +67,7 @@
     if (!sec) {
       var falta = Math.round((Date.parse('2026-12-30') - Date.parse(r.f)) / 864e5);
       caja.innerHTML = falta > 0
-        ? '<small>' + (falta === 1 ? 'Es mañana' : 'Faltan ' + falta + ' días') + '</small><b>Tres días en Palermo, con Nochevieja en medio</b><a href="#antes">Ver qué hay que reservar</a>'
+        ? antesDe(falta, r)
         : '<small>De vuelta</small><b>Aquí se queda la guía, por si volvéis</b><a href="#probar">Ver lo que habéis probado</a>';
       return;
     }
@@ -78,10 +78,20 @@
     p.classList.add('toca');
     caja.innerHTML = '<small>' + (ya ? 'Ahora toca' : 'Lo primero, a las ' + p.dataset.h) + '</small><b>' + p.querySelector('h4').textContent + '</b>' +
       (ya && sig ? '<span>Después, a las ' + sig.dataset.h + ': ' + sig.querySelector('h4').textContent + '</span>' : '') +
-      '<div><a href="' + p.querySelector('.s-bot a').href + '" target="_blank" rel="noopener">📍 Llevadme</a><a class="sec" href="#' + sec.id + '">Ver el día</a></div>';
+      '<div><a href="' + p.querySelector('.p-bot a').href + '" target="_blank" rel="noopener">Llevadme</a><a class="sec" href="#' + sec.id + '">Ver el día</a></div>';
     caja.className = 'ahora ' + sec.className.match(/\bd\d\b/)[0];
   }
-  pintaAhora(); setInterval(pintaAhora, 60000);
+  // antes del viaje: lo primero que queda por reservar, con su botón
+  function antesDe(falta, r){
+    var plazo = r.f < '2026-12-28' || (r.f === '2026-12-28' && r.m < 1200), rai = document.querySelector('#antes [data-id="rai"]');
+    if (!plazo) { rai.querySelector('p').innerHTML = 'La reserva cerró el 28 a las 20:00. Si no tenéis entrada, el día 31 lleva un plan B.'; var a = rai.querySelector('.an-ir'); a.href = '#dia2'; a.removeAttribute('target'); a.textContent = 'Plan B'; }
+    var li = [].slice.call(document.querySelectorAll('#antes li')).filter(function(l){ return !l.classList.contains('hecho') && (plazo || l !== rai); })[0];
+    var cab = '<small>' + (falta === 1 ? 'Es mañana' : 'Faltan ' + falta + ' días') + '</small>';
+    if (!li) return cab + '<b>Lo tenéis todo listo</b><div><a href="#dia1">Ver el primer día</a></div>';
+    var b = li.querySelector('.an-ir');
+    return cab + '<b>' + li.querySelector('b').textContent + '</b><span>' + li.querySelector('p').textContent + '</span><div>' + b.outerHTML.replace('class="an-ir"', '') + '<a class="sec" href="#antes">Toda la lista</a></div>';
+  }
+  setInterval(pintaAhora, 60000);
   abreDia(reloj().f >= '2027-01-01' ? '1' : '31');
 
   /* --- el tiempo de cada día, sacado de la tabla del tiempo --- */
@@ -102,6 +112,7 @@
     var n = 0;
     lisA.forEach(function(li){ var si = !!hecho[li.dataset.id]; if (si) n++; li.classList.toggle('hecho', si); li.querySelector('.an-ok').setAttribute('aria-pressed', si); });
     document.getElementById('antesCuenta').textContent = n + ' de ' + lisA.length;
+    pintaAhora();
   }
   lisA.forEach(function(li){ li.querySelector('.an-ok').onclick = function(){ hecho[li.dataset.id] = !hecho[li.dataset.id]; try { localStorage.setItem(KA, JSON.stringify(hecho)); } catch(e){} pintaAntes(); }; });
   pintaAntes();
