@@ -1,0 +1,60 @@
+<script>
+/* ---------- MINI GUÍA DE USO: cinco pasos, una frase cada uno ---------- */
+(function(){
+  var PASOS = [
+    ['inicio', '#inicio .puertas', 'Elegid qué os apetece', 'Tocad una foto y salen los planes de ese tipo. No hay orden ni horario.'],
+    ['planes', '.plan:not([hidden])', 'Cada foto es un plan', 'Al tocarla sale qué es, dónde está y qué días se puede.'],
+    ['planes', '.plan:not([hidden]) .pl-ok', 'Guardad los que os gusten', 'Con el corazón se quedan en «Nos apetece».'],
+    ['planes', '.tab-cerca', '¿Ya estáis en la calle?', '«Cerca» ordena los sitios por distancia y dice cuáles abren.'],
+    ['planes', '.buscador', 'Buscad lo que sea', 'Un plato, un bar o una iglesia. Y ya está: eso es todo.']
+  ], i = 0, caja = null, foco = null;
+  function el(c, t){ var e = document.createElement(t || 'div'); e.className = c; return e; }
+  function abre(){
+    if (caja) return;
+    foco = document.activeElement; i = 0;
+    caja = el('gm-c'); caja.setAttribute('role', 'dialog'); caja.setAttribute('aria-modal', 'true'); caja.setAttribute('aria-labelledby', 'gmT');
+    ['gm-n gm-1', 'gm-n gm-2', 'gm-n gm-3', 'gm-n gm-4', 'gm-tapa', 'gm-marco'].forEach(function(c){ document.body.appendChild(el('gm-pieza ' + c)); });
+    document.querySelector('.gm-tapa').onclick = sigue;
+    document.body.appendChild(caja); document.body.style.overflow = 'hidden';
+    addEventListener('resize', coloca); document.addEventListener('keydown', tecla, true); pinta();
+  }
+  function cierra(){
+    if (!caja) return;
+    caja.remove(); caja = null; document.querySelectorAll('.gm-pieza').forEach(function(e){ e.remove(); }); document.body.style.overflow = '';
+    removeEventListener('resize', coloca); document.removeEventListener('keydown', tecla, true);
+    location.hash = 'inicio'; window.mostrar(document.getElementById('inicio')); if (foco && foco.focus) foco.focus({preventScroll: true});
+  }
+  function sigue(){ if (i < PASOS.length - 1) { i++; pinta(); } else cierra(); }
+  function tecla(e){
+    if (e.key === 'Escape') { e.stopPropagation(); cierra(); }
+    else if (e.key === 'ArrowRight') sigue();
+    else if (e.key === 'ArrowLeft' && i) { i--; pinta(); }
+    else if (e.key === 'Tab') { var b = [].slice.call(caja.querySelectorAll('button')), n = b.indexOf(document.activeElement); e.preventDefault(); b[(n + (e.shiftKey ? b.length - 1 : 1)) % b.length].focus(); }
+  }
+  function pinta(){
+    var p = PASOS[i], ult = i === PASOS.length - 1;
+    window.mostrar(document.getElementById(p[0]));
+    if (p[0] === 'planes') window.filtraPlanes('');
+    document.querySelectorAll('.plan details[open]').forEach(function(d){ d.open = false; });
+    caja.innerHTML = '<button type="button" class="gm-x" aria-label="Cerrar">×</button><h2 id="gmT">' + p[2] + '</h2><p>' + p[3] + '</p><div class="gm-pie"><span>' + (i + 1) + ' de ' + PASOS.length + '</span>' + (i ? '<button type="button" class="gm-no">Atrás</button>' : '') + '<button type="button" class="gm-si">' + (ult ? 'Entendido' : 'Siguiente') + '</button></div>';
+    caja.querySelector('.gm-x').onclick = cierra; caja.querySelector('.gm-si').onclick = sigue; if (i) caja.querySelector('.gm-no').onclick = function(){ i--; pinta(); };
+    var t = document.querySelector(p[1]), r = t.getBoundingClientRect();
+    if (r.top < 125 || r.bottom > innerHeight - 260) if (!t.closest('nav')) scrollBy(0, r.top - 135);
+    coloca(); caja.querySelector('.gm-si').focus({preventScroll: true});
+  }
+  function coloca(){
+    var t = document.querySelector(PASOS[i][1]), r = t.getBoundingClientRect(), m = 6, bajo = innerHeight < 480 && !t.closest('nav');   // bajo: móvil tumbado
+    if (bajo && t.matches('.puertas')) r = t.querySelector('a').getBoundingClientRect();
+    [].forEach.call(t.matches('.tab-cerca') ? t.children : [], function(c){ var k = c.getBoundingClientRect(); r = {left: Math.min(r.left, k.left), top: Math.min(r.top, k.top), right: Math.max(r.right, k.right), bottom: Math.max(r.bottom, k.bottom)}; });
+    caja.classList.toggle('lado', bajo);
+    var x = Math.max(2, r.left - m), y = Math.max(2, r.top - m), w = Math.min(innerWidth - 2, r.right + m) - x, h = Math.min(innerHeight - 2, r.bottom + m) - y;
+    var hc = caja.offsetHeight, abajo = innerHeight - y - h;
+    if (!bajo && abajo < hc + 90 && y < hc + 24) h = Math.max(120, innerHeight - y - hc - 105);   // lo explicado es muy alto: se enseña el principio
+    var cp = 'path(evenodd,"M0 0H' + innerWidth + 'V' + innerHeight + 'H0Z M' + x + ' ' + y + 'h' + w + 'v' + h + 'h' + -w + 'z")';
+    document.querySelectorAll('.gm-n').forEach(function(n){ n.style.clipPath = cp; });
+    var k = document.querySelector('.gm-marco').style; k.left = x + 'px'; k.top = y + 'px'; k.width = w + 'px'; k.height = h + 'px';
+    caja.style.top = (bajo ? Math.max(8, innerHeight - hc - 14) : innerHeight - y - h > hc + 20 ? y + h + 14 : Math.max(8, y - hc - 14)) + 'px';
+  }
+  document.getElementById('gmAbre').onclick = abre;
+})();
+</script>

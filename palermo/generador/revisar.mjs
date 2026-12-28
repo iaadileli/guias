@@ -255,6 +255,20 @@ const cort = await p.evaluate(() => [...document.querySelectorAll('.pl-t h4, .pl
 cort.length ? mal('textos cortados en los planes: ' + cort.join(' | ')) : bien('ningún título de plan sale cortado');
 const horas = await p.evaluate(() => document.querySelectorAll('.parada, [data-dia-fecha]').length); horas ? mal('quedan restos del plan por días') : bien('no queda nada del plan por días');
 
+grupo('MINI GUÍA DE USO');
+for (const [w, h, tema] of [[390, 844, 'claro'], [390, 664, 'oscuro'], [844, 390, 'claro'], [1280, 850, 'claro']]) {
+  const q = await nav.newPage({ viewport: { width: w, height: h } }); await q.goto(URL_BASE); await q.waitForTimeout(300);
+  await q.evaluate(t => document.documentElement.setAttribute('data-tema', t), tema);
+  await q.click('#gmAbre'); const malos = []; let n = 0;
+  for (; n < 5; n++) { await q.waitForTimeout(150);
+    if (process.env.FOTOS) await q.screenshot({ path: `${process.env.FOTOS}/g-${w}x${h}-${n}.png` });
+    const m = await q.evaluate(() => { const c = document.querySelector('.gm-c').getBoundingClientRect(), k = document.querySelector('.gm-marco').getBoundingClientRect(); const e = [];
+      if (c.top < 0 || c.bottom > innerHeight || c.left < 0 || c.right > innerWidth) e.push('se sale'); if (k.height < 40 || k.top > innerHeight - 30) e.push('marco fuera'); if (Math.min(c.bottom, k.bottom) - Math.max(c.top, k.top) > 4 && Math.min(c.right, k.right) - Math.max(c.left, k.left) > 4) e.push('se tapan'); return e.join(); });
+    if (m) malos.push((n + 1) + ' ' + m); await q.click('.gm-si'); }
+  await q.waitForTimeout(100); if (await q.evaluate(() => document.querySelectorAll('.gm-c, .gm-pieza').length || location.hash !== '#inicio')) malos.push('no se cierra');
+  malos.length ? mal(`mini guía ${w}x${h}: ${malos.join(' | ')}`) : bien(`mini guía ${w}x${h}: cinco pasos y se cierra`); await q.close();
+}
+
 grupo('CONSOLA');
 errores.length ? mal('errores de JavaScript: ' + [...new Set(errores)].slice(0,4).join(' | '))
                : bien('sin errores de JavaScript');

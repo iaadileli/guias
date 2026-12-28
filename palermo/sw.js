@@ -1,4 +1,4 @@
-const CACHE = 'guias-palermo-v5';
+const CACHE = 'guias-palermo-v6';
 // la lista de ficheros la reescribe generador/recursos-sw.py con lo que hay en img/
 const RECURSOS = [
   './',
@@ -28,6 +28,7 @@ const RECURSOS = [
   'img/platos/arancina.jpg',
   'img/platos/biancomangiare.jpg',
   'img/platos/brioche-gelato.jpg',
+  'img/platos/bucatini-broccoli.jpg',
   'img/platos/busiate.jpg',
   'img/platos/cafe.jpg',
   'img/platos/cannolo.jpg',
@@ -41,6 +42,7 @@ const RECURSOS = [
   'img/platos/gambero-rosso.jpg',
   'img/platos/gelo-mellone.jpg',
   'img/platos/granita.jpg',
+  'img/platos/involtini.jpg',
   'img/platos/iris.jpg',
   'img/platos/marsala.jpg',
   'img/platos/pane-cunzatu.jpg',
@@ -50,8 +52,11 @@ const RECURSOS = [
   'img/platos/pasta-norma.jpg',
   'img/platos/pasta-ricci.jpg',
   'img/platos/pasta-sarde.jpg',
+  'img/platos/pesce-spada.jpg',
   'img/platos/polpo.jpg',
+  'img/platos/quarume.jpg',
   'img/platos/sarde-beccafico.jpg',
+  'img/platos/setteveli.jpg',
   'img/platos/sfincia.jpg',
   'img/platos/sfincione.jpg',
   'img/platos/spritz.jpg',

@@ -5,5 +5,5 @@ Funciona sin conexión una vez abierta.
 
 **Web:** https://iaadileli.github.io/palermo/
 
-Fotos de Wikimedia Commons (créditos en el pie de la página) y plano de OpenStreetMap.
+Fotos de Wikimedia Commons y Flickr (créditos en el pie de la página) y plano de OpenStreetMap.
 Datos comprobados a finales de diciembre de 2026: horarios y precios cambian, mirad Maps antes de ir.

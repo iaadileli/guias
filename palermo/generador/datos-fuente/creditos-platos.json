@@ -236,5 +236,44 @@
   "alt": "Copa de syrah siciliano junto a la botella",
   "autor": "Davide Restivo",
   "pagina": "https://commons.wikimedia.org/wiki/File:Italian_Syrah_from_Sicily.jpg"
+ },
+ "quarume": {
+  "titulo": "Quarumi",
+  "licencia": "CC BY-NC-SA 2.0",
+  "alt": "Un quarumaro de Palermo saca la casquería humeante de la olla",
+  "autor": "Giuseppe Romano",
+  "pagina": "https://www.flickr.com/photos/samp60/5187307372/"
+ },
+ "pesce-spada": {
+  "titulo": "Swordfish",
+  "licencia": "CC BY-SA 2.0",
+  "alt": "Rodaja de pez espada dorada con hierbas, ajo y limón",
+  "autor": "Dana L. Brown",
+  "pagina": "https://www.flickr.com/photos/danalbrown/48938287266/",
+  "parecida": true
+ },
+ "setteveli": {
+  "titulo": "Dolci.Ombre",
+  "licencia": "CC BY-NC-SA 2.0",
+  "alt": "Porción de tarta setteveli, con capas de chocolate y crema",
+  "autor": "Francesco (merosss)",
+  "pagina": "https://www.flickr.com/photos/merosss/5803516395/",
+  "parecida": true
+ },
+ "bucatini-broccoli": {
+  "titulo": "Spaghetti with Cauliflower and Anchovy Breadcrumbs",
+  "licencia": "CC BY 2.0",
+  "alt": "Pasta larga con coliflor, anchoa y pan rallado tostado",
+  "autor": "Beck",
+  "pagina": "https://www.flickr.com/photos/beckayork/6240477142/",
+  "parecida": true
+ },
+ "involtini": {
+  "titulo": "Veal involtini-01.jpg",
+  "licencia": "CC BY 2.0",
+  "alt": "Rollitos de ternera empanados y dorados",
+  "autor": "angusf",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Veal_involtini-01.jpg",
+  "parecida": true
  }
 }

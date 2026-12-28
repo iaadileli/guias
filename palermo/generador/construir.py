@@ -267,6 +267,7 @@ for p in sorted(PLATOS, key=lambda p: (orden_impr.get(p['clave'], 99), list(CHIP
     img = ('<img src="img/platos/%s.jpg" alt="%s" loading="lazy" width="800" height="600">' % (k, html.escape(fotos[k]['alt'])) if k in fotos
            else '<span class="pr-emo" aria-hidden="true"></span>')
     t = '<p>%s</p>' % esc(p['que_es'])
+    if fotos.get(k, {}).get('parecida'): t += '<p class="ojo">La foto es de este plato, pero no hecho en Palermo.</p>'
     if p.get('ojo'): t += '<p class="ojo">⚠ %s</p>' % esc(p['ojo'])
     if en: t += '<p class="donde"><b>Dónde:</b> %s</p>' % ' · '.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (maps(x), esc(x['nombre'])) for x in en)
     if any(k in j['p'] for j in js): t += '<button type="button" class="pr-gps sans" data-plato="%s">El más cercano</button>' % k

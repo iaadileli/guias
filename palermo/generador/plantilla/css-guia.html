@@ -1,0 +1,14 @@
+<style>
+  /* mini guía de uso: la web en negativo y lo que se explica, con sus colores */
+  .gm-abre{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;margin:12px 0 0;padding:0 16px;border:1px solid var(--linea);border-radius:14px;background:var(--card);color:var(--tinta);font:600 1rem var(--letra);cursor:pointer;text-align:left}
+  .gm-abre i{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--limon);color:#1b2333;font:700 1rem/1 var(--letra)} .gm-abre span{margin-left:auto;font-weight:400;font-size:.9rem;color:var(--tinta2)}
+  .gm-n,.gm-tapa{position:fixed;inset:0;z-index:400} .gm-n{pointer-events:none}
+  .gm-1{background:#808080;mix-blend-mode:saturation} .gm-2{background:#fff;mix-blend-mode:difference} .gm-3{background:#4d4d4d;mix-blend-mode:color-dodge} .gm-4{background:#c79a2e;mix-blend-mode:multiply}
+  html[data-tema="oscuro"] .gm-2{display:none}
+  .gm-marco{position:fixed;z-index:401;border:3px solid #f6c445;border-radius:2px;pointer-events:none;box-sizing:border-box}
+  .gm-c{position:fixed;z-index:402;left:50%;transform:translateX(-50%);width:min(400px,calc(100vw - 28px));box-sizing:border-box;padding:16px 18px;border-radius:16px;background:#fbf7ee;color:#1b2333;box-shadow:0 10px 34px rgba(0,0,0,.6);font:400 1.02rem/1.45 var(--letra)}
+  .gm-c.lado{left:auto;right:12px;transform:none;width:min(400px,46vw)}
+  .gm-c h2{font:600 1.35rem/1.2 Fraunces,Georgia,serif;margin:0 40px 5px 0;color:#1b2333} .gm-c p{margin:0 0 12px} .gm-pie{display:flex;align-items:center;gap:8px} .gm-pie span{margin-right:auto;font-size:.92rem;color:#525a6b}
+  .gm-c button{min-height:44px;padding:0 18px;border-radius:10px;border:1.5px solid #1b2333;background:none;color:#1b2333;font:600 1rem var(--letra);cursor:pointer} .gm-c .gm-si{background:#1b2333;color:#fff} .gm-c .gm-x{position:absolute;right:6px;top:6px;width:44px;padding:0;border:0;font-size:1.5rem}
+  .gm-c button:focus-visible{outline:3px solid #1f4396;outline-offset:2px}
+</style>
